@@ -1,0 +1,1166 @@
+order_id,order_date,customer_id,marketplace,region,payment_method,product_name,category,quantity,unit_price_php,discount_php,shipping_fee_php,total_amount_php,customer_rating,flash_sale
+ORD-30001,2026-01-12,CUST-3337,Amazon,Central Luzon,COD,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,1,8950.0,0.0,85.0,9035.0,4.9,No
+ORD-30001,2026-01-12,CUST-3337,Amazon,Central Luzon,COD,Ugreen Nexode 100W 4-Port GaN Fast Charger,Power & Hubs,1,2290.0,0.0,85.0,2375.0,4.9,No
+ORD-30001,2026-01-12,CUST-3337,Amazon,Central Luzon,COD,,Desk Mats,1,4350.0,0.0,85.0,4435.0,4.9,No
+ORD-30001,2026-01-12,CUST-3337,Amazon,Central Luzon,COD,8BitDo Pro 2 Bluetooth Wireless Gamepad,Controllers,2,2150.0,0.0,85.0,4385.0,4.9,No
+ORD-30002,2026-03-01,CUST-3418,Lazada,Central Luzon,Maya,Logitech G Pro X Superlight 2 Wireless Gaming Mouse,Mice,1,7290.0,0.0,85.0,7375.0,5.0,No
+ORD-30002,2026-03-01,CUST-3418,Lazada,Central Luzon,Maya,SteelSeries QcK Heavy XL Cloth Gaming Mousepad,Desk Mats,1,1450.0,0.0,85.0,1535.0,5.0,No
+ORD-30002,2026-03-01,CUST-3418,Lazada,Central Luzon,Maya,HyperX Cloud III Wireless Gaming Headset,Audio,1,5990.0,0.0,85.0,6075.0,5.0,No
+ORD-30002,2026-03-01,CUST-3418,Lazada,Central Luzon,Maya,Baseus 11-in-1 USB-C Docking Station Hub,Power & Hubs,1,2450.0,0.0,85.0,2535.0,5.0,No
+ORD-30003,2026-04-14,CUST-3294,Lazada,Metro Manila,Bank Transfer,Divoom Ditoo Retro Pixel Art Smart Speaker,Desk Decor,1,4490.0,0.0,0.0,4490.0,4.7,No
+ORD-30003,2026-04-14,CUST-3294,Lazada,Metro Manila,Bank Transfer,Elgato Stream Deck MK.2 15-Key Controller,Controllers,1,7450.0,0.0,0.0,7450.0,4.7,No
+ORD-30003,2026-04-14,CUST-3294,Lazada,Metro Manila,Bank Transfer,Krytox 205g0 Mechanical Keyboard Switch Lube Kit,Keyboard Mods,2,650.0,0.0,0.0,1300.0,4.7,No
+ORD-30004,2026-07-11,CUST-3275,Amazon,Davao,Credit Card,RK ROYAL KLUDGE RK84 75% Triple Mode Mechanical Keyboard,Keyboards,1,2690.0,134.5,85.0,2640.5,4.4,Yes
+ORD-30004,2026-07-11,CUST-3275,Amazon,Davao,Credit Card,8BitDo Pro 2 Bluetooth Wireless Gamepad,Controllers,2,2150.0,215.0,85.0,3955.0,4.4,Yes
+ORD-30005,2026-02-28,CUST-3239,Shopee,Central Luzon,COD,Grovemade Felt Desk Mat Charcoal Large,Desk Mats,1,4350.0,0.0,85.0,4435.0,4.6,No
+ORD-30005,2026-02-28,CUST-3239,Shopee,Central Luzon,COD,Krytox 205g0 Mechanical Keyboard Switch Lube Kit,Keyboard Mods,1,,0.0,85.0,735.0,4.6,No
+ORD-30005,2026-02-28,CUST-3239,Shopee,Central Luzon,COD,BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller,Lighting,2,8490.0,0.0,85.0,17065.0,4.6,No
+ORD-30005,2026-02-28,CUST-3239,Shopee,Central Luzon,COD,Quntis Computer Monitor Lamp Bar Auto-Dimming,Lighting,1,1590.0,0.0,85.0,1675.0,4.6,No
+ORD-30006,2026-06-13,CUST-3207,Amazon,Metro Manila,Credit Card,RK ROYAL KLUDGE RK84 75% Triple Mode Mechanical Keyboard,Keyboards,1,2690.0,0.0,0.0,2690.0,4.7,No
+ORD-30006,2026-06-13,CUST-3207,Amazon,Metro Manila,Credit Card,8BitDo Pro 2 Bluetooth Wireless Gamepad,Controllers,1,2150.0,0.0,0.0,2150.0,4.7,No
+ORD-30006,2026-06-13,CUST-3207,Amazon,Metro Manila,Credit Card,Divoom Ditoo Retro Pixel Art Smart Speaker,Desk Decor,2,4490.0,0.0,0.0,8980.0,4.7,No
+ORD-30007,2026-07-19,CUST-3276,Shopee,Metro Manila,Maya,Logitech G Pro X Superlight 2 Wireless Gaming Mouse,Mice,1,7290.0,364.5,0.0,6925.5,4.9,Yes
+ORD-30007,2026-07-19,CUST-3276,Shopee,Metro Manila,Maya,SteelSeries QcK Heavy XL Cloth Gaming Mousepad,Desk Mats,2,1450.0,72.5,0.0,2755.0,4.9,Yes
+ORD-30007,2026-07-19,CUST-3276,Shopee,Metro Manila,Maya,HyperX Cloud III Wireless Gaming Headset,Audio,1,5990.0,0.0,0.0,5990.0,4.9,Yes
+ORD-30008,2026-06-30,CUST-3316,Shopee,Metro Manila,Bank Transfer,Moondrop Blessing 3 1DD+4BA In-Ear Monitors IEM,Audio,1,14950.0,0.0,0.0,14950.0,4.6,No
+ORD-30008,2026-06-30,CUST-3316,Shopee,Metro Manila,Bank Transfer,Pulsar X2V2 Wireless Gaming Mouse Lightweight,Mice,1,4890.0,0.0,0.0,4890.0,4.6,No
+ORD-30008,2026-06-30,CUST-3316,Shopee,Metro Manila,Bank Transfer,Elgato Stream Deck MK.2 15-Key Controller,Controllers,2,7450.0,0.0,0.0,14900.0,4.6,No
+ORD-30009,2026-05-27,CUST-3307,Shopee,Pampanga,Maya,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,1,8950.0,0.0,85.0,9035.0,4.3,No
+ORD-30010,2026-08-24,CUST-3498,Lazada,Metro Manila,Maya,Logitech G Pro X Superlight 2 Wireless Gaming Mouse,Mice,1,7290.0,0.0,0.0,7290.0,4.8,No
+ORD-30011,2026-03-22,CUST-3050,Shopee,Pampanga,Maya,Logitech G Pro X Superlight 2 Wireless Gaming Mouse,Mice,1,7290.0,0.0,85.0,7375.0,4.2,No
+ORD-30011,2026-03-22,CUST-3050,Shopee,Pampanga,Maya,SteelSeries QcK Heavy XL Cloth Gaming Mousepad,Desk Mats,1,1450.0,0.0,85.0,9999999.0,4.2,No
+ORD-30011,2026-03-22,CUST-3050,Shopee,Pampanga,Maya,HyperX Cloud III Wireless Gaming Headset,Audio,1,5990.0,0.0,85.0,6075.0,4.2,No
+ORD-30012,2026-08-10,CUST-3192,Amazon,Metro Manila,GCash,Elgato Stream Deck MK.2 15-Key Controller,Controllers,1,7450.0,0.0,0.0,7450.0,4.9,No
+ORD-30012,2026-08-10,CUST-3192,Amazon,Metro Manila,GCash,HyperX Cloud III Wireless Gaming Headset,Audio,1,5990.0,0.0,0.0,5990.0,4.9,No
+ORD-30012,2026-08-10,CUST-3192,Amazon,Metro Manila,GCash,8BitDo Pro 2 Bluetooth Wireless Gamepad,Controllers,1,2150.0,0.0,0.0,2150.0,4.9,No
+ORD-30013,2026-04-12,CUST-3059,Shopee,Pampanga,Credit Card,Custom PBT Cherry Profile Keycap Set 136 Keys,Keycaps,1,1290.0,0.0,85.0,1375.0,4.2,No
+ORD-30013,2026-04-12,CUST-3059,Shopee,Pampanga,Credit Card,8BitDo Pro 2 Bluetooth Wireless Gamepad,Controllers,1,2150.0,0.0,85.0,2235.0,4.2,No
+ORD-30014,2026-01-04,CUST-3311,Lazada,Metro Manila,COD,Ugreen Nexode 100W 4-Port GaN Fast Charger,Power & Hubs,1,2290.0,0.0,0.0,2290.0,4.8,No
+ORD-30014,2026-01-04,CUST-3311,Lazada,Metro Manila,COD,Baseus 11-in-1 USB-C Docking Station Hub,Power & Hubs,1,2450.0,0.0,0.0,2450.0,4.8,No
+ORD-30014,2026-01-04,CUST-3311,Lazada,Metro Manila,COD,Divoom Ditoo Retro Pixel Art Smart Speaker,Desk Decor,1,4490.0,0.0,0.0,4490.0,4.8,No
+ORD-30014,2026-01-04,CUST-3311,Lazada,Metro Manila,COD,Custom PBT Cherry Profile Keycap Set 136 Keys,Keycaps,1,1290.0,0.0,0.0,1290.0,4.8,No
+ORD-30015,2026-03-18,CUST-3383,Lazada,Metro Manila,Bank Transfer,Logitech G Pro X Superlight 2 Wireless Gaming Mouse,Mice,2,7290.0,0.0,0.0,14580.0,4.5,No
+ORD-30015,2026-03-18,CUST-3383,Lazada,Metro Manila,Bank Transfer,SteelSeries QcK Heavy XL Cloth Gaming Mousepad,Desk Mats,1,1450.0,0.0,0.0,1450.0,4.5,No
+ORD-30016,2026-10-17,CUST-3393,Lazada,Calabarzon,Credit Card,Ugreen Nexode 100W 4-Port GaN Fast Charger,Power & Hubs,1,2290.0,0.0,85.0,2375.0,5.0,No
+ORD-30016,2026-10-17,CUST-3393,Lazada,Calabarzon,Credit Card,BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller,Lighting,1,8490.0,0.0,85.0,8575.0,5.0,No
+ORD-30016,2026-10-17,CUST-3393,Lazada,Calabarzon,Credit Card,Baseus 11-in-1 USB-C Docking Station Hub,Power & Hubs,2,2450.0,0.0,85.0,4985.0,5.0,No
+ORD-30016,2026-10-17,CUST-3393,Lazada,Calabarzon,Credit Card,Elgato Stream Deck MK.2 15-Key Controller,Controllers,1,7450.0,0.0,85.0,7535.0,5.0,No
+ORD-30017,2026-03-20,CUST-3496,Shopee,Pampanga,Credit Card,Logitech G Pro X Superlight 2 Wireless Gaming Mouse,Mice,1,7290.0,0.0,85.0,7375.0,4.8,No
+ORD-30017,2026-03-20,CUST-3496,Shopee,Pampanga,Credit Card,SteelSeries QcK Heavy XL Cloth Gaming Mousepad,Desk Mats,1,1450.0,0.0,85.0,1535.0,4.8,No
+ORD-30018,2026-06-02,CUST-3297,Lazada,Metro Manila,GCash,BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller,Lighting,1,8490.0,0.0,0.0,8490.0,4.8,No
+ORD-30019,2026-07-12,CUST-3190,Amazon,Metro Manila,COD,BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller,Lighting,1,8490.0,849.0,0.0,7641.0,4.5,Yes
+ORD-30019,2026-07-12,CUST-3190,Amazon,Metro Manila,COD,Grovemade Felt Desk Mat Charcoal Large,Desk Mats,1,4350.0,435.0,0.0,3915.0,4.5,Yes
+ORD-30019,2026-07-12,CUST-3190,Amazon,Metro Manila,COD,Divoom Ditoo Retro Pixel Art Smart Speaker,Desk Decor,1,4490.0,0.0,0.0,4490.0,4.5,Yes
+ORD-30020,2026-01-18,CUST-3492,Shopee,Metro Manila,Credit Card,Custom PBT Cherry Profile Keycap Set 136 Keys,Keycaps,1,1290.0,64.5,0.0,1225.5,4.9,Yes
+ORD-30021,2026-06-12,CUST-3133,Shopee,Central Luzon,COD,8BitDo Pro 2 Bluetooth Wireless Gamepad,Controllers,1,2150.0,0.0,85.0,2235.0,4.8,No
+ORD-30021,2026-06-12,CUST-3133,Shopee,Central Luzon,COD,SteelSeries QcK Heavy XL Cloth Gaming Mousepad,Desk Mats,1,1450.0,0.0,85.0,1535.0,4.8,No
+ORD-30021,2026-06-12,CUST-3133,Shopee,Central Luzon,COD,Krytox 205g0 Mechanical Keyboard Switch Lube Kit,Keyboard Mods,2,650.0,0.0,85.0,1385.0,4.8,No
+ORD-30021,2026-06-12,CUST-3133,Shopee,Central Luzon,COD,Divoom Ditoo Retro Pixel Art Smart Speaker,Desk Decor,1,4490.0,0.0,85.0,4575.0,4.8,No
+ORD-30022,2026-06-15,CUST-3239,Amazon,Central Luzon,GCash,FIFINE AmpliGame AM8 USB/XLR Dynamic Podcast Microphone,Audio,2,2590.0,0.0,85.0,5265.0,4.8,No
+ORD-30022,2026-06-15,CUST-3239,Amazon,Central Luzon,GCash,Elgato Stream Deck MK.2 15-Key Controller,Controllers,1,7450.0,0.0,85.0,7535.0,4.8,No
+ORD-30022,2026-06-15,CUST-3239,Amazon,Central Luzon,GCash,Logitech G Pro X Superlight 2 Wireless Gaming Mouse,Mice,1,7290.0,0.0,85.0,7375.0,4.8,No
+ORD-30022,2026-06-15,CUST-3239,Amazon,Central Luzon,GCash,Pulsar X2V2 Wireless Gaming Mouse Lightweight,Mice,2,4890.0,0.0,85.0,9865.0,4.8,No
+ORD-30023,2026-03-11,CUST-3492,Shopee,Metro Manila,Bank Transfer,RK ROYAL KLUDGE RK84 75% Triple Mode Mechanical Keyboard,Keyboards,1,2690.0,0.0,0.0,2690.0,4.7,Yes
+ORD-30023,2026-03-11,CUST-3492,Shopee,Metro Manila,Bank Transfer,8BitDo Pro 2 Bluetooth Wireless Gamepad,Controllers,1,2150.0,0.0,0.0,2150.0,4.7,Yes
+ORD-30023,2026-03-11,CUST-3492,Shopee,Metro Manila,Bank Transfer,BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller,Lighting,1,8490.0,0.0,0.0,8490.0,4.7,Yes
+ORD-30023,2026-03-11,CUST-3492,Shopee,Metro Manila,Bank Transfer,Baseus 11-in-1 USB-C Docking Station Hub,Power & Hubs,1,2450.0,122.5,0.0,2327.5,4.7,Yes
+ORD-30023,2026-03-11,CUST-3492,Shopee,Metro Manila,Bank Transfer,FIFINE AmpliGame AM8 USB/XLR Dynamic Podcast Microphone,Audio,1,2590.0,388.5,0.0,2201.5,4.7,Yes
+ORD-30024,2026-03-08,CUST-3125,Lazada,Calabarzon,Credit Card,BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller,Lighting,2,8490.0,0.0,85.0,17065.0,5.0,No
+ORD-30024,2026-03-08,CUST-3125,Lazada,Calabarzon,Credit Card,Grovemade Felt Desk Mat Charcoal Large,Desk Mats,1,4350.0,0.0,85.0,4435.0,5.0,No
+ORD-30024,2026-03-08,CUST-3125,Lazada,Calabarzon,Credit Card,Baseus 11-in-1 USB-C Docking Station Hub,Power & Hubs,1,2450.0,0.0,85.0,2535.0,5.0,No
+ORD-30025,2026-06-03,CUST-3355,Lazada,Calabarzon,Maya,Govee Glide RGBIC LED Wall Light Bars Kit,Lighting,1,3890.0,0.0,85.0,3975.0,4.3,No
+ORD-30025,2026-06-03,CUST-3355,Lazada,Calabarzon,Maya,Divoom Ditoo Retro Pixel Art Smart Speaker,Desk Decor,1,4490.0,0.0,85.0,4575.0,4.3,No
+ORD-30025,2026-06-03,CUST-3355,Lazada,Calabarzon,Maya,Moondrop Blessing 3 1DD+4BA In-Ear Monitors IEM,Audio,1,14950.0,0.0,85.0,15035.0,4.3,No
+ORD-30026,2026-01-20,CUST-3453,Shopee,Central Luzon,GCash,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,1,8950.0,0.0,85.0,9035.0,4.6,No
+ORD-30026,2026-01-20,CUST-3453,Shopee,Central Luzon,GCash,Custom PBT Cherry Profile Keycap Set 136 Keys,Keycaps,1,1290.0,0.0,85.0,1375.0,4.6,No
+ORD-30026,2026-01-20,CUST-3453,Shopee,Central Luzon,GCash,Krytox 205g0 Mechanical Keyboard Switch Lube Kit,Keyboard Mods,2,650.0,0.0,85.0,1385.0,4.6,No
+ORD-30027,2026-04-06,CUST-3387,Shopee,Calabarzon,GCash,BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller,Lighting,2,8490.0,0.0,85.0,17065.0,4.3,No
+ORD-30027,2026-04-06,CUST-3387,Shopee,Calabarzon,GCash,Grovemade Felt Desk Mat Charcoal Large,Desk Mats,1,4350.0,0.0,85.0,4435.0,4.3,No
+ORD-30028,2026-04-08,CUST-3307,Shopee,Pampanga,Bank Transfer,Ugreen Nexode 100W 4-Port GaN Fast Charger,Power & Hubs,1,2290.0,0.0,85.0,2375.0,4.3,No
+ORD-30028,2026-04-08,CUST-3307,Shopee,Pampanga,Bank Transfer,Baseus 11-in-1 USB-C Docking Station Hub,Power & Hubs,2,2450.0,0.0,85.0,4985.0,4.3,No
+ORD-30028,2026-04-08,CUST-3307,Shopee,Pampanga,Bank Transfer,Divoom Ditoo Retro Pixel Art Smart Speaker,Desk Decor,1,4490.0,0.0,85.0,4575.0,4.3,No
+ORD-30029,2026-09-21,CUST-3426,Shopee,Metro Manila,Credit Card,Ugreen Nexode 100W 4-Port GaN Fast Charger,Power & Hubs,1,2290.0,229.0,0.0,2061.0,4.9,Yes
+ORD-30029,2026-09-21,CUST-3426,Shopee,Metro Manila,Credit Card,Baseus 11-in-1 USB-C Docking Station Hub,Power & Hubs,1,2450.0,245.0,0.0,2205.0,4.9,Yes
+ORD-30030,2026-02-17,CUST-3120,Amazon,Metro Manila,Bank Transfer,HyperX Cloud III Wireless Gaming Headset,Audio,1,5990.0,0.0,0.0,5990.0,4.5,No
+ORD-30031,2026-04-28,CUST-3053,Shopee,Central Luzon,Credit Card,FIFINE AmpliGame AM8 USB/XLR Dynamic Podcast Microphone,Audio,1,2590.0,0.0,85.0,2675.0,4.5,No
+ORD-30031,2026-04-28,CUST-3053,Shopee,Central Luzon,Credit Card,Elgato Stream Deck MK.2 15-Key Controller,Controllers,1,7450.0,0.0,85.0,7535.0,4.5,No
+ORD-30031,2026-04-28,CUST-3053,Shopee,Central Luzon,Credit Card,HyperX Cloud III Wireless Gaming Headset,Audio,1,5990.0,0.0,85.0,6075.0,4.5,No
+ORD-30032,2026-08-05,CUST-3314,Lazada,Cebu,Credit Card,Quntis Computer Monitor Lamp Bar Auto-Dimming,Lighting,1,1590.0,0.0,85.0,1675.0,4.6,No
+ORD-30032,2026-08-05,CUST-3314,Lazada,Cebu,Credit Card,BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller,Lighting,1,8490.0,0.0,85.0,8575.0,4.6,No
+ORD-30032,2026-08-05,CUST-3314,Lazada,Cebu,Credit Card,Moondrop Blessing 3 1DD+4BA In-Ear Monitors IEM,Audio,2,14950.0,0.0,85.0,29985.0,4.6,No
+ORD-30033,2026-03-22,CUST-3349,Shopee,Metro Manila,Credit Card,RK ROYAL KLUDGE RK84 75% Triple Mode Mechanical Keyboard,Keyboards,1,2690.0,0.0,0.0,2690.0,4.6,No
+ORD-30034,2026-01-18,CUST-3406,Lazada,Metro Manila,GCash,BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller,Lighting,1,8490.0,0.0,0.0,8490.0,4.7,No
+ORD-30034,2026-01-18,CUST-3406,Lazada,Metro Manila,GCash,Grovemade Felt Desk Mat Charcoal Large,Desk Mats,1,4350.0,0.0,0.0,4350.0,4.7,No
+ORD-30035,2026-01-19,CUST-3066,Lazada,Metro Manila,Bank Transfer,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,1,8950.0,0.0,0.0,8950.0,4.7,No
+ORD-30036,2026-09-24,CUST-3214,Lazada,Davao,Bank Transfer,Ugreen Nexode 100W 4-Port GaN Fast Charger,Power & Hubs,1,2290.0,0.0,85.0,2375.0,4.9,No
+ORD-30036,2026-09-24,CUST-3214,Lazada,Davao,Bank Transfer,Baseus 11-in-1 USB-C Docking Station Hub,Power & Hubs,1,2450.0,0.0,85.0,2535.0,4.9,No
+ORD-30036,2026-09-24,CUST-3214,Lazada,Davao,Bank Transfer,FIFINE AmpliGame AM8 USB/XLR Dynamic Podcast Microphone,Audio,1,2590.0,0.0,85.0,2675.0,4.9,No
+ORD-30037,2026-01-03,CUST-3091,Shopee,Metro Manila,Bank Transfer,BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller,Lighting,1,8490.0,0.0,0.0,8490.0,4.8,No
+ORD-30037,2026-01-03,CUST-3091,Shopee,Metro Manila,Bank Transfer,Grovemade Felt Desk Mat Charcoal Large,Desk Mats,1,4350.0,0.0,0.0,4350.0,4.8,No
+ORD-30038,2026-09-10,CUST-3368,Amazon,Davao,Maya,RK ROYAL KLUDGE RK84 75% Triple Mode Mechanical Keyboard,Keyboards,1,2690.0,269.0,85.0,2506.0,5.0,Yes
+ORD-30038,2026-09-10,CUST-3368,Amazon,Davao,Maya,8BitDo Pro 2 Bluetooth Wireless Gamepad,Controllers,1,2150.0,107.5,85.0,2127.5,5.0,Yes
+ORD-30038,2026-09-10,CUST-3368,Amazon,Davao,Maya,Moondrop Blessing 3 1DD+4BA In-Ear Monitors IEM,Audio,1,14950.0,747.5,85.0,14287.5,5.0,Yes
+ORD-30039,2026-09-08,CUST-3332,Shopee,Metro Manila,Bank Transfer,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,2,8950.0,0.0,0.0,17900.0,4.5,No
+ORD-30039,2026-09-08,CUST-3332,Shopee,Metro Manila,Bank Transfer,Custom PBT Cherry Profile Keycap Set 136 Keys,Keycaps,1,1290.0,0.0,0.0,1290.0,4.5,No
+ORD-30040,2026-06-17,CUST-3348,Lazada,Metro Manila,Maya,Grovemade Felt Desk Mat Charcoal Large,Desk Mats,1,4350.0,0.0,0.0,4350.0,4.7,No
+ORD-30040,2026-06-17,CUST-3348,Lazada,Metro Manila,Maya,Divoom Ditoo Retro Pixel Art Smart Speaker,Desk Decor,2,4490.0,0.0,0.0,8980.0,4.7,No
+ORD-30040,2026-06-17,CUST-3348,Lazada,Metro Manila,Maya,FIFINE AmpliGame AM8 USB/XLR Dynamic Podcast Microphone,Audio,1,2590.0,0.0,0.0,2590.0,4.7,No
+ORD-30041,2026-01-30,CUST-3169,Amazon,Cebu,Credit Card,Ugreen Nexode 100W 4-Port GaN Fast Charger,Power & Hubs,1,2290.0,0.0,85.0,2375.0,4.5,No
+ORD-30042,2026-04-05,CUST-3255,Lazada,Calabarzon,COD,RK ROYAL KLUDGE RK84 75% Triple Mode Mechanical Keyboard,Keyboards,1,2690.0,0.0,85.0,2775.0,4.9,No
+ORD-30042,2026-04-05,CUST-3255,Lazada,Calabarzon,COD,8BitDo Pro 2 Bluetooth Wireless Gamepad,Controllers,1,2150.0,0.0,85.0,2235.0,4.9,No
+ORD-30042,2026-04-05,CUST-3255,Lazada,Calabarzon,COD,BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller,Lighting,1,8490.0,0.0,85.0,8575.0,4.9,No
+ORD-30042,2026-04-05,CUST-3255,Lazada,Calabarzon,COD,Moondrop Blessing 3 1DD+4BA In-Ear Monitors IEM,Audio,1,14950.0,0.0,85.0,15035.0,4.9,No
+ORD-30043,2026-03-21,CUST-3310,Lazada,Metro Manila,GCash,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,1,8950.0,0.0,0.0,8950.0,4.3,No
+ORD-30044,2026-01-16,CUST-3124,Shopee,Metro Manila,Bank Transfer,Ugreen Nexode 100W 4-Port GaN Fast Charger,Power & Hubs,1,2290.0,0.0,0.0,2290.0,5.0,No
+ORD-30044,2026-01-16,CUST-3124,Shopee,Metro Manila,Bank Transfer,Krytox 205g0 Mechanical Keyboard Switch Lube Kit,Keyboard Mods,1,650.0,0.0,0.0,650.0,5.0,No
+ORD-30044,2026-01-16,CUST-3124,Shopee,Metro Manila,Bank Transfer,Baseus 11-in-1 USB-C Docking Station Hub,Power & Hubs,1,2450.0,0.0,0.0,2450.0,5.0,No
+ORD-30044,2026-01-16,CUST-3124,Shopee,Metro Manila,Bank Transfer,Elgato Stream Deck MK.2 15-Key Controller,Controllers,1,7450.0,0.0,0.0,7450.0,5.0,No
+ORD-30045,2026-08-10,CUST-3387,Shopee,Calabarzon,GCash,FIFINE AmpliGame AM8 USB/XLR Dynamic Podcast Microphone,Audio,1,2590.0,0.0,85.0,2675.0,4.8,No
+ORD-30045,2026-08-10,CUST-3387,Shopee,Calabarzon,GCash,Elgato Stream Deck MK.2 15-Key Controller,Controllers,2,7450.0,0.0,85.0,14985.0,4.8,No
+ORD-30046,2026-10-09,CUST-3378,Shopee,Metro Manila,Bank Transfer,FIFINE AmpliGame AM8 USB/XLR Dynamic Podcast Microphone,Audio,1,2590.0,259.0,0.0,2331.0,4.8,Yes
+ORD-30046,2026-10-09,CUST-3378,Shopee,Metro Manila,Bank Transfer,Elgato Stream Deck MK.2 15-Key Controller,Controllers,1,7450.0,0.0,0.0,7450.0,4.8,Yes
+ORD-30046,2026-10-09,CUST-3378,Shopee,Metro Manila,Bank Transfer,Pulsar X2V2 Wireless Gaming Mouse Lightweight,Mice,1,4890.0,0.0,0.0,4890.0,4.8,Yes
+ORD-30046,2026-10-09,CUST-3378,Shopee,Metro Manila,Bank Transfer,Krytox 205g0 Mechanical Keyboard Switch Lube Kit,Keyboard Mods,1,650.0,65.0,0.0,585.0,4.8,Yes
+ORD-30046,2026-10-09,CUST-3378,Shopee,Metro Manila,Bank Transfer,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,2,8950.0,447.5,0.0,17005.0,4.8,Yes
+ORD-30047,2026-01-09,CUST-3014,Shopee,Pampanga,GCash,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,1,8950.0,1342.5,85.0,7692.5,4.4,Yes
+ORD-30047,2026-01-09,CUST-3014,Shopee,Pampanga,GCash,BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller,Lighting,1,8490.0,0.0,85.0,8575.0,4.4,Yes
+ORD-30048,2026-06-23,CUST-3408,Lazada,Central Luzon,COD,Logitech G Pro X Superlight 2 Wireless Gaming Mouse,Mice,2,7290.0,0.0,85.0,14665.0,4.9,No
+ORD-30048,2026-06-23,CUST-3408,Lazada,Central Luzon,COD,SteelSeries QcK Heavy XL Cloth Gaming Mousepad,Desk Mats,2,1450.0,0.0,85.0,2985.0,4.9,No
+ORD-30048,2026-06-23,CUST-3408,Lazada,Central Luzon,COD,HyperX Cloud III Wireless Gaming Headset,Audio,1,5990.0,0.0,85.0,6075.0,4.9,No
+ORD-30049,2026-05-12,CUST-3308,Shopee,Metro Manila,Bank Transfer,Elgato Stream Deck MK.2 15-Key Controller,Controllers,2,7450.0,1117.5,0.0,12665.0,4.3,Yes
+ORD-30049,2026-05-12,CUST-3308,Shopee,Metro Manila,Bank Transfer,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,1,8950.0,0.0,0.0,8950.0,4.3,Yes
+ORD-30049,2026-05-12,CUST-3308,Shopee,Metro Manila,Bank Transfer,Divoom Ditoo Retro Pixel Art Smart Speaker,Desk Decor,1,4490.0,224.5,0.0,4265.5,4.3,Yes
+ORD-30050,2026-07-10,CUST-3062,Shopee,Calabarzon,GCash,FIFINE AmpliGame AM8 USB/XLR Dynamic Podcast Microphone,Audio,1,2590.0,0.0,85.0,2675.0,4.8,No
+ORD-30050,2026-07-10,CUST-3062,Shopee,Calabarzon,GCash,Elgato Stream Deck MK.2 15-Key Controller,Controllers,1,7450.0,0.0,85.0,7535.0,4.8,No
+ORD-30050,2026-07-10,CUST-3062,Shopee,Calabarzon,GCash,Divoom Ditoo Retro Pixel Art Smart Speaker,Desk Decor,1,4490.0,0.0,85.0,4575.0,4.8,No
+ORD-30050,2026-07-10,CUST-3062,Shopee,Calabarzon,GCash,Quntis Computer Monitor Lamp Bar Auto-Dimming,Lighting,1,1590.0,0.0,85.0,1675.0,4.8,No
+ORD-30051,2026-02-28,CUST-3412,Shopee,Calabarzon,GCash,Ugreen Nexode 100W 4-Port GaN Fast Charger,Power & Hubs,2,2290.0,0.0,85.0,4665.0,4.5,No
+ORD-30051,2026-02-28,CUST-3412,Shopee,Calabarzon,GCash,Baseus 11-in-1 USB-C Docking Station Hub,Power & Hubs,1,2450.0,0.0,85.0,2535.0,4.5,No
+ORD-30051,2026-02-28,CUST-3412,Shopee,Calabarzon,GCash,Govee Glide RGBIC LED Wall Light Bars Kit,Lighting,1,3890.0,0.0,85.0,3975.0,4.5,No
+ORD-30051,2026-02-28,CUST-3412,Shopee,Calabarzon,GCash,FIFINE AmpliGame AM8 USB/XLR Dynamic Podcast Microphone,Audio,1,2590.0,0.0,85.0,2675.0,4.5,No
+ORD-30052,2026-07-27,CUST-3029,Amazon,Pampanga,Bank Transfer,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,1,8950.0,0.0,85.0,9035.0,4.5,No
+ORD-30052,2026-07-27,CUST-3029,Amazon,Pampanga,Bank Transfer,Custom PBT Cherry Profile Keycap Set 136 Keys,Keycaps,1,1290.0,0.0,85.0,1375.0,4.5,No
+ORD-30053,2026-06-01,CUST-3398,Shopee,Cebu,Credit Card,RK ROYAL KLUDGE RK84 75% Triple Mode Mechanical Keyboard,Keyboards,1,2690.0,0.0,85.0,2775.0,4.7,No
+ORD-30053,2026-06-01,CUST-3398,Shopee,Cebu,Credit Card,8BitDo Pro 2 Bluetooth Wireless Gamepad,Controllers,1,2150.0,0.0,85.0,2235.0,4.7,No
+ORD-30053,2026-06-01,CUST-3398,Shopee,Cebu,Credit Card,Quntis Computer Monitor Lamp Bar Auto-Dimming,Lighting,1,1590.0,0.0,85.0,1675.0,4.7,No
+ORD-30054,2026-03-03,CUST-3238,Shopee,Metro Manila,GCash,Logitech G Pro X Superlight 2 Wireless Gaming Mouse,Mice,2,7290.0,0.0,0.0,14580.0,4.5,No
+ORD-30054,2026-03-03,CUST-3238,Shopee,Metro Manila,GCash,SteelSeries QcK Heavy XL Cloth Gaming Mousepad,Desk Mats,2,1450.0,0.0,0.0,2900.0,4.5,No
+ORD-30054,2026-03-03,CUST-3238,Shopee,Metro Manila,GCash,HyperX Cloud III Wireless Gaming Headset,Audio,1,5990.0,0.0,0.0,5990.0,4.5,No
+ORD-30055,2026-07-12,CUST-3474,Lazada,Cebu,Credit Card,Ugreen Nexode 100W 4-Port GaN Fast Charger,Power & Hubs,1,2290.0,0.0,85.0,2375.0,4.7,No
+ORD-30056,2026-01-08,CUST-3084,Shopee,Pampanga,Maya,BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller,Lighting,1,8490.0,0.0,85.0,8575.0,4.4,No
+ORD-30056,2026-01-08,CUST-3084,Shopee,Pampanga,Maya,Grovemade Felt Desk Mat Charcoal Large,Desk Mats,1,4350.0,0.0,85.0,4435.0,4.4,No
+ORD-30056,2026-01-08,CUST-3084,Shopee,Pampanga,Maya,Custom PBT Cherry Profile Keycap Set 136 Keys,Keycaps,2,1290.0,0.0,85.0,2665.0,4.4,No
+ORD-30057,2026-06-21,CUST-3377,Shopee,Calabarzon,Bank Transfer,RK ROYAL KLUDGE RK84 75% Triple Mode Mechanical Keyboard,Keyboards,1,2690.0,0.0,85.0,2775.0,4.8,No
+ORD-30058,2026-06-14,CUST-3427,Lazada,Central Luzon,COD,RK ROYAL KLUDGE RK84 75% Triple Mode Mechanical Keyboard,Keyboards,2,2690.0,0.0,85.0,5465.0,4.9,No
+ORD-30058,2026-06-14,CUST-3427,Lazada,Central Luzon,COD,8BitDo Pro 2 Bluetooth Wireless Gamepad,Controllers,2,2150.0,0.0,85.0,4385.0,4.9,No
+ORD-30059,2026-09-07,CUST-3309,Shopee,Cebu,Maya,Custom PBT Cherry Profile Keycap Set 136 Keys,Keycaps,2,1290.0,0.0,85.0,2665.0,4.6,No
+ORD-30059,2026-09-07,CUST-3309,Shopee,Cebu,Maya,FIFINE AmpliGame AM8 USB/XLR Dynamic Podcast Microphone,Audio,2,2590.0,0.0,85.0,5265.0,4.6,No
+ORD-30059,2026-09-07,CUST-3309,Shopee,Cebu,Maya,Baseus 11-in-1 USB-C Docking Station Hub,Power & Hubs,1,2450.0,0.0,85.0,2535.0,4.6,No
+ORD-30059,2026-09-07,CUST-3309,Shopee,Cebu,Maya,RK ROYAL KLUDGE RK84 75% Triple Mode Mechanical Keyboard,Keyboards,2,2690.0,0.0,85.0,5465.0,4.6,No
+ORD-30060,2026-10-09,CUST-3404,Shopee,Calabarzon,Credit Card,Ugreen Nexode 100W 4-Port GaN Fast Charger,Power & Hubs,1,2290.0,114.5,85.0,2260.5,4.4,Yes
+ORD-30060,2026-10-09,CUST-3404,Shopee,Calabarzon,Credit Card,Baseus 11-in-1 USB-C Docking Station Hub,Power & Hubs,1,2450.0,0.0,85.0,2535.0,4.4,Yes
+ORD-30061,2026-08-20,CUST-3349,Amazon,Davao,COD,Baseus 11-in-1 USB-C Docking Station Hub,Power & Hubs,1,2450.0,0.0,85.0,2535.0,4.2,No
+ORD-30061,2026-08-20,CUST-3349,Amazon,Davao,COD,Ugreen Nexode 100W 4-Port GaN Fast Charger,Power & Hubs,1,2290.0,0.0,85.0,2375.0,4.2,No
+ORD-30062,2026-05-03,CUST-3143,Amazon,Metro Manila,Credit Card,Moondrop Blessing 3 1DD+4BA In-Ear Monitors IEM,Audio,1,14950.0,0.0,0.0,14950.0,4.8,No
+ORD-30062,2026-05-03,CUST-3143,Amazon,Metro Manila,Credit Card,RK ROYAL KLUDGE RK84 75% Triple Mode Mechanical Keyboard,Keyboards,2,2690.0,0.0,0.0,5380.0,4.8,No
+ORD-30063,2026-09-12,CUST-3203,Shopee,Metro Manila,Maya,FIFINE AmpliGame AM8 USB/XLR Dynamic Podcast Microphone,Audio,2,2590.0,0.0,0.0,5180.0,4.3,No
+ORD-30064,2026-09-27,CUST-3125,Shopee,Metro Manila,Bank Transfer,Pulsar X2V2 Wireless Gaming Mouse Lightweight,Mice,1,4890.0,0.0,0.0,4890.0,4.7,No
+ORD-30064,2026-09-27,CUST-3125,Shopee,Metro Manila,Bank Transfer,Custom PBT Cherry Profile Keycap Set 136 Keys,Keycaps,1,1290.0,0.0,0.0,1290.0,4.7,No
+ORD-30064,2026-09-27,CUST-3125,Shopee,Metro Manila,Bank Transfer,Quntis Computer Monitor Lamp Bar Auto-Dimming,Lighting,1,1590.0,0.0,0.0,1590.0,4.7,No
+ORD-30064,2026-09-27,CUST-3125,Shopee,Metro Manila,Bank Transfer,Moondrop Blessing 3 1DD+4BA In-Ear Monitors IEM,Audio,1,14950.0,0.0,0.0,14950.0,4.7,No
+ORD-30065,2026-06-02,CUST-3266,Shopee,Davao,Bank Transfer,Ugreen Nexode 100W 4-Port GaN Fast Charger,Power & Hubs,1,2290.0,0.0,85.0,2375.0,4.3,No
+ORD-30065,2026-06-02,CUST-3266,Shopee,Davao,Bank Transfer,Custom PBT Cherry Profile Keycap Set 136 Keys,Keycaps,1,1290.0,0.0,85.0,1375.0,4.3,No
+ORD-30065,2026-06-02,CUST-3266,Shopee,Davao,Bank Transfer,BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller,Lighting,1,8490.0,0.0,85.0,8575.0,4.3,No
+ORD-30065,2026-06-02,CUST-3266,Shopee,Davao,Bank Transfer,Baseus 11-in-1 USB-C Docking Station Hub,Power & Hubs,1,2450.0,0.0,85.0,2535.0,4.3,No
+ORD-30066,2026-02-17,CUST-3136,Amazon,Cebu,Credit Card,Logitech G Pro X Superlight 2 Wireless Gaming Mouse,Mice,1,7290.0,0.0,85.0,7375.0,4.6,No
+ORD-30067,2026-05-05,CUST-3193,Shopee,Calabarzon,Maya,Custom PBT Cherry Profile Keycap Set 136 Keys,Keycaps,1,1290.0,0.0,85.0,1375.0,4.7,No
+ORD-30067,2026-05-05,CUST-3193,Shopee,Calabarzon,Maya,Govee Glide RGBIC LED Wall Light Bars Kit,Lighting,1,3890.0,0.0,85.0,3975.0,4.7,No
+ORD-30067,2026-05-05,CUST-3193,Shopee,Calabarzon,Maya,BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller,Lighting,2,8490.0,0.0,85.0,17065.0,4.7,No
+ORD-30067,2026-05-05,CUST-3193,Shopee,Calabarzon,Maya,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,1,8950.0,0.0,85.0,9035.0,4.7,No
+ORD-30067,2026-05-05,CUST-3193,Shopee,Calabarzon,Maya,Pulsar X2V2 Wireless Gaming Mouse Lightweight,Mice,1,4890.0,0.0,85.0,4975.0,4.7,No
+ORD-30068,2026-01-22,CUST-3015,Shopee,Metro Manila,Credit Card,Quntis Computer Monitor Lamp Bar Auto-Dimming,Lighting,1,1590.0,0.0,0.0,1590.0,4.5,No
+ORD-30068,2026-01-22,CUST-3015,Shopee,Metro Manila,Credit Card,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,1,8950.0,0.0,0.0,8950.0,4.5,No
+ORD-30069,2026-02-07,CUST-3347,Lazada,Davao,COD,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,1,8950.0,0.0,85.0,9035.0,4.8,No
+ORD-30070,2026-07-29,CUST-3446,Shopee,Cebu,COD,Logitech G Pro X Superlight 2 Wireless Gaming Mouse,Mice,1,7290.0,0.0,85.0,7375.0,4.4,No
+ORD-30071,2026-03-13,CUST-3345,Shopee,Calabarzon,Bank Transfer,Ugreen Nexode 100W 4-Port GaN Fast Charger,Power & Hubs,1,2290.0,0.0,85.0,2375.0,4.3,No
+ORD-30072,2026-05-11,CUST-3366,Shopee,Metro Manila,Maya,Grovemade Felt Desk Mat Charcoal Large,Desk Mats,2,4350.0,0.0,0.0,8700.0,4.9,No
+ORD-30073,2026-05-24,CUST-3469,Lazada,Metro Manila,Bank Transfer,BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller,Lighting,1,8490.0,0.0,0.0,8490.0,4.4,Yes
+ORD-30073,2026-05-24,CUST-3469,Lazada,Metro Manila,Bank Transfer,Grovemade Felt Desk Mat Charcoal Large,Desk Mats,1,4350.0,652.5,0.0,3697.5,4.4,Yes
+ORD-30074,2026-06-09,CUST-3414,Shopee,Cebu,GCash,Logitech G Pro X Superlight 2 Wireless Gaming Mouse,Mice,1,7290.0,0.0,85.0,7375.0,5.0,No
+ORD-30074,2026-06-09,CUST-3414,Shopee,Cebu,GCash,SteelSeries QcK Heavy XL Cloth Gaming Mousepad,Desk Mats,1,1450.0,0.0,85.0,1535.0,5.0,No
+ORD-30074,2026-06-09,CUST-3414,Shopee,Cebu,GCash,HyperX Cloud III Wireless Gaming Headset,Audio,1,5990.0,0.0,85.0,6075.0,5.0,No
+ORD-30075,2026-01-02,CUST-3141,Shopee,Davao,Bank Transfer,Pulsar X2V2 Wireless Gaming Mouse Lightweight,Mice,1,4890.0,0.0,85.0,4975.0,4.3,No
+ORD-30076,2026-05-09,CUST-3058,Shopee,Central Luzon,COD,FIFINE AmpliGame AM8 USB/XLR Dynamic Podcast Microphone,Audio,1,2590.0,0.0,85.0,2675.0,4.2,No
+ORD-30077,2026-05-12,CUST-3248,Shopee,Metro Manila,Bank Transfer,FIFINE AmpliGame AM8 USB/XLR Dynamic Podcast Microphone,Audio,1,2590.0,0.0,0.0,2590.0,4.4,No
+ORD-30077,2026-05-12,CUST-3248,Shopee,Metro Manila,Bank Transfer,Elgato Stream Deck MK.2 15-Key Controller,Controllers,1,7450.0,0.0,0.0,7450.0,4.4,No
+ORD-30077,2026-05-12,CUST-3248,Shopee,Metro Manila,Bank Transfer,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,1,8950.0,0.0,0.0,8950.0,4.4,No
+ORD-30078,2026-07-06,CUST-3246,Lazada,Cebu,GCash,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,2,8950.0,0.0,85.0,17985.0,5.0,No
+ORD-30078,2026-07-06,CUST-3246,Lazada,Cebu,GCash,Custom PBT Cherry Profile Keycap Set 136 Keys,Keycaps,2,1290.0,0.0,85.0,2665.0,5.0,No
+ORD-30078,2026-07-06,CUST-3246,Lazada,Cebu,GCash,Krytox 205g0 Mechanical Keyboard Switch Lube Kit,Keyboard Mods,1,650.0,0.0,85.0,735.0,5.0,No
+ORD-30079,2026-02-15,CUST-3492,Amazon,Cebu,GCash,Ugreen Nexode 100W 4-Port GaN Fast Charger,Power & Hubs,1,2290.0,0.0,85.0,2375.0,5.0,No
+ORD-30079,2026-02-15,CUST-3492,Amazon,Cebu,GCash,Baseus 11-in-1 USB-C Docking Station Hub,Power & Hubs,1,2450.0,0.0,85.0,2535.0,5.0,No
+ORD-30079,2026-02-15,CUST-3492,Amazon,Cebu,GCash,NB North Bayou F80 Dual Monitor Desk Mount Arm,Mounts & Stands,1,1650.0,0.0,85.0,1735.0,5.0,No
+ORD-30080,2026-07-25,CUST-3058,Shopee,Calabarzon,GCash,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,1,8950.0,895.0,85.0,8140.0,4.8,Yes
+ORD-30080,2026-07-25,CUST-3058,Shopee,Calabarzon,GCash,Krytox 205g0 Mechanical Keyboard Switch Lube Kit,Keyboard Mods,1,650.0,97.5,85.0,637.5,4.8,Yes
+ORD-30080,2026-07-25,CUST-3058,Shopee,Calabarzon,GCash,RK ROYAL KLUDGE RK84 75% Triple Mode Mechanical Keyboard,Keyboards,1,2690.0,0.0,85.0,2775.0,4.8,Yes
+ORD-30080,2026-07-25,CUST-3058,Shopee,Calabarzon,GCash,Pulsar X2V2 Wireless Gaming Mouse Lightweight,Mice,2,4890.0,0.0,85.0,9865.0,4.8,Yes
+ORD-30081,2026-07-16,CUST-3343,Lazada,Metro Manila,Maya,BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller,Lighting,2,8490.0,0.0,0.0,16980.0,4.4,No
+ORD-30081,2026-07-16,CUST-3343,Lazada,Metro Manila,Maya,Grovemade Felt Desk Mat Charcoal Large,Desk Mats,1,4350.0,0.0,0.0,4350.0,4.4,No
+ORD-30082,2026-03-29,CUST-3473,Lazada,Metro Manila,Maya,RK ROYAL KLUDGE RK84 75% Triple Mode Mechanical Keyboard,Keyboards,1,2690.0,0.0,0.0,2690.0,4.9,No
+ORD-30082,2026-03-29,CUST-3473,Lazada,Metro Manila,Maya,8BitDo Pro 2 Bluetooth Wireless Gamepad,Controllers,1,2150.0,0.0,0.0,2150.0,4.9,No
+ORD-30082,2026-03-29,CUST-3473,Lazada,Metro Manila,Maya,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,1,8950.0,0.0,0.0,8950.0,4.9,No
+ORD-30083,2026-03-15,CUST-3324,Shopee,Cebu,Maya,Ugreen Nexode 100W 4-Port GaN Fast Charger,Power & Hubs,2,2290.0,0.0,85.0,4665.0,4.3,No
+ORD-30083,2026-03-15,CUST-3324,Shopee,Cebu,Maya,Baseus 11-in-1 USB-C Docking Station Hub,Power & Hubs,1,2450.0,0.0,85.0,2535.0,4.3,No
+ORD-30083,2026-03-15,CUST-3324,Shopee,Cebu,Maya,Grovemade Felt Desk Mat Charcoal Large,Desk Mats,1,4350.0,0.0,85.0,4435.0,4.3,No
+ORD-30083,2026-03-15,CUST-3324,Shopee,Cebu,Maya,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,2,8950.0,0.0,85.0,17985.0,4.3,No
+ORD-30084,2026-06-29,CUST-3047,Amazon,Cebu,Bank Transfer,FIFINE AmpliGame AM8 USB/XLR Dynamic Podcast Microphone,Audio,1,2590.0,259.0,85.0,2416.0,4.9,Yes
+ORD-30084,2026-06-29,CUST-3047,Amazon,Cebu,Bank Transfer,RK ROYAL KLUDGE RK84 75% Triple Mode Mechanical Keyboard,Keyboards,1,2690.0,403.5,85.0,2371.5,4.9,Yes
+ORD-30085,2026-03-12,CUST-3338,Amazon,Calabarzon,Bank Transfer,NB North Bayou F80 Dual Monitor Desk Mount Arm,Mounts & Stands,2,1650.0,0.0,85.0,3385.0,4.9,No
+ORD-30085,2026-03-12,CUST-3338,Amazon,Calabarzon,Bank Transfer,Ugreen Nexode 100W 4-Port GaN Fast Charger,Power & Hubs,1,2290.0,0.0,85.0,2375.0,4.9,No
+ORD-30085,2026-03-12,CUST-3338,Amazon,Calabarzon,Bank Transfer,Elgato Stream Deck MK.2 15-Key Controller,Controllers,2,7450.0,0.0,85.0,14985.0,4.9,No
+ORD-30086,2026-04-10,CUST-3456,Shopee,Pampanga,COD,Govee Glide RGBIC LED Wall Light Bars Kit,Lighting,1,3890.0,194.5,85.0,3780.5,5.0,Yes
+ORD-30086,2026-04-10,CUST-3456,Shopee,Pampanga,COD,Grovemade Felt Desk Mat Charcoal Large,Desk Mats,2,4350.0,652.5,85.0,7480.0,5.0,Yes
+ORD-30087,2026-07-07,CUST-3018,Lazada,Metro Manila,COD,BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller,Lighting,1,8490.0,0.0,0.0,8490.0,4.7,Yes
+ORD-30087,2026-07-07,CUST-3018,Lazada,Metro Manila,COD,Grovemade Felt Desk Mat Charcoal Large,Desk Mats,1,4350.0,217.5,0.0,4132.5,4.7,Yes
+ORD-30087,2026-07-07,CUST-3018,Lazada,Metro Manila,COD,Logitech G Pro X Superlight 2 Wireless Gaming Mouse,Mice,2,7290.0,1093.5,0.0,12393.0,4.7,Yes
+ORD-30088,2026-04-28,CUST-3245,Shopee,Cebu,Maya,RK ROYAL KLUDGE RK84 75% Triple Mode Mechanical Keyboard,Keyboards,1,2690.0,0.0,85.0,2775.0,4.7,No
+ORD-30089,2026-06-29,CUST-3167,Shopee,Pampanga,Maya,Quntis Computer Monitor Lamp Bar Auto-Dimming,Lighting,1,1590.0,0.0,85.0,1675.0,4.4,No
+ORD-30089,2026-06-29,CUST-3167,Shopee,Pampanga,Maya,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,1,8950.0,0.0,85.0,9035.0,4.4,No
+ORD-30090,2026-07-14,CUST-3462,Shopee,Metro Manila,Credit Card,FIFINE AmpliGame AM8 USB/XLR Dynamic Podcast Microphone,Audio,1,2590.0,0.0,0.0,2590.0,4.8,No
+ORD-30090,2026-07-14,CUST-3462,Shopee,Metro Manila,Credit Card,HyperX Cloud III Wireless Gaming Headset,Audio,1,5990.0,0.0,0.0,5990.0,4.8,No
+ORD-30090,2026-07-14,CUST-3462,Shopee,Metro Manila,Credit Card,SteelSeries QcK Heavy XL Cloth Gaming Mousepad,Desk Mats,1,1450.0,0.0,0.0,1450.0,4.8,No
+ORD-30091,2026-08-29,CUST-3031,Shopee,Pampanga,Maya,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,1,8950.0,895.0,85.0,8140.0,4.5,Yes
+ORD-30092,2026-10-12,CUST-3334,Shopee,Metro Manila,Bank Transfer,Divoom Ditoo Retro Pixel Art Smart Speaker,Desk Decor,2,4490.0,0.0,0.0,8980.0,4.4,No
+ORD-30093,2026-09-04,CUST-3102,Amazon,Central Luzon,Bank Transfer,SteelSeries QcK Heavy XL Cloth Gaming Mousepad,Desk Mats,1,1450.0,0.0,85.0,1535.0,4.4,Yes
+ORD-30093,2026-09-04,CUST-3102,Amazon,Central Luzon,Bank Transfer,Pulsar X2V2 Wireless Gaming Mouse Lightweight,Mice,2,4890.0,489.0,85.0,8887.0,4.4,Yes
+ORD-30093,2026-09-04,CUST-3102,Amazon,Central Luzon,Bank Transfer,BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller,Lighting,1,8490.0,1273.5,85.0,7301.5,4.4,Yes
+ORD-30094,2026-04-22,CUST-3377,Lazada,Pampanga,Maya,BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller,Lighting,1,8490.0,0.0,85.0,8575.0,4.3,No
+ORD-30094,2026-04-22,CUST-3377,Lazada,Pampanga,Maya,Grovemade Felt Desk Mat Charcoal Large,Desk Mats,1,4350.0,0.0,85.0,4435.0,4.3,No
+ORD-30095,2026-01-18,CUST-3253,Amazon,Central Luzon,Maya,Logitech G Pro X Superlight 2 Wireless Gaming Mouse,Mice,2,7290.0,0.0,85.0,14665.0,4.9,No
+ORD-30095,2026-01-18,CUST-3253,Amazon,Central Luzon,Maya,Elgato Stream Deck MK.2 15-Key Controller,Controllers,1,7450.0,0.0,85.0,7535.0,4.9,No
+ORD-30096,2026-04-21,CUST-3226,Amazon,Pampanga,Maya,BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller,Lighting,1,8490.0,849.0,85.0,7726.0,4.9,Yes
+ORD-30096,2026-04-21,CUST-3226,Amazon,Pampanga,Maya,Krytox 205g0 Mechanical Keyboard Switch Lube Kit,Keyboard Mods,2,650.0,32.5,85.0,1320.0,4.9,Yes
+ORD-30096,2026-04-21,CUST-3226,Amazon,Pampanga,Maya,RK ROYAL KLUDGE RK84 75% Triple Mode Mechanical Keyboard,Keyboards,1,2690.0,0.0,85.0,2775.0,4.9,Yes
+ORD-30096,2026-04-21,CUST-3226,Amazon,Pampanga,Maya,Baseus 11-in-1 USB-C Docking Station Hub,Power & Hubs,1,2450.0,367.5,85.0,2167.5,4.9,Yes
+ORD-30097,2026-08-31,CUST-3013,Lazada,Calabarzon,Maya,Logitech G Pro X Superlight 2 Wireless Gaming Mouse,Mice,1,7290.0,0.0,85.0,7375.0,4.8,Yes
+ORD-30098,2026-05-20,CUST-3033,Shopee,Central Luzon,GCash,RK ROYAL KLUDGE RK84 75% Triple Mode Mechanical Keyboard,Keyboards,1,2690.0,0.0,85.0,2775.0,4.7,No
+ORD-30098,2026-05-20,CUST-3033,Shopee,Central Luzon,GCash,8BitDo Pro 2 Bluetooth Wireless Gamepad,Controllers,1,2150.0,0.0,85.0,2235.0,4.7,No
+ORD-30098,2026-05-20,CUST-3033,Shopee,Central Luzon,GCash,Quntis Computer Monitor Lamp Bar Auto-Dimming,Lighting,2,1590.0,0.0,85.0,3265.0,4.7,No
+ORD-30099,2026-04-18,CUST-3465,Shopee,Calabarzon,COD,FIFINE AmpliGame AM8 USB/XLR Dynamic Podcast Microphone,Audio,1,2590.0,0.0,85.0,2675.0,4.9,Yes
+ORD-30099,2026-04-18,CUST-3465,Shopee,Calabarzon,COD,Elgato Stream Deck MK.2 15-Key Controller,Controllers,1,7450.0,1117.5,85.0,6417.5,4.9,Yes
+ORD-30100,2026-04-19,CUST-3273,Shopee,Metro Manila,Credit Card,BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller,Lighting,2,8490.0,0.0,0.0,16980.0,4.5,No
+ORD-30100,2026-04-19,CUST-3273,Shopee,Metro Manila,Credit Card,Grovemade Felt Desk Mat Charcoal Large,Desk Mats,1,4350.0,0.0,0.0,4350.0,4.5,No
+ORD-30100,2026-04-19,CUST-3273,Shopee,Metro Manila,Credit Card,Custom PBT Cherry Profile Keycap Set 136 Keys,Keycaps,1,1290.0,0.0,0.0,1290.0,4.5,No
+ORD-30100,2026-04-19,CUST-3273,Shopee,Metro Manila,Credit Card,HyperX Cloud III Wireless Gaming Headset,Audio,1,5990.0,0.0,0.0,5990.0,4.5,No
+ORD-30101,2026-10-07,CUST-3134,Lazada,Cebu,GCash,BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller,Lighting,1,8490.0,0.0,85.0,8575.0,4.5,No
+ORD-30101,2026-10-07,CUST-3134,Lazada,Cebu,GCash,Grovemade Felt Desk Mat Charcoal Large,Desk Mats,1,4350.0,0.0,85.0,4435.0,4.5,No
+ORD-30102,2026-06-30,CUST-3016,Shopee,Metro Manila,Bank Transfer,Ugreen Nexode 100W 4-Port GaN Fast Charger,Power & Hubs,1,2290.0,0.0,0.0,2290.0,4.3,No
+ORD-30102,2026-06-30,CUST-3016,Shopee,Metro Manila,Bank Transfer,Baseus 11-in-1 USB-C Docking Station Hub,Power & Hubs,1,2450.0,0.0,0.0,2450.0,4.3,No
+ORD-30102,2026-06-30,CUST-3016,Shopee,Metro Manila,Bank Transfer,Divoom Ditoo Retro Pixel Art Smart Speaker,Desk Decor,2,4490.0,0.0,0.0,8980.0,4.3,No
+ORD-30102,2026-06-30,CUST-3016,Shopee,Metro Manila,Bank Transfer,Moondrop Blessing 3 1DD+4BA In-Ear Monitors IEM,Audio,1,14950.0,0.0,0.0,14950.0,4.3,No
+ORD-30102,2026-06-30,CUST-3016,Shopee,Metro Manila,Bank Transfer,BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller,Lighting,2,8490.0,0.0,0.0,16980.0,4.3,No
+ORD-30103,2026-03-10,CUST-3362,Shopee,Metro Manila,Maya,FIFINE AmpliGame AM8 USB/XLR Dynamic Podcast Microphone,Audio,1,2590.0,0.0,0.0,2590.0,4.9,No
+ORD-30103,2026-03-10,CUST-3362,Shopee,Metro Manila,Maya,Elgato Stream Deck MK.2 15-Key Controller,Controllers,1,7450.0,0.0,0.0,7450.0,4.9,No
+ORD-30103,2026-03-10,CUST-3362,Shopee,Metro Manila,Maya,Quntis Computer Monitor Lamp Bar Auto-Dimming,Lighting,1,1590.0,0.0,0.0,1590.0,4.9,No
+ORD-30103,2026-03-10,CUST-3362,Shopee,Metro Manila,Maya,Moondrop Blessing 3 1DD+4BA In-Ear Monitors IEM,Audio,1,14950.0,0.0,0.0,14950.0,4.9,No
+ORD-30103,2026-03-10,CUST-3362,Shopee,Metro Manila,Maya,Govee Glide RGBIC LED Wall Light Bars Kit,Lighting,1,3890.0,0.0,0.0,3890.0,4.9,No
+ORD-30104,2026-03-05,CUST-3123,Shopee,Metro Manila,Maya,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,1,8950.0,895.0,0.0,8055.0,4.2,Yes
+ORD-30104,2026-03-05,CUST-3123,Shopee,Metro Manila,Maya,Custom PBT Cherry Profile Keycap Set 136 Keys,Keycaps,1,1290.0,0.0,0.0,1290.0,4.2,Yes
+ORD-30105,2026-07-27,CUST-3249,Shopee,Metro Manila,Bank Transfer,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,1,8950.0,895.0,0.0,8055.0,4.3,Yes
+ORD-30105,2026-07-27,CUST-3249,Shopee,Metro Manila,Bank Transfer,Custom PBT Cherry Profile Keycap Set 136 Keys,Keycaps,1,1290.0,0.0,0.0,1290.0,4.3,Yes
+ORD-30106,2026-08-06,CUST-3270,Shopee,Davao,Bank Transfer,BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller,Lighting,1,8490.0,0.0,85.0,8575.0,4.5,No
+ORD-30106,2026-08-06,CUST-3270,Shopee,Davao,Bank Transfer,Grovemade Felt Desk Mat Charcoal Large,Desk Mats,1,4350.0,0.0,85.0,4435.0,4.5,No
+ORD-30106,2026-08-06,CUST-3270,Shopee,Davao,Bank Transfer,Pulsar X2V2 Wireless Gaming Mouse Lightweight,Mice,1,4890.0,0.0,85.0,4975.0,4.5,No
+ORD-30107,2026-05-24,CUST-3072,Shopee,Metro Manila,COD,BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller,Lighting,1,8490.0,1273.5,0.0,7216.5,5.0,Yes
+ORD-30107,2026-05-24,CUST-3072,Shopee,Metro Manila,COD,Grovemade Felt Desk Mat Charcoal Large,Desk Mats,1,4350.0,435.0,0.0,3915.0,5.0,Yes
+ORD-30108,2026-04-14,CUST-3270,Shopee,Pampanga,Credit Card,FIFINE AmpliGame AM8 USB/XLR Dynamic Podcast Microphone,Audio,1,2590.0,129.5,85.0,2545.5,4.7,Yes
+ORD-30108,2026-04-14,CUST-3270,Shopee,Pampanga,Credit Card,Baseus 11-in-1 USB-C Docking Station Hub,Power & Hubs,1,2450.0,245.0,85.0,2290.0,4.7,Yes
+ORD-30109,2026-06-19,CUST-3277,Lazada,Pampanga,Credit Card,Custom PBT Cherry Profile Keycap Set 136 Keys,Keycaps,2,1290.0,0.0,85.0,2665.0,4.4,No
+ORD-30109,2026-06-19,CUST-3277,Lazada,Pampanga,Credit Card,Pulsar X2V2 Wireless Gaming Mouse Lightweight,Mice,1,4890.0,0.0,85.0,4975.0,4.4,No
+ORD-30110,2026-02-12,CUST-3338,Shopee,Metro Manila,Maya,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,1,8950.0,0.0,0.0,8950.0,4.3,Yes
+ORD-30110,2026-02-12,CUST-3338,Shopee,Metro Manila,Maya,Custom PBT Cherry Profile Keycap Set 136 Keys,Keycaps,1,1290.0,193.5,0.0,1096.5,4.3,Yes
+ORD-30110,2026-02-12,CUST-3338,Shopee,Metro Manila,Maya,Krytox 205g0 Mechanical Keyboard Switch Lube Kit,Keyboard Mods,1,650.0,0.0,0.0,650.0,4.3,Yes
+ORD-30111,2026-04-09,CUST-3490,Shopee,Davao,GCash,Elgato Stream Deck MK.2 15-Key Controller,Controllers,1,7450.0,0.0,85.0,7535.0,4.7,No
+ORD-30111,2026-04-09,CUST-3490,Shopee,Davao,GCash,8BitDo Pro 2 Bluetooth Wireless Gamepad,Controllers,1,2150.0,0.0,85.0,2235.0,4.7,No
+ORD-30111,2026-04-09,CUST-3490,Shopee,Davao,GCash,Moondrop Blessing 3 1DD+4BA In-Ear Monitors IEM,Audio,1,14950.0,0.0,85.0,15035.0,4.7,No
+ORD-30111,2026-04-09,CUST-3490,Shopee,Davao,GCash,Govee Glide RGBIC LED Wall Light Bars Kit,Lighting,1,3890.0,0.0,85.0,3975.0,4.7,No
+ORD-30112,2026-03-10,CUST-3118,Shopee,Calabarzon,Credit Card,Quntis Computer Monitor Lamp Bar Auto-Dimming,Lighting,2,1590.0,0.0,85.0,3265.0,4.9,No
+ORD-30113,2026-01-02,CUST-3114,Shopee,Central Luzon,Credit Card,BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller,Lighting,1,8490.0,0.0,85.0,8575.0,4.3,No
+ORD-30114,2026-01-04,CUST-3333,Lazada,Central Luzon,GCash,Logitech G Pro X Superlight 2 Wireless Gaming Mouse,Mice,1,7290.0,0.0,85.0,7375.0,4.4,No
+ORD-30114,2026-01-04,CUST-3333,Lazada,Central Luzon,GCash,SteelSeries QcK Heavy XL Cloth Gaming Mousepad,Desk Mats,1,1450.0,0.0,85.0,1535.0,4.4,No
+ORD-30114,2026-01-04,CUST-3333,Lazada,Central Luzon,GCash,HyperX Cloud III Wireless Gaming Headset,Audio,1,5990.0,0.0,85.0,6075.0,4.4,No
+ORD-30114,2026-01-04,CUST-3333,Lazada,Central Luzon,GCash,Pulsar X2V2 Wireless Gaming Mouse Lightweight,Mice,1,4890.0,0.0,85.0,4975.0,4.4,No
+ORD-30114,2026-01-04,CUST-3333,Lazada,Central Luzon,GCash,Elgato Stream Deck MK.2 15-Key Controller,Controllers,1,7450.0,0.0,85.0,7535.0,4.4,No
+ORD-30115,2026-09-04,CUST-3136,Lazada,Metro Manila,Maya,Govee Glide RGBIC LED Wall Light Bars Kit,Lighting,1,3890.0,0.0,0.0,3890.0,4.3,Yes
+ORD-30115,2026-09-04,CUST-3136,Lazada,Metro Manila,Maya,Elgato Stream Deck MK.2 15-Key Controller,Controllers,1,7450.0,745.0,0.0,6705.0,4.3,Yes
+ORD-30115,2026-09-04,CUST-3136,Lazada,Metro Manila,Maya,Grovemade Felt Desk Mat Charcoal Large,Desk Mats,1,4350.0,435.0,0.0,3915.0,4.3,Yes
+ORD-30116,2026-05-09,CUST-3090,Shopee,Cebu,COD,Logitech G Pro X Superlight 2 Wireless Gaming Mouse,Mice,1,7290.0,0.0,85.0,7375.0,4.3,No
+ORD-30116,2026-05-09,CUST-3090,Shopee,Cebu,COD,Quntis Computer Monitor Lamp Bar Auto-Dimming,Lighting,1,1590.0,0.0,85.0,1675.0,4.3,No
+ORD-30117,2026-03-07,CUST-3197,Lazada,Central Luzon,Credit Card,FIFINE AmpliGame AM8 USB/XLR Dynamic Podcast Microphone,Audio,1,2590.0,0.0,85.0,2675.0,4.6,No
+ORD-30117,2026-03-07,CUST-3197,Lazada,Central Luzon,Credit Card,Ugreen Nexode 100W 4-Port GaN Fast Charger,Power & Hubs,1,2290.0,0.0,85.0,2375.0,4.6,No
+ORD-30117,2026-03-07,CUST-3197,Lazada,Central Luzon,Credit Card,Baseus 11-in-1 USB-C Docking Station Hub,Power & Hubs,1,2450.0,0.0,85.0,2535.0,4.6,No
+ORD-30118,2026-10-12,CUST-3046,Amazon,Calabarzon,GCash,Ugreen Nexode 100W 4-Port GaN Fast Charger,Power & Hubs,2,2290.0,0.0,85.0,4665.0,4.8,Yes
+ORD-30118,2026-10-12,CUST-3046,Amazon,Calabarzon,GCash,Baseus 11-in-1 USB-C Docking Station Hub,Power & Hubs,1,2450.0,367.5,85.0,2167.5,4.8,Yes
+ORD-30119,2026-05-16,CUST-3185,Shopee,Metro Manila,Credit Card,RK ROYAL KLUDGE RK84 75% Triple Mode Mechanical Keyboard,Keyboards,1,2690.0,0.0,0.0,2690.0,4.4,No
+ORD-30119,2026-05-16,CUST-3185,Shopee,Metro Manila,Credit Card,8BitDo Pro 2 Bluetooth Wireless Gamepad,Controllers,1,2150.0,0.0,0.0,2150.0,4.4,No
+ORD-30119,2026-05-16,CUST-3185,Shopee,Metro Manila,Credit Card,SteelSeries QcK Heavy XL Cloth Gaming Mousepad,Desk Mats,1,1450.0,0.0,0.0,1450.0,4.4,No
+ORD-30119,2026-05-16,CUST-3185,Shopee,Metro Manila,Credit Card,FIFINE AmpliGame AM8 USB/XLR Dynamic Podcast Microphone,Audio,1,2590.0,0.0,0.0,2590.0,4.4,No
+ORD-30119,2026-05-16,CUST-3185,Shopee,Metro Manila,Credit Card,BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller,Lighting,1,8490.0,0.0,0.0,8490.0,4.4,No
+ORD-30120,2026-05-11,CUST-3401,Lazada,Metro Manila,COD,Ugreen Nexode 100W 4-Port GaN Fast Charger,Power & Hubs,1,2290.0,0.0,0.0,2290.0,4.4,No
+ORD-30121,2026-10-25,CUST-3193,Shopee,Calabarzon,Maya,NB North Bayou F80 Dual Monitor Desk Mount Arm,Mounts & Stands,1,1650.0,0.0,85.0,1735.0,4.5,No
+ORD-30121,2026-10-25,CUST-3193,Shopee,Calabarzon,Maya,Baseus 11-in-1 USB-C Docking Station Hub,Power & Hubs,1,2450.0,0.0,85.0,2535.0,4.5,No
+ORD-30122,2026-07-30,CUST-3418,Shopee,Cebu,Maya,Elgato Stream Deck MK.2 15-Key Controller,Controllers,1,7450.0,0.0,85.0,7535.0,4.4,No
+ORD-30122,2026-07-30,CUST-3418,Shopee,Cebu,Maya,Quntis Computer Monitor Lamp Bar Auto-Dimming,Lighting,1,1590.0,0.0,85.0,1675.0,4.4,No
+ORD-30122,2026-07-30,CUST-3418,Shopee,Cebu,Maya,Krytox 205g0 Mechanical Keyboard Switch Lube Kit,Keyboard Mods,2,650.0,0.0,85.0,1385.0,4.4,No
+ORD-30123,2026-08-13,CUST-3288,Lazada,Calabarzon,Credit Card,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,1,8950.0,0.0,85.0,9035.0,4.9,No
+ORD-30123,2026-08-13,CUST-3288,Lazada,Calabarzon,Credit Card,Custom PBT Cherry Profile Keycap Set 136 Keys,Keycaps,2,1290.0,0.0,85.0,2665.0,4.9,No
+ORD-30123,2026-08-13,CUST-3288,Lazada,Calabarzon,Credit Card,Krytox 205g0 Mechanical Keyboard Switch Lube Kit,Keyboard Mods,1,650.0,0.0,85.0,735.0,4.9,No
+ORD-30124,2026-04-05,CUST-3405,Amazon,Calabarzon,Bank Transfer,Logitech G Pro X Superlight 2 Wireless Gaming Mouse,Mice,1,7290.0,0.0,85.0,7375.0,4.6,No
+ORD-30125,2026-09-15,CUST-3168,Shopee,Central Luzon,Maya,Ugreen Nexode 100W 4-Port GaN Fast Charger,Power & Hubs,1,2290.0,0.0,85.0,2375.0,4.5,No
+ORD-30126,2026-09-20,CUST-3486,Shopee,Central Luzon,Bank Transfer,Custom PBT Cherry Profile Keycap Set 136 Keys,Keycaps,1,1290.0,0.0,85.0,1375.0,4.5,Yes
+ORD-30126,2026-09-20,CUST-3486,Shopee,Central Luzon,Bank Transfer,NB North Bayou F80 Dual Monitor Desk Mount Arm,Mounts & Stands,1,1650.0,165.0,85.0,1570.0,4.5,Yes
+ORD-30127,2026-01-24,CUST-3448,Shopee,Metro Manila,Maya,Grovemade Felt Desk Mat Charcoal Large,Desk Mats,1,4350.0,217.5,0.0,4132.5,4.4,Yes
+ORD-30127,2026-01-24,CUST-3448,Shopee,Metro Manila,Maya,Elgato Stream Deck MK.2 15-Key Controller,Controllers,1,7450.0,0.0,0.0,7450.0,4.4,Yes
+ORD-30127,2026-01-24,CUST-3448,Shopee,Metro Manila,Maya,Quntis Computer Monitor Lamp Bar Auto-Dimming,Lighting,1,1590.0,0.0,0.0,1590.0,4.4,Yes
+ORD-30127,2026-01-24,CUST-3448,Shopee,Metro Manila,Maya,HyperX Cloud III Wireless Gaming Headset,Audio,1,5990.0,299.5,0.0,5690.5,4.4,Yes
+ORD-30127,2026-01-24,CUST-3448,Shopee,Metro Manila,Maya,8BitDo Pro 2 Bluetooth Wireless Gamepad,Controllers,1,2150.0,107.5,0.0,2042.5,4.4,Yes
+ORD-30128,2026-05-03,CUST-3457,Shopee,Calabarzon,GCash,Ugreen Nexode 100W 4-Port GaN Fast Charger,Power & Hubs,1,2290.0,0.0,85.0,2375.0,4.2,No
+ORD-30128,2026-05-03,CUST-3457,Shopee,Calabarzon,GCash,BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller,Lighting,1,8490.0,0.0,85.0,8575.0,4.2,No
+ORD-30129,2026-02-12,CUST-3385,Lazada,Central Luzon,Maya,Divoom Ditoo Retro Pixel Art Smart Speaker,Desk Decor,1,4490.0,0.0,85.0,4575.0,4.7,No
+ORD-30129,2026-02-12,CUST-3385,Lazada,Central Luzon,Maya,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,1,8950.0,0.0,85.0,9035.0,4.7,No
+ORD-30130,2026-10-09,CUST-3316,Shopee,Metro Manila,Credit Card,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,1,8950.0,0.0,0.0,8950.0,4.9,No
+ORD-30130,2026-10-09,CUST-3316,Shopee,Metro Manila,Credit Card,Custom PBT Cherry Profile Keycap Set 136 Keys,Keycaps,1,1290.0,0.0,0.0,1290.0,4.9,No
+ORD-30130,2026-10-09,CUST-3316,Shopee,Metro Manila,Credit Card,Krytox 205g0 Mechanical Keyboard Switch Lube Kit,Keyboard Mods,1,650.0,0.0,0.0,650.0,4.9,No
+ORD-30131,2026-07-27,CUST-3388,Lazada,Metro Manila,Maya,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,1,8950.0,0.0,0.0,8950.0,4.4,No
+ORD-30131,2026-07-27,CUST-3388,Lazada,Metro Manila,Maya,Custom PBT Cherry Profile Keycap Set 136 Keys,Keycaps,1,1290.0,0.0,0.0,1290.0,4.4,No
+ORD-30131,2026-07-27,CUST-3388,Lazada,Metro Manila,Maya,Krytox 205g0 Mechanical Keyboard Switch Lube Kit,Keyboard Mods,1,650.0,0.0,0.0,650.0,4.4,No
+ORD-30132,2026-02-15,CUST-3333,Lazada,Calabarzon,Bank Transfer,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,1,8950.0,0.0,85.0,9035.0,4.5,No
+ORD-30132,2026-02-15,CUST-3333,Lazada,Calabarzon,Bank Transfer,Custom PBT Cherry Profile Keycap Set 136 Keys,Keycaps,1,1290.0,0.0,85.0,1375.0,4.5,No
+ORD-30132,2026-02-15,CUST-3333,Lazada,Calabarzon,Bank Transfer,Krytox 205g0 Mechanical Keyboard Switch Lube Kit,Keyboard Mods,2,650.0,0.0,85.0,1385.0,4.5,No
+ORD-30133,2026-05-09,CUST-3174,Lazada,Calabarzon,COD,8BitDo Pro 2 Bluetooth Wireless Gamepad,Controllers,1,2150.0,0.0,85.0,2235.0,4.8,No
+ORD-30133,2026-05-09,CUST-3174,Lazada,Calabarzon,COD,BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller,Lighting,2,8490.0,0.0,85.0,17065.0,4.8,No
+ORD-30133,2026-05-09,CUST-3174,Lazada,Calabarzon,COD,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,1,8950.0,0.0,85.0,9035.0,4.8,No
+ORD-30133,2026-05-09,CUST-3174,Lazada,Calabarzon,COD,Logitech G Pro X Superlight 2 Wireless Gaming Mouse,Mice,1,7290.0,0.0,85.0,7375.0,4.8,No
+ORD-30134,2026-01-29,CUST-3464,Lazada,Pampanga,GCash,SteelSeries QcK Heavy XL Cloth Gaming Mousepad,Desk Mats,1,1450.0,217.5,85.0,1317.5,4.5,Yes
+ORD-30134,2026-01-29,CUST-3464,Lazada,Pampanga,GCash,Moondrop Blessing 3 1DD+4BA In-Ear Monitors IEM,Audio,1,14950.0,1495.0,85.0,13540.0,4.5,Yes
+ORD-30134,2026-01-29,CUST-3464,Lazada,Pampanga,GCash,HyperX Cloud III Wireless Gaming Headset,Audio,2,5990.0,0.0,85.0,12065.0,4.5,Yes
+ORD-30135,2026-02-19,CUST-3404,Lazada,Calabarzon,Credit Card,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,1,8950.0,0.0,85.0,9035.0,4.4,No
+ORD-30135,2026-02-19,CUST-3404,Lazada,Calabarzon,Credit Card,Custom PBT Cherry Profile Keycap Set 136 Keys,Keycaps,1,1290.0,0.0,85.0,1375.0,4.4,No
+ORD-30136,2026-03-12,CUST-3495,Shopee,Central Luzon,Maya,Ugreen Nexode 100W 4-Port GaN Fast Charger,Power & Hubs,1,2290.0,0.0,85.0,2375.0,4.7,No
+ORD-30136,2026-03-12,CUST-3495,Shopee,Central Luzon,Maya,Baseus 11-in-1 USB-C Docking Station Hub,Power & Hubs,1,2450.0,0.0,85.0,2535.0,4.7,No
+ORD-30137,2026-01-02,CUST-3381,Shopee,Metro Manila,Bank Transfer,Ugreen Nexode 100W 4-Port GaN Fast Charger,Power & Hubs,1,2290.0,0.0,0.0,2290.0,4.9,Yes
+ORD-30137,2026-01-02,CUST-3381,Shopee,Metro Manila,Bank Transfer,Baseus 11-in-1 USB-C Docking Station Hub,Power & Hubs,1,2450.0,245.0,0.0,2205.0,4.9,Yes
+ORD-30137,2026-01-02,CUST-3381,Shopee,Metro Manila,Bank Transfer,Quntis Computer Monitor Lamp Bar Auto-Dimming,Lighting,1,1590.0,0.0,0.0,1590.0,4.9,Yes
+ORD-30137,2026-01-02,CUST-3381,Shopee,Metro Manila,Bank Transfer,SteelSeries QcK Heavy XL Cloth Gaming Mousepad,Desk Mats,1,1450.0,217.5,0.0,1232.5,4.9,Yes
+ORD-30138,2026-02-08,CUST-3389,Shopee,Davao,Bank Transfer,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,1,8950.0,0.0,85.0,9035.0,4.8,No
+ORD-30138,2026-02-08,CUST-3389,Shopee,Davao,Bank Transfer,Custom PBT Cherry Profile Keycap Set 136 Keys,Keycaps,1,1290.0,0.0,85.0,1375.0,4.8,No
+ORD-30139,2026-10-16,CUST-3065,Shopee,Davao,GCash,RK ROYAL KLUDGE RK84 75% Triple Mode Mechanical Keyboard,Keyboards,1,2690.0,0.0,85.0,2775.0,4.3,No
+ORD-30140,2026-01-03,CUST-3102,Shopee,Calabarzon,Maya,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,1,8950.0,0.0,85.0,9035.0,4.7,No
+ORD-30140,2026-01-03,CUST-3102,Shopee,Calabarzon,Maya,Custom PBT Cherry Profile Keycap Set 136 Keys,Keycaps,1,1290.0,0.0,85.0,1375.0,4.7,No
+ORD-30140,2026-01-03,CUST-3102,Shopee,Calabarzon,Maya,Krytox 205g0 Mechanical Keyboard Switch Lube Kit,Keyboard Mods,1,650.0,0.0,85.0,735.0,4.7,No
+ORD-30140,2026-01-03,CUST-3102,Shopee,Calabarzon,Maya,Elgato Stream Deck MK.2 15-Key Controller,Controllers,1,7450.0,0.0,85.0,7535.0,4.7,No
+ORD-30140,2026-01-03,CUST-3102,Shopee,Calabarzon,Maya,SteelSeries QcK Heavy XL Cloth Gaming Mousepad,Desk Mats,1,1450.0,0.0,85.0,1535.0,4.7,No
+ORD-30141,2026-08-12,CUST-3313,Shopee,Calabarzon,Credit Card,RK ROYAL KLUDGE RK84 75% Triple Mode Mechanical Keyboard,Keyboards,1,2690.0,0.0,85.0,2775.0,4.4,Yes
+ORD-30142,2026-04-17,CUST-3452,Shopee,Calabarzon,Bank Transfer,Ugreen Nexode 100W 4-Port GaN Fast Charger,Power & Hubs,1,2290.0,229.0,85.0,2146.0,4.3,Yes
+ORD-30143,2026-03-14,CUST-3349,Lazada,Metro Manila,COD,Grovemade Felt Desk Mat Charcoal Large,Desk Mats,1,4350.0,0.0,0.0,4350.0,4.6,No
+ORD-30143,2026-03-14,CUST-3349,Lazada,Metro Manila,COD,HyperX Cloud III Wireless Gaming Headset,Audio,2,5990.0,0.0,0.0,11980.0,4.6,No
+ORD-30144,2026-09-26,CUST-3396,Lazada,Calabarzon,GCash,RK ROYAL KLUDGE RK84 75% Triple Mode Mechanical Keyboard,Keyboards,1,2690.0,0.0,85.0,2775.0,4.8,No
+ORD-30144,2026-09-26,CUST-3396,Lazada,Calabarzon,GCash,Custom PBT Cherry Profile Keycap Set 136 Keys,Keycaps,1,1290.0,0.0,85.0,1375.0,4.8,No
+ORD-30144,2026-09-26,CUST-3396,Lazada,Calabarzon,GCash,Grovemade Felt Desk Mat Charcoal Large,Desk Mats,1,4350.0,0.0,85.0,4435.0,4.8,No
+ORD-30144,2026-09-26,CUST-3396,Lazada,Calabarzon,GCash,BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller,Lighting,2,8490.0,0.0,85.0,17065.0,4.8,No
+ORD-30145,2026-04-19,CUST-3101,Lazada,Calabarzon,Maya,Krytox 205g0 Mechanical Keyboard Switch Lube Kit,Keyboard Mods,1,650.0,97.5,85.0,637.5,4.4,Yes
+ORD-30145,2026-04-19,CUST-3101,Lazada,Calabarzon,Maya,SteelSeries QcK Heavy XL Cloth Gaming Mousepad,Desk Mats,1,1450.0,145.0,85.0,1390.0,4.4,Yes
+ORD-30145,2026-04-19,CUST-3101,Lazada,Calabarzon,Maya,Custom PBT Cherry Profile Keycap Set 136 Keys,Keycaps,1,1290.0,64.5,85.0,1310.5,4.4,Yes
+ORD-30146,2026-07-01,CUST-3371,Amazon,Pampanga,COD,Logitech G Pro X Superlight 2 Wireless Gaming Mouse,Mice,1,7290.0,0.0,85.0,7375.0,4.5,No
+ORD-30146,2026-07-01,CUST-3371,Amazon,Pampanga,COD,SteelSeries QcK Heavy XL Cloth Gaming Mousepad,Desk Mats,1,1450.0,0.0,85.0,1535.0,4.5,No
+ORD-30146,2026-07-01,CUST-3371,Amazon,Pampanga,COD,HyperX Cloud III Wireless Gaming Headset,Audio,1,5990.0,0.0,85.0,6075.0,4.5,No
+ORD-30147,2026-09-21,CUST-3417,Amazon,Calabarzon,GCash,FIFINE AmpliGame AM8 USB/XLR Dynamic Podcast Microphone,Audio,1,2590.0,0.0,85.0,2675.0,4.8,No
+ORD-30147,2026-09-21,CUST-3417,Amazon,Calabarzon,GCash,Elgato Stream Deck MK.2 15-Key Controller,Controllers,1,7450.0,0.0,85.0,7535.0,4.8,No
+ORD-30147,2026-09-21,CUST-3417,Amazon,Calabarzon,GCash,Govee Glide RGBIC LED Wall Light Bars Kit,Lighting,2,3890.0,0.0,85.0,7865.0,4.8,No
+ORD-30147,2026-09-21,CUST-3417,Amazon,Calabarzon,GCash,Ugreen Nexode 100W 4-Port GaN Fast Charger,Power & Hubs,1,2290.0,0.0,85.0,2375.0,4.8,No
+ORD-30147,2026-09-21,CUST-3417,Amazon,Calabarzon,GCash,Moondrop Blessing 3 1DD+4BA In-Ear Monitors IEM,Audio,1,14950.0,0.0,85.0,15035.0,4.8,No
+ORD-30148,2026-05-31,CUST-3116,Shopee,Pampanga,Maya,RK ROYAL KLUDGE RK84 75% Triple Mode Mechanical Keyboard,Keyboards,1,2690.0,403.5,85.0,2371.5,5.0,Yes
+ORD-30148,2026-05-31,CUST-3116,Shopee,Pampanga,Maya,Pulsar X2V2 Wireless Gaming Mouse Lightweight,Mice,1,4890.0,733.5,85.0,4241.5,5.0,Yes
+ORD-30148,2026-05-31,CUST-3116,Shopee,Pampanga,Maya,Krytox 205g0 Mechanical Keyboard Switch Lube Kit,Keyboard Mods,2,650.0,97.5,85.0,1190.0,5.0,Yes
+ORD-30148,2026-05-31,CUST-3116,Shopee,Pampanga,Maya,Quntis Computer Monitor Lamp Bar Auto-Dimming,Lighting,1,1590.0,159.0,85.0,1516.0,5.0,Yes
+ORD-30148,2026-05-31,CUST-3116,Shopee,Pampanga,Maya,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,1,8950.0,895.0,85.0,8140.0,5.0,Yes
+ORD-30149,2026-08-19,CUST-3053,Shopee,Metro Manila,Credit Card,Ugreen Nexode 100W 4-Port GaN Fast Charger,Power & Hubs,1,2290.0,343.5,0.0,1946.5,5.0,Yes
+ORD-30149,2026-08-19,CUST-3053,Shopee,Metro Manila,Credit Card,Moondrop Blessing 3 1DD+4BA In-Ear Monitors IEM,Audio,1,14950.0,2242.5,0.0,12707.5,5.0,Yes
+ORD-30149,2026-08-19,CUST-3053,Shopee,Metro Manila,Credit Card,Govee Glide RGBIC LED Wall Light Bars Kit,Lighting,1,3890.0,583.5,0.0,3306.5,5.0,Yes
+ORD-30150,2026-08-23,CUST-3058,Shopee,Calabarzon,Credit Card,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,1,8950.0,0.0,85.0,9035.0,4.8,No
+ORD-30150,2026-08-23,CUST-3058,Shopee,Calabarzon,Credit Card,Custom PBT Cherry Profile Keycap Set 136 Keys,Keycaps,1,1290.0,0.0,85.0,1375.0,4.8,No
+ORD-30151,2026-01-12,CUST-3185,Lazada,Metro Manila,GCash,Pulsar X2V2 Wireless Gaming Mouse Lightweight,Mice,2,4890.0,489.0,0.0,8802.0,4.5,Yes
+ORD-30151,2026-01-12,CUST-3185,Lazada,Metro Manila,GCash,Custom PBT Cherry Profile Keycap Set 136 Keys,Keycaps,1,1290.0,0.0,0.0,1290.0,4.5,Yes
+ORD-30152,2026-02-23,CUST-3290,Shopee,Metro Manila,Maya,Divoom Ditoo Retro Pixel Art Smart Speaker,Desk Decor,1,4490.0,0.0,0.0,4490.0,4.5,No
+ORD-30152,2026-02-23,CUST-3290,Shopee,Metro Manila,Maya,8BitDo Pro 2 Bluetooth Wireless Gamepad,Controllers,1,2150.0,0.0,0.0,2150.0,4.5,No
+ORD-30152,2026-02-23,CUST-3290,Shopee,Metro Manila,Maya,FIFINE AmpliGame AM8 USB/XLR Dynamic Podcast Microphone,Audio,1,2590.0,0.0,0.0,2590.0,4.5,No
+ORD-30152,2026-02-23,CUST-3290,Shopee,Metro Manila,Maya,Logitech G Pro X Superlight 2 Wireless Gaming Mouse,Mice,1,7290.0,0.0,0.0,7290.0,4.5,No
+ORD-30152,2026-02-23,CUST-3290,Shopee,Metro Manila,Maya,Quntis Computer Monitor Lamp Bar Auto-Dimming,Lighting,1,1590.0,0.0,0.0,1590.0,4.5,No
+ORD-30153,2026-01-12,CUST-3289,Shopee,Davao,GCash,Moondrop Blessing 3 1DD+4BA In-Ear Monitors IEM,Audio,1,14950.0,0.0,85.0,15035.0,4.9,No
+ORD-30153,2026-01-12,CUST-3289,Shopee,Davao,GCash,RK ROYAL KLUDGE RK84 75% Triple Mode Mechanical Keyboard,Keyboards,1,2690.0,0.0,85.0,2775.0,4.9,No
+ORD-30153,2026-01-12,CUST-3289,Shopee,Davao,GCash,Logitech G Pro X Superlight 2 Wireless Gaming Mouse,Mice,1,7290.0,0.0,85.0,7375.0,4.9,No
+ORD-30154,2026-04-04,CUST-3139,Lazada,Metro Manila,Credit Card,Krytox 205g0 Mechanical Keyboard Switch Lube Kit,Keyboard Mods,1,650.0,0.0,0.0,650.0,4.3,No
+ORD-30154,2026-04-04,CUST-3139,Lazada,Metro Manila,Credit Card,RK ROYAL KLUDGE RK84 75% Triple Mode Mechanical Keyboard,Keyboards,1,2690.0,0.0,0.0,2690.0,4.3,No
+ORD-30155,2026-06-04,CUST-3166,Shopee,Davao,Bank Transfer,Pulsar X2V2 Wireless Gaming Mouse Lightweight,Mice,1,4890.0,0.0,85.0,4975.0,5.0,Yes
+ORD-30155,2026-06-04,CUST-3166,Shopee,Davao,Bank Transfer,8BitDo Pro 2 Bluetooth Wireless Gamepad,Controllers,1,2150.0,322.5,85.0,1912.5,5.0,Yes
+ORD-30156,2026-02-14,CUST-3425,Shopee,Calabarzon,COD,FIFINE AmpliGame AM8 USB/XLR Dynamic Podcast Microphone,Audio,1,2590.0,0.0,85.0,2675.0,4.3,No
+ORD-30156,2026-02-14,CUST-3425,Shopee,Calabarzon,COD,Elgato Stream Deck MK.2 15-Key Controller,Controllers,1,7450.0,0.0,85.0,7535.0,4.3,No
+ORD-30156,2026-02-14,CUST-3425,Shopee,Calabarzon,COD,SteelSeries QcK Heavy XL Cloth Gaming Mousepad,Desk Mats,1,1450.0,0.0,85.0,1535.0,4.3,No
+ORD-30156,2026-02-14,CUST-3425,Shopee,Calabarzon,COD,Baseus 11-in-1 USB-C Docking Station Hub,Power & Hubs,1,2450.0,0.0,85.0,2535.0,4.3,No
+ORD-30157,2026-01-08,CUST-3191,Lazada,Metro Manila,Credit Card,BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller,Lighting,1,8490.0,0.0,0.0,8490.0,4.2,No
+ORD-30157,2026-01-08,CUST-3191,Lazada,Metro Manila,Credit Card,Grovemade Felt Desk Mat Charcoal Large,Desk Mats,1,4350.0,0.0,0.0,4350.0,4.2,No
+ORD-30158,2026-01-10,CUST-3472,Amazon,Metro Manila,COD,Logitech G Pro X Superlight 2 Wireless Gaming Mouse,Mice,1,7290.0,729.0,0.0,6561.0,4.8,Yes
+ORD-30158,2026-01-10,CUST-3472,Amazon,Metro Manila,COD,SteelSeries QcK Heavy XL Cloth Gaming Mousepad,Desk Mats,1,1450.0,0.0,0.0,1450.0,4.8,Yes
+ORD-30158,2026-01-10,CUST-3472,Amazon,Metro Manila,COD,HyperX Cloud III Wireless Gaming Headset,Audio,1,5990.0,898.5,0.0,5091.5,4.8,Yes
+ORD-30159,2026-06-05,CUST-3371,Shopee,Metro Manila,COD,Ugreen Nexode 100W 4-Port GaN Fast Charger,Power & Hubs,1,2290.0,229.0,0.0,2061.0,4.7,Yes
+ORD-30160,2026-07-19,CUST-3274,Shopee,Metro Manila,COD,NB North Bayou F80 Dual Monitor Desk Mount Arm,Mounts & Stands,2,1650.0,0.0,0.0,3300.0,4.4,No
+ORD-30160,2026-07-19,CUST-3274,Shopee,Metro Manila,COD,Logitech G Pro X Superlight 2 Wireless Gaming Mouse,Mice,1,7290.0,0.0,0.0,7290.0,4.4,No
+ORD-30160,2026-07-19,CUST-3274,Shopee,Metro Manila,COD,SteelSeries QcK Heavy XL Cloth Gaming Mousepad,Desk Mats,2,1450.0,0.0,0.0,2900.0,4.4,No
+ORD-30161,2026-01-18,CUST-3479,Shopee,Metro Manila,Credit Card,Divoom Ditoo Retro Pixel Art Smart Speaker,Desk Decor,1,4490.0,449.0,0.0,4041.0,4.5,Yes
+ORD-30161,2026-01-18,CUST-3479,Shopee,Metro Manila,Credit Card,8BitDo Pro 2 Bluetooth Wireless Gamepad,Controllers,1,2150.0,215.0,0.0,1935.0,4.5,Yes
+ORD-30161,2026-01-18,CUST-3479,Shopee,Metro Manila,Credit Card,Elgato Stream Deck MK.2 15-Key Controller,Controllers,1,7450.0,1117.5,0.0,6332.5,4.5,Yes
+ORD-30162,2026-05-13,CUST-3305,Lazada,Pampanga,Maya,Grovemade Felt Desk Mat Charcoal Large,Desk Mats,1,4350.0,0.0,85.0,4435.0,4.8,No
+ORD-30162,2026-05-13,CUST-3305,Lazada,Pampanga,Maya,HyperX Cloud III Wireless Gaming Headset,Audio,1,5990.0,0.0,85.0,6075.0,4.8,No
+ORD-30162,2026-05-13,CUST-3305,Lazada,Pampanga,Maya,Ugreen Nexode 100W 4-Port GaN Fast Charger,Power & Hubs,1,2290.0,0.0,85.0,2375.0,4.8,No
+ORD-30163,2026-04-26,CUST-3198,Shopee,Metro Manila,Maya,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,1,8950.0,0.0,0.0,8950.0,5.0,No
+ORD-30164,2026-08-25,CUST-3161,Lazada,Metro Manila,Bank Transfer,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,2,8950.0,0.0,0.0,17900.0,4.9,Yes
+ORD-30164,2026-08-25,CUST-3161,Lazada,Metro Manila,Bank Transfer,Custom PBT Cherry Profile Keycap Set 136 Keys,Keycaps,2,1290.0,129.0,0.0,2322.0,4.9,Yes
+ORD-30164,2026-08-25,CUST-3161,Lazada,Metro Manila,Bank Transfer,Krytox 205g0 Mechanical Keyboard Switch Lube Kit,Keyboard Mods,1,650.0,97.5,0.0,552.5,4.9,Yes
+ORD-30165,2026-08-29,CUST-3212,Shopee,Metro Manila,Bank Transfer,NB North Bayou F80 Dual Monitor Desk Mount Arm,Mounts & Stands,1,1650.0,0.0,0.0,1650.0,4.7,No
+ORD-30165,2026-08-29,CUST-3212,Shopee,Metro Manila,Bank Transfer,RK ROYAL KLUDGE RK84 75% Triple Mode Mechanical Keyboard,Keyboards,1,2690.0,0.0,0.0,2690.0,4.7,No
+ORD-30165,2026-08-29,CUST-3212,Shopee,Metro Manila,Bank Transfer,BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller,Lighting,1,8490.0,0.0,0.0,8490.0,4.7,No
+ORD-30166,2026-02-14,CUST-3389,Shopee,Calabarzon,Bank Transfer,Govee Glide RGBIC LED Wall Light Bars Kit,Lighting,1,3890.0,0.0,85.0,3975.0,4.3,No
+ORD-30166,2026-02-14,CUST-3389,Shopee,Calabarzon,Bank Transfer,BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller,Lighting,1,8490.0,0.0,85.0,8575.0,4.3,No
+ORD-30166,2026-02-14,CUST-3389,Shopee,Calabarzon,Bank Transfer,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,1,8950.0,0.0,85.0,9035.0,4.3,No
+ORD-30167,2026-04-24,CUST-3276,Shopee,Calabarzon,Bank Transfer,Logitech G Pro X Superlight 2 Wireless Gaming Mouse,Mice,1,7290.0,1093.5,85.0,6281.5,4.3,Yes
+ORD-30168,2026-06-07,CUST-3354,Shopee,Metro Manila,COD,RK ROYAL KLUDGE RK84 75% Triple Mode Mechanical Keyboard,Keyboards,1,2690.0,269.0,0.0,2421.0,4.3,Yes
+ORD-30168,2026-06-07,CUST-3354,Shopee,Metro Manila,COD,Baseus 11-in-1 USB-C Docking Station Hub,Power & Hubs,1,2450.0,0.0,0.0,2450.0,4.3,Yes
+ORD-30168,2026-06-07,CUST-3354,Shopee,Metro Manila,COD,Logitech G Pro X Superlight 2 Wireless Gaming Mouse,Mice,1,7290.0,0.0,0.0,7290.0,4.3,Yes
+ORD-30169,2026-06-29,CUST-3228,Amazon,Pampanga,COD,BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller,Lighting,1,8490.0,0.0,85.0,8575.0,4.3,No
+ORD-30169,2026-06-29,CUST-3228,Amazon,Pampanga,COD,Grovemade Felt Desk Mat Charcoal Large,Desk Mats,1,4350.0,0.0,85.0,4435.0,4.3,No
+ORD-30170,2026-05-21,CUST-3259,Shopee,Calabarzon,COD,BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller,Lighting,1,8490.0,0.0,85.0,8575.0,4.9,No
+ORD-30170,2026-05-21,CUST-3259,Shopee,Calabarzon,COD,Grovemade Felt Desk Mat Charcoal Large,Desk Mats,1,4350.0,0.0,85.0,4435.0,4.9,No
+ORD-30171,2026-08-30,CUST-3268,Shopee,Metro Manila,Credit Card,FIFINE AmpliGame AM8 USB/XLR Dynamic Podcast Microphone,Audio,1,2590.0,0.0,0.0,2590.0,4.5,No
+ORD-30171,2026-08-30,CUST-3268,Shopee,Metro Manila,Credit Card,Elgato Stream Deck MK.2 15-Key Controller,Controllers,1,7450.0,0.0,0.0,7450.0,4.5,No
+ORD-30171,2026-08-30,CUST-3268,Shopee,Metro Manila,Credit Card,RK ROYAL KLUDGE RK84 75% Triple Mode Mechanical Keyboard,Keyboards,1,2690.0,0.0,0.0,2690.0,4.5,No
+ORD-30171,2026-08-30,CUST-3268,Shopee,Metro Manila,Credit Card,Quntis Computer Monitor Lamp Bar Auto-Dimming,Lighting,1,1590.0,0.0,0.0,1590.0,4.5,No
+ORD-30171,2026-08-30,CUST-3268,Shopee,Metro Manila,Credit Card,Govee Glide RGBIC LED Wall Light Bars Kit,Lighting,1,3890.0,0.0,0.0,3890.0,4.5,No
+ORD-30172,2026-10-24,CUST-3169,Lazada,Pampanga,Maya,Krytox 205g0 Mechanical Keyboard Switch Lube Kit,Keyboard Mods,1,650.0,0.0,85.0,735.0,4.7,No
+ORD-30173,2026-02-18,CUST-3449,Amazon,Cebu,GCash,HyperX Cloud III Wireless Gaming Headset,Audio,1,5990.0,0.0,85.0,6075.0,4.7,No
+ORD-30173,2026-02-18,CUST-3449,Amazon,Cebu,GCash,Ugreen Nexode 100W 4-Port GaN Fast Charger,Power & Hubs,1,2290.0,0.0,85.0,2375.0,4.7,No
+ORD-30173,2026-02-18,CUST-3449,Amazon,Cebu,GCash,Quntis Computer Monitor Lamp Bar Auto-Dimming,Lighting,2,1590.0,0.0,85.0,3265.0,4.7,No
+ORD-30173,2026-02-18,CUST-3449,Amazon,Cebu,GCash,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,1,8950.0,0.0,85.0,9035.0,4.7,No
+ORD-30174,2026-06-20,CUST-3483,Amazon,Pampanga,Maya,Grovemade Felt Desk Mat Charcoal Large,Desk Mats,1,4350.0,0.0,85.0,4435.0,4.8,No
+ORD-30174,2026-06-20,CUST-3483,Amazon,Pampanga,Maya,Moondrop Blessing 3 1DD+4BA In-Ear Monitors IEM,Audio,1,14950.0,0.0,85.0,15035.0,4.8,No
+ORD-30175,2026-10-18,CUST-3231,Amazon,Metro Manila,GCash,Custom PBT Cherry Profile Keycap Set 136 Keys,Keycaps,1,1290.0,0.0,0.0,1290.0,4.8,No
+ORD-30175,2026-10-18,CUST-3231,Amazon,Metro Manila,GCash,FIFINE AmpliGame AM8 USB/XLR Dynamic Podcast Microphone,Audio,1,2590.0,0.0,0.0,2590.0,4.8,No
+ORD-30175,2026-10-18,CUST-3231,Amazon,Metro Manila,GCash,Logitech G Pro X Superlight 2 Wireless Gaming Mouse,Mice,1,7290.0,0.0,0.0,7290.0,4.8,No
+ORD-30175,2026-10-18,CUST-3231,Amazon,Metro Manila,GCash,Moondrop Blessing 3 1DD+4BA In-Ear Monitors IEM,Audio,1,14950.0,0.0,0.0,14950.0,4.8,No
+ORD-30175,2026-10-18,CUST-3231,Amazon,Metro Manila,GCash,NB North Bayou F80 Dual Monitor Desk Mount Arm,Mounts & Stands,1,1650.0,0.0,0.0,1650.0,4.8,No
+ORD-30176,2026-03-08,CUST-3350,Lazada,Pampanga,Bank Transfer,Logitech G Pro X Superlight 2 Wireless Gaming Mouse,Mice,1,7290.0,0.0,85.0,7375.0,4.5,No
+ORD-30177,2026-04-30,CUST-3089,Lazada,Metro Manila,Bank Transfer,BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller,Lighting,1,8490.0,849.0,0.0,7641.0,4.4,Yes
+ORD-30177,2026-04-30,CUST-3089,Lazada,Metro Manila,Bank Transfer,Grovemade Felt Desk Mat Charcoal Large,Desk Mats,1,4350.0,435.0,0.0,3915.0,4.4,Yes
+ORD-30177,2026-04-30,CUST-3089,Lazada,Metro Manila,Bank Transfer,Pulsar X2V2 Wireless Gaming Mouse Lightweight,Mice,1,4890.0,0.0,0.0,4890.0,4.4,Yes
+ORD-30177,2026-04-30,CUST-3089,Lazada,Metro Manila,Bank Transfer,Ugreen Nexode 100W 4-Port GaN Fast Charger,Power & Hubs,1,2290.0,0.0,0.0,2290.0,4.4,Yes
+ORD-30177,2026-04-30,CUST-3089,Lazada,Metro Manila,Bank Transfer,SteelSeries QcK Heavy XL Cloth Gaming Mousepad,Desk Mats,2,1450.0,145.0,0.0,2610.0,4.4,Yes
+ORD-30178,2026-01-16,CUST-3026,Shopee,Metro Manila,Maya,BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller,Lighting,1,8490.0,1273.5,0.0,7216.5,4.9,Yes
+ORD-30178,2026-01-16,CUST-3026,Shopee,Metro Manila,Maya,Grovemade Felt Desk Mat Charcoal Large,Desk Mats,2,4350.0,435.0,0.0,7830.0,4.9,Yes
+ORD-30178,2026-01-16,CUST-3026,Shopee,Metro Manila,Maya,Quntis Computer Monitor Lamp Bar Auto-Dimming,Lighting,1,1590.0,79.5,0.0,1510.5,4.9,Yes
+ORD-30178,2026-01-16,CUST-3026,Shopee,Metro Manila,Maya,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,2,8950.0,1342.5,0.0,15215.0,4.9,Yes
+ORD-30178,2026-01-16,CUST-3026,Shopee,Metro Manila,Maya,RK ROYAL KLUDGE RK84 75% Triple Mode Mechanical Keyboard,Keyboards,1,2690.0,269.0,0.0,2421.0,4.9,Yes
+ORD-30179,2026-07-04,CUST-3203,Lazada,Metro Manila,Maya,Logitech G Pro X Superlight 2 Wireless Gaming Mouse,Mice,1,7290.0,0.0,0.0,7290.0,4.3,No
+ORD-30180,2026-07-28,CUST-3020,Lazada,Metro Manila,Credit Card,RK ROYAL KLUDGE RK84 75% Triple Mode Mechanical Keyboard,Keyboards,1,2690.0,0.0,0.0,2690.0,4.3,No
+ORD-30180,2026-07-28,CUST-3020,Lazada,Metro Manila,Credit Card,8BitDo Pro 2 Bluetooth Wireless Gamepad,Controllers,1,2150.0,0.0,0.0,2150.0,4.3,No
+ORD-30180,2026-07-28,CUST-3020,Lazada,Metro Manila,Credit Card,Pulsar X2V2 Wireless Gaming Mouse Lightweight,Mice,1,4890.0,0.0,0.0,4890.0,4.3,No
+ORD-30181,2026-01-18,CUST-3456,Lazada,Metro Manila,Maya,Logitech G Pro X Superlight 2 Wireless Gaming Mouse,Mice,2,7290.0,0.0,0.0,14580.0,4.6,No
+ORD-30181,2026-01-18,CUST-3456,Lazada,Metro Manila,Maya,SteelSeries QcK Heavy XL Cloth Gaming Mousepad,Desk Mats,1,1450.0,0.0,0.0,1450.0,4.6,No
+ORD-30182,2026-10-02,CUST-3423,Shopee,Metro Manila,Credit Card,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,1,8950.0,0.0,0.0,8950.0,4.2,No
+ORD-30182,2026-10-02,CUST-3423,Shopee,Metro Manila,Credit Card,Custom PBT Cherry Profile Keycap Set 136 Keys,Keycaps,2,1290.0,0.0,0.0,2580.0,4.2,No
+ORD-30183,2026-07-07,CUST-3463,Shopee,Metro Manila,Bank Transfer,RK ROYAL KLUDGE RK84 75% Triple Mode Mechanical Keyboard,Keyboards,1,2690.0,0.0,0.0,2690.0,4.7,No
+ORD-30183,2026-07-07,CUST-3463,Shopee,Metro Manila,Bank Transfer,8BitDo Pro 2 Bluetooth Wireless Gamepad,Controllers,1,2150.0,0.0,0.0,2150.0,4.7,No
+ORD-30184,2026-09-24,CUST-3327,Shopee,Calabarzon,GCash,Elgato Stream Deck MK.2 15-Key Controller,Controllers,1,7450.0,0.0,85.0,7535.0,5.0,No
+ORD-30185,2026-08-18,CUST-3276,Shopee,Metro Manila,GCash,BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller,Lighting,1,8490.0,849.0,0.0,7641.0,4.5,Yes
+ORD-30185,2026-08-18,CUST-3276,Shopee,Metro Manila,GCash,Grovemade Felt Desk Mat Charcoal Large,Desk Mats,2,4350.0,217.5,0.0,8265.0,4.5,Yes
+ORD-30185,2026-08-18,CUST-3276,Shopee,Metro Manila,GCash,Logitech G Pro X Superlight 2 Wireless Gaming Mouse,Mice,2,7290.0,729.0,0.0,13122.0,4.5,Yes
+ORD-30185,2026-08-18,CUST-3276,Shopee,Metro Manila,GCash,Elgato Stream Deck MK.2 15-Key Controller,Controllers,2,7450.0,745.0,0.0,13410.0,4.5,Yes
+ORD-30185,2026-08-18,CUST-3276,Shopee,Metro Manila,GCash,Ugreen Nexode 100W 4-Port GaN Fast Charger,Power & Hubs,2,2290.0,0.0,0.0,4580.0,4.5,Yes
+ORD-30186,2026-08-13,CUST-3108,Shopee,Cebu,GCash,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,1,8950.0,0.0,85.0,9035.0,4.3,No
+ORD-30186,2026-08-13,CUST-3108,Shopee,Cebu,GCash,Custom PBT Cherry Profile Keycap Set 136 Keys,Keycaps,1,1290.0,0.0,85.0,1375.0,4.3,No
+ORD-30186,2026-08-13,CUST-3108,Shopee,Cebu,GCash,Krytox 205g0 Mechanical Keyboard Switch Lube Kit,Keyboard Mods,1,650.0,0.0,85.0,735.0,4.3,No
+ORD-30187,2026-10-08,CUST-3003,Lazada,Metro Manila,Maya,Pulsar X2V2 Wireless Gaming Mouse Lightweight,Mice,1,4890.0,0.0,0.0,4890.0,4.7,No
+ORD-30187,2026-10-08,CUST-3003,Lazada,Metro Manila,Maya,Ugreen Nexode 100W 4-Port GaN Fast Charger,Power & Hubs,1,2290.0,0.0,0.0,2290.0,4.7,No
+ORD-30188,2026-08-26,CUST-3183,Shopee,Calabarzon,GCash,Ugreen Nexode 100W 4-Port GaN Fast Charger,Power & Hubs,1,2290.0,0.0,85.0,2375.0,4.9,No
+ORD-30188,2026-08-26,CUST-3183,Shopee,Calabarzon,GCash,Baseus 11-in-1 USB-C Docking Station Hub,Power & Hubs,1,2450.0,0.0,85.0,2535.0,4.9,No
+ORD-30189,2026-02-21,CUST-3107,Amazon,Metro Manila,Credit Card,Pulsar X2V2 Wireless Gaming Mouse Lightweight,Mice,2,4890.0,0.0,0.0,9780.0,4.6,No
+ORD-30190,2026-07-17,CUST-3196,Lazada,Central Luzon,Credit Card,Logitech G Pro X Superlight 2 Wireless Gaming Mouse,Mice,1,7290.0,364.5,85.0,7010.5,5.0,Yes
+ORD-30190,2026-07-17,CUST-3196,Lazada,Central Luzon,Credit Card,SteelSeries QcK Heavy XL Cloth Gaming Mousepad,Desk Mats,1,1450.0,0.0,85.0,1535.0,5.0,Yes
+ORD-30190,2026-07-17,CUST-3196,Lazada,Central Luzon,Credit Card,HyperX Cloud III Wireless Gaming Headset,Audio,1,5990.0,599.0,85.0,5476.0,5.0,Yes
+ORD-30191,2026-03-16,CUST-3457,Shopee,Cebu,GCash,BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller,Lighting,1,8490.0,1273.5,85.0,7301.5,4.5,Yes
+ORD-30191,2026-03-16,CUST-3457,Shopee,Cebu,GCash,Grovemade Felt Desk Mat Charcoal Large,Desk Mats,1,4350.0,652.5,85.0,3782.5,4.5,Yes
+ORD-30192,2026-10-27,CUST-3367,Lazada,Metro Manila,Bank Transfer,BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller,Lighting,2,8490.0,0.0,0.0,16980.0,5.0,No
+ORD-30193,2026-02-13,CUST-3026,Lazada,Metro Manila,Maya,RK ROYAL KLUDGE RK84 75% Triple Mode Mechanical Keyboard,Keyboards,1,2690.0,0.0,0.0,2690.0,4.5,No
+ORD-30194,2026-01-25,CUST-3411,Shopee,Davao,Maya,Logitech G Pro X Superlight 2 Wireless Gaming Mouse,Mice,1,7290.0,0.0,85.0,7375.0,4.8,No
+ORD-30194,2026-01-25,CUST-3411,Shopee,Davao,Maya,SteelSeries QcK Heavy XL Cloth Gaming Mousepad,Desk Mats,2,1450.0,0.0,85.0,2985.0,4.8,No
+ORD-30194,2026-01-25,CUST-3411,Shopee,Davao,Maya,HyperX Cloud III Wireless Gaming Headset,Audio,1,5990.0,0.0,85.0,6075.0,4.8,No
+ORD-30194,2026-01-25,CUST-3411,Shopee,Davao,Maya,Custom PBT Cherry Profile Keycap Set 136 Keys,Keycaps,1,1290.0,0.0,85.0,1375.0,4.8,No
+ORD-30195,2026-06-04,CUST-3425,Lazada,Metro Manila,Bank Transfer,RK ROYAL KLUDGE RK84 75% Triple Mode Mechanical Keyboard,Keyboards,1,2690.0,0.0,0.0,2690.0,4.8,No
+ORD-30195,2026-06-04,CUST-3425,Lazada,Metro Manila,Bank Transfer,8BitDo Pro 2 Bluetooth Wireless Gamepad,Controllers,1,2150.0,0.0,0.0,2150.0,4.8,No
+ORD-30195,2026-06-04,CUST-3425,Lazada,Metro Manila,Bank Transfer,Custom PBT Cherry Profile Keycap Set 136 Keys,Keycaps,2,1290.0,0.0,0.0,2580.0,4.8,No
+ORD-30196,2026-08-17,CUST-3000,Shopee,Metro Manila,Credit Card,Ugreen Nexode 100W 4-Port GaN Fast Charger,Power & Hubs,1,2290.0,229.0,0.0,2061.0,4.4,Yes
+ORD-30196,2026-08-17,CUST-3000,Shopee,Metro Manila,Credit Card,Baseus 11-in-1 USB-C Docking Station Hub,Power & Hubs,1,2450.0,0.0,0.0,2450.0,4.4,Yes
+ORD-30196,2026-08-17,CUST-3000,Shopee,Metro Manila,Credit Card,Elgato Stream Deck MK.2 15-Key Controller,Controllers,1,7450.0,1117.5,0.0,6332.5,4.4,Yes
+ORD-30197,2026-03-25,CUST-3223,Amazon,Metro Manila,Bank Transfer,FIFINE AmpliGame AM8 USB/XLR Dynamic Podcast Microphone,Audio,1,2590.0,0.0,0.0,2590.0,4.7,No
+ORD-30197,2026-03-25,CUST-3223,Amazon,Metro Manila,Bank Transfer,Elgato Stream Deck MK.2 15-Key Controller,Controllers,1,7450.0,0.0,0.0,7450.0,4.7,No
+ORD-30198,2026-05-26,CUST-3421,Lazada,Central Luzon,Maya,HyperX Cloud III Wireless Gaming Headset,Audio,1,5990.0,0.0,85.0,6075.0,4.4,No
+ORD-30198,2026-05-26,CUST-3421,Lazada,Central Luzon,Maya,Krytox 205g0 Mechanical Keyboard Switch Lube Kit,Keyboard Mods,1,650.0,0.0,85.0,735.0,4.4,No
+ORD-30199,2026-01-24,CUST-3293,Shopee,Calabarzon,COD,Ugreen Nexode 100W 4-Port GaN Fast Charger,Power & Hubs,2,2290.0,114.5,85.0,4436.0,4.9,Yes
+ORD-30199,2026-01-24,CUST-3293,Shopee,Calabarzon,COD,Baseus 11-in-1 USB-C Docking Station Hub,Power & Hubs,1,2450.0,122.5,85.0,2412.5,4.9,Yes
+ORD-30200,2026-06-07,CUST-3214,Shopee,Metro Manila,Credit Card,FIFINE AmpliGame AM8 USB/XLR Dynamic Podcast Microphone,Audio,1,2590.0,0.0,0.0,2590.0,4.6,No
+ORD-30200,2026-06-07,CUST-3214,Shopee,Metro Manila,Credit Card,Elgato Stream Deck MK.2 15-Key Controller,Controllers,2,7450.0,0.0,0.0,14900.0,4.6,No
+ORD-30200,2026-06-07,CUST-3214,Shopee,Metro Manila,Credit Card,NB North Bayou F80 Dual Monitor Desk Mount Arm,Mounts & Stands,1,1650.0,0.0,0.0,1650.0,4.6,No
+ORD-30200,2026-06-07,CUST-3214,Shopee,Metro Manila,Credit Card,Ugreen Nexode 100W 4-Port GaN Fast Charger,Power & Hubs,1,2290.0,0.0,0.0,2290.0,4.6,No
+ORD-30200,2026-06-07,CUST-3214,Shopee,Metro Manila,Credit Card,Pulsar X2V2 Wireless Gaming Mouse Lightweight,Mice,2,4890.0,0.0,0.0,9780.0,4.6,No
+ORD-30201,2026-06-25,CUST-3456,Lazada,Metro Manila,Credit Card,Logitech G Pro X Superlight 2 Wireless Gaming Mouse,Mice,1,7290.0,0.0,0.0,7290.0,4.4,No
+ORD-30201,2026-06-25,CUST-3456,Lazada,Metro Manila,Credit Card,SteelSeries QcK Heavy XL Cloth Gaming Mousepad,Desk Mats,1,1450.0,0.0,0.0,1450.0,4.4,No
+ORD-30201,2026-06-25,CUST-3456,Lazada,Metro Manila,Credit Card,HyperX Cloud III Wireless Gaming Headset,Audio,1,5990.0,0.0,0.0,5990.0,4.4,No
+ORD-30202,2026-01-02,CUST-3400,Lazada,Calabarzon,COD,Govee Glide RGBIC LED Wall Light Bars Kit,Lighting,1,3890.0,194.5,85.0,3780.5,4.5,Yes
+ORD-30202,2026-01-02,CUST-3400,Lazada,Calabarzon,COD,Logitech G Pro X Superlight 2 Wireless Gaming Mouse,Mice,1,7290.0,729.0,85.0,6646.0,4.5,Yes
+ORD-30203,2026-04-17,CUST-3287,Shopee,Central Luzon,Credit Card,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,1,8950.0,0.0,85.0,9035.0,4.6,No
+ORD-30204,2026-06-23,CUST-3411,Lazada,Calabarzon,GCash,Ugreen Nexode 100W 4-Port GaN Fast Charger,Power & Hubs,1,2290.0,0.0,85.0,2375.0,4.6,Yes
+ORD-30204,2026-06-23,CUST-3411,Lazada,Calabarzon,GCash,Baseus 11-in-1 USB-C Docking Station Hub,Power & Hubs,1,2450.0,122.5,85.0,2412.5,4.6,Yes
+ORD-30204,2026-06-23,CUST-3411,Lazada,Calabarzon,GCash,Divoom Ditoo Retro Pixel Art Smart Speaker,Desk Decor,1,4490.0,449.0,85.0,4126.0,4.6,Yes
+ORD-30204,2026-06-23,CUST-3411,Lazada,Calabarzon,GCash,Krytox 205g0 Mechanical Keyboard Switch Lube Kit,Keyboard Mods,1,650.0,97.5,85.0,637.5,4.6,Yes
+ORD-30204,2026-06-23,CUST-3411,Lazada,Calabarzon,GCash,Elgato Stream Deck MK.2 15-Key Controller,Controllers,1,7450.0,372.5,85.0,7162.5,4.6,Yes
+ORD-30205,2026-06-02,CUST-3099,Lazada,Calabarzon,Bank Transfer,Divoom Ditoo Retro Pixel Art Smart Speaker,Desk Decor,1,4490.0,224.5,85.0,4350.5,4.4,Yes
+ORD-30205,2026-06-02,CUST-3099,Lazada,Calabarzon,Bank Transfer,Ugreen Nexode 100W 4-Port GaN Fast Charger,Power & Hubs,1,2290.0,229.0,85.0,2146.0,4.4,Yes
+ORD-30205,2026-06-02,CUST-3099,Lazada,Calabarzon,Bank Transfer,BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller,Lighting,2,8490.0,1273.5,85.0,14518.0,4.4,Yes
+ORD-30206,2026-09-07,CUST-3066,Lazada,Cebu,Credit Card,RK ROYAL KLUDGE RK84 75% Triple Mode Mechanical Keyboard,Keyboards,1,2690.0,0.0,85.0,2775.0,4.3,No
+ORD-30207,2026-10-06,CUST-3452,Amazon,Davao,Credit Card,Grovemade Felt Desk Mat Charcoal Large,Desk Mats,1,4350.0,0.0,85.0,4435.0,4.5,No
+ORD-30207,2026-10-06,CUST-3452,Amazon,Davao,Credit Card,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,2,8950.0,0.0,85.0,17985.0,4.5,No
+ORD-30207,2026-10-06,CUST-3452,Amazon,Davao,Credit Card,SteelSeries QcK Heavy XL Cloth Gaming Mousepad,Desk Mats,2,1450.0,0.0,85.0,2985.0,4.5,No
+ORD-30207,2026-10-06,CUST-3452,Amazon,Davao,Credit Card,Quntis Computer Monitor Lamp Bar Auto-Dimming,Lighting,1,1590.0,0.0,85.0,1675.0,4.5,No
+ORD-30207,2026-10-06,CUST-3452,Amazon,Davao,Credit Card,BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller,Lighting,2,8490.0,0.0,85.0,17065.0,4.5,No
+ORD-30208,2026-03-04,CUST-3469,Shopee,Pampanga,Maya,Logitech G Pro X Superlight 2 Wireless Gaming Mouse,Mice,1,7290.0,0.0,85.0,7375.0,4.6,No
+ORD-30208,2026-03-04,CUST-3469,Shopee,Pampanga,Maya,SteelSeries QcK Heavy XL Cloth Gaming Mousepad,Desk Mats,1,1450.0,0.0,85.0,1535.0,4.6,No
+ORD-30209,2026-10-27,CUST-3189,Shopee,Metro Manila,Credit Card,BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller,Lighting,1,8490.0,0.0,0.0,8490.0,4.9,No
+ORD-30209,2026-10-27,CUST-3189,Shopee,Metro Manila,Credit Card,HyperX Cloud III Wireless Gaming Headset,Audio,2,5990.0,0.0,0.0,11980.0,4.9,No
+ORD-30210,2026-08-08,CUST-3021,Shopee,Metro Manila,Bank Transfer,RK ROYAL KLUDGE RK84 75% Triple Mode Mechanical Keyboard,Keyboards,1,2690.0,0.0,0.0,2690.0,4.8,No
+ORD-30211,2026-08-05,CUST-3297,Shopee,Cebu,Maya,Logitech G Pro X Superlight 2 Wireless Gaming Mouse,Mice,1,7290.0,729.0,85.0,6646.0,4.7,Yes
+ORD-30211,2026-08-05,CUST-3297,Shopee,Cebu,Maya,SteelSeries QcK Heavy XL Cloth Gaming Mousepad,Desk Mats,1,1450.0,217.5,85.0,1317.5,4.7,Yes
+ORD-30211,2026-08-05,CUST-3297,Shopee,Cebu,Maya,HyperX Cloud III Wireless Gaming Headset,Audio,1,5990.0,898.5,85.0,5176.5,4.7,Yes
+ORD-30211,2026-08-05,CUST-3297,Shopee,Cebu,Maya,Govee Glide RGBIC LED Wall Light Bars Kit,Lighting,1,3890.0,194.5,85.0,3780.5,4.7,Yes
+ORD-30212,2026-07-05,CUST-3426,Lazada,Calabarzon,GCash,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,1,8950.0,0.0,85.0,9035.0,4.5,No
+ORD-30212,2026-07-05,CUST-3426,Lazada,Calabarzon,GCash,Custom PBT Cherry Profile Keycap Set 136 Keys,Keycaps,1,1290.0,0.0,85.0,1375.0,4.5,No
+ORD-30213,2026-06-28,CUST-3324,Shopee,Metro Manila,Bank Transfer,Logitech G Pro X Superlight 2 Wireless Gaming Mouse,Mice,1,7290.0,0.0,0.0,7290.0,4.9,No
+ORD-30214,2026-08-16,CUST-3363,Shopee,Central Luzon,Credit Card,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,1,8950.0,895.0,85.0,8140.0,4.2,Yes
+ORD-30215,2026-07-12,CUST-3260,Amazon,Davao,COD,SteelSeries QcK Heavy XL Cloth Gaming Mousepad,Desk Mats,2,1450.0,0.0,85.0,2985.0,4.3,No
+ORD-30216,2026-01-25,CUST-3346,Shopee,Central Luzon,Maya,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,1,8950.0,0.0,85.0,9035.0,4.7,No
+ORD-30217,2026-01-26,CUST-3255,Lazada,Davao,COD,BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller,Lighting,2,8490.0,0.0,85.0,17065.0,5.0,No
+ORD-30218,2026-01-24,CUST-3247,Lazada,Metro Manila,Maya,Pulsar X2V2 Wireless Gaming Mouse Lightweight,Mice,1,4890.0,0.0,0.0,4890.0,4.5,No
+ORD-30218,2026-01-24,CUST-3247,Lazada,Metro Manila,Maya,Govee Glide RGBIC LED Wall Light Bars Kit,Lighting,1,3890.0,0.0,0.0,3890.0,4.5,No
+ORD-30219,2026-01-11,CUST-3079,Shopee,Pampanga,COD,Ugreen Nexode 100W 4-Port GaN Fast Charger,Power & Hubs,1,2290.0,0.0,85.0,2375.0,4.8,Yes
+ORD-30219,2026-01-11,CUST-3079,Shopee,Pampanga,COD,Baseus 11-in-1 USB-C Docking Station Hub,Power & Hubs,1,2450.0,245.0,85.0,2290.0,4.8,Yes
+ORD-30220,2026-08-06,CUST-3218,Lazada,Cebu,COD,Moondrop Blessing 3 1DD+4BA In-Ear Monitors IEM,Audio,1,14950.0,2242.5,85.0,12792.5,4.7,Yes
+ORD-30220,2026-08-06,CUST-3218,Lazada,Cebu,COD,HyperX Cloud III Wireless Gaming Headset,Audio,1,5990.0,299.5,85.0,5775.5,4.7,Yes
+ORD-30220,2026-08-06,CUST-3218,Lazada,Cebu,COD,Custom PBT Cherry Profile Keycap Set 136 Keys,Keycaps,1,1290.0,129.0,85.0,1246.0,4.7,Yes
+ORD-30221,2026-03-13,CUST-3477,Lazada,Metro Manila,COD,FIFINE AmpliGame AM8 USB/XLR Dynamic Podcast Microphone,Audio,2,2590.0,129.5,0.0,4921.0,4.6,Yes
+ORD-30221,2026-03-13,CUST-3477,Lazada,Metro Manila,COD,Elgato Stream Deck MK.2 15-Key Controller,Controllers,1,7450.0,1117.5,0.0,6332.5,4.6,Yes
+ORD-30221,2026-03-13,CUST-3477,Lazada,Metro Manila,COD,Grovemade Felt Desk Mat Charcoal Large,Desk Mats,1,4350.0,652.5,0.0,3697.5,4.6,Yes
+ORD-30221,2026-03-13,CUST-3477,Lazada,Metro Manila,COD,8BitDo Pro 2 Bluetooth Wireless Gamepad,Controllers,1,2150.0,215.0,0.0,1935.0,4.6,Yes
+ORD-30221,2026-03-13,CUST-3477,Lazada,Metro Manila,COD,RK ROYAL KLUDGE RK84 75% Triple Mode Mechanical Keyboard,Keyboards,1,2690.0,403.5,0.0,2286.5,4.6,Yes
+ORD-30222,2026-02-01,CUST-3018,Amazon,Pampanga,COD,Quntis Computer Monitor Lamp Bar Auto-Dimming,Lighting,1,1590.0,0.0,85.0,1675.0,4.6,No
+ORD-30223,2026-09-02,CUST-3183,Shopee,Metro Manila,COD,Ugreen Nexode 100W 4-Port GaN Fast Charger,Power & Hubs,1,2290.0,0.0,0.0,2290.0,4.5,No
+ORD-30224,2026-04-06,CUST-3486,Lazada,Calabarzon,Bank Transfer,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,2,8950.0,0.0,85.0,17985.0,4.9,No
+ORD-30225,2026-04-03,CUST-3180,Lazada,Central Luzon,COD,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,1,8950.0,0.0,85.0,9035.0,4.6,No
+ORD-30225,2026-04-03,CUST-3180,Lazada,Central Luzon,COD,Custom PBT Cherry Profile Keycap Set 136 Keys,Keycaps,1,1290.0,0.0,85.0,1375.0,4.6,No
+ORD-30226,2026-03-10,CUST-3456,Shopee,Cebu,COD,Govee Glide RGBIC LED Wall Light Bars Kit,Lighting,1,3890.0,0.0,85.0,3975.0,4.6,No
+ORD-30227,2026-08-21,CUST-3308,Lazada,Cebu,Credit Card,Divoom Ditoo Retro Pixel Art Smart Speaker,Desk Decor,1,4490.0,0.0,85.0,4575.0,5.0,No
+ORD-30228,2026-07-27,CUST-3096,Amazon,Cebu,COD,Logitech G Pro X Superlight 2 Wireless Gaming Mouse,Mice,1,7290.0,0.0,85.0,7375.0,4.7,No
+ORD-30228,2026-07-27,CUST-3096,Amazon,Cebu,COD,SteelSeries QcK Heavy XL Cloth Gaming Mousepad,Desk Mats,1,1450.0,0.0,85.0,1535.0,4.7,No
+ORD-30229,2026-08-07,CUST-3193,Amazon,Calabarzon,Maya,FIFINE AmpliGame AM8 USB/XLR Dynamic Podcast Microphone,Audio,1,2590.0,0.0,85.0,2675.0,4.2,Yes
+ORD-30230,2026-09-05,CUST-3465,Lazada,Metro Manila,COD,Baseus 11-in-1 USB-C Docking Station Hub,Power & Hubs,1,2450.0,0.0,0.0,2450.0,4.4,No
+ORD-30230,2026-09-05,CUST-3465,Lazada,Metro Manila,COD,SteelSeries QcK Heavy XL Cloth Gaming Mousepad,Desk Mats,2,1450.0,0.0,0.0,2900.0,4.4,No
+ORD-30230,2026-09-05,CUST-3465,Lazada,Metro Manila,COD,BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller,Lighting,1,8490.0,0.0,0.0,8490.0,4.4,No
+ORD-30231,2026-02-02,CUST-3221,Lazada,Metro Manila,GCash,8BitDo Pro 2 Bluetooth Wireless Gamepad,Controllers,1,2150.0,0.0,0.0,2150.0,4.4,No
+ORD-30231,2026-02-02,CUST-3221,Lazada,Metro Manila,GCash,Krytox 205g0 Mechanical Keyboard Switch Lube Kit,Keyboard Mods,1,650.0,0.0,0.0,650.0,4.4,No
+ORD-30231,2026-02-02,CUST-3221,Lazada,Metro Manila,GCash,NB North Bayou F80 Dual Monitor Desk Mount Arm,Mounts & Stands,1,1650.0,0.0,0.0,1650.0,4.4,No
+ORD-30232,2026-01-20,CUST-3109,Lazada,Central Luzon,COD,Ugreen Nexode 100W 4-Port GaN Fast Charger,Power & Hubs,1,2290.0,343.5,85.0,2031.5,4.4,Yes
+ORD-30233,2026-05-21,CUST-3386,Lazada,Metro Manila,GCash,NB North Bayou F80 Dual Monitor Desk Mount Arm,Mounts & Stands,1,1650.0,0.0,0.0,1650.0,4.4,No
+ORD-30233,2026-05-21,CUST-3386,Lazada,Metro Manila,GCash,Pulsar X2V2 Wireless Gaming Mouse Lightweight,Mice,2,4890.0,0.0,0.0,9780.0,4.4,No
+ORD-30233,2026-05-21,CUST-3386,Lazada,Metro Manila,GCash,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,1,8950.0,0.0,0.0,8950.0,4.4,No
+ORD-30234,2026-07-25,CUST-3233,Shopee,Metro Manila,COD,BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller,Lighting,1,8490.0,0.0,0.0,8490.0,4.2,No
+ORD-30234,2026-07-25,CUST-3233,Shopee,Metro Manila,COD,Grovemade Felt Desk Mat Charcoal Large,Desk Mats,1,4350.0,0.0,0.0,4350.0,4.2,No
+ORD-30234,2026-07-25,CUST-3233,Shopee,Metro Manila,COD,FIFINE AmpliGame AM8 USB/XLR Dynamic Podcast Microphone,Audio,1,2590.0,0.0,0.0,2590.0,4.2,No
+ORD-30235,2026-02-21,CUST-3391,Lazada,Metro Manila,Credit Card,Grovemade Felt Desk Mat Charcoal Large,Desk Mats,1,4350.0,0.0,0.0,4350.0,4.9,No
+ORD-30236,2026-06-13,CUST-3439,Lazada,Metro Manila,COD,Govee Glide RGBIC LED Wall Light Bars Kit,Lighting,2,3890.0,583.5,0.0,6613.0,4.9,Yes
+ORD-30237,2026-10-04,CUST-3049,Shopee,Cebu,Maya,FIFINE AmpliGame AM8 USB/XLR Dynamic Podcast Microphone,Audio,2,2590.0,0.0,85.0,5265.0,4.3,No
+ORD-30237,2026-10-04,CUST-3049,Shopee,Cebu,Maya,Elgato Stream Deck MK.2 15-Key Controller,Controllers,1,7450.0,0.0,85.0,7535.0,4.3,No
+ORD-30237,2026-10-04,CUST-3049,Shopee,Cebu,Maya,Ugreen Nexode 100W 4-Port GaN Fast Charger,Power & Hubs,1,2290.0,0.0,85.0,2375.0,4.3,No
+ORD-30238,2026-01-04,CUST-3458,Shopee,Calabarzon,COD,BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller,Lighting,1,8490.0,0.0,85.0,8575.0,5.0,Yes
+ORD-30238,2026-01-04,CUST-3458,Shopee,Calabarzon,COD,Grovemade Felt Desk Mat Charcoal Large,Desk Mats,1,4350.0,652.5,85.0,3782.5,5.0,Yes
+ORD-30238,2026-01-04,CUST-3458,Shopee,Calabarzon,COD,Govee Glide RGBIC LED Wall Light Bars Kit,Lighting,2,3890.0,389.0,85.0,7087.0,5.0,Yes
+ORD-30238,2026-01-04,CUST-3458,Shopee,Calabarzon,COD,Baseus 11-in-1 USB-C Docking Station Hub,Power & Hubs,1,2450.0,122.5,85.0,2412.5,5.0,Yes
+ORD-30239,2026-03-02,CUST-3155,Shopee,Metro Manila,Credit Card,Ugreen Nexode 100W 4-Port GaN Fast Charger,Power & Hubs,2,2290.0,0.0,0.0,4580.0,4.4,No
+ORD-30240,2026-01-13,CUST-3419,Shopee,Metro Manila,Credit Card,RK ROYAL KLUDGE RK84 75% Triple Mode Mechanical Keyboard,Keyboards,1,2690.0,403.5,0.0,2286.5,5.0,Yes
+ORD-30240,2026-01-13,CUST-3419,Shopee,Metro Manila,Credit Card,8BitDo Pro 2 Bluetooth Wireless Gamepad,Controllers,2,2150.0,0.0,0.0,4300.0,5.0,Yes
+ORD-30240,2026-01-13,CUST-3419,Shopee,Metro Manila,Credit Card,NB North Bayou F80 Dual Monitor Desk Mount Arm,Mounts & Stands,1,1650.0,165.0,0.0,1485.0,5.0,Yes
+ORD-30240,2026-01-13,CUST-3419,Shopee,Metro Manila,Credit Card,Moondrop Blessing 3 1DD+4BA In-Ear Monitors IEM,Audio,1,14950.0,1495.0,0.0,13455.0,5.0,Yes
+ORD-30241,2026-10-19,CUST-3229,Amazon,Metro Manila,Credit Card,RK ROYAL KLUDGE RK84 75% Triple Mode Mechanical Keyboard,Keyboards,2,2690.0,0.0,0.0,5380.0,4.4,No
+ORD-30241,2026-10-19,CUST-3229,Amazon,Metro Manila,Credit Card,8BitDo Pro 2 Bluetooth Wireless Gamepad,Controllers,1,2150.0,0.0,0.0,2150.0,4.4,No
+ORD-30241,2026-10-19,CUST-3229,Amazon,Metro Manila,Credit Card,Grovemade Felt Desk Mat Charcoal Large,Desk Mats,1,4350.0,0.0,0.0,4350.0,4.4,No
+ORD-30241,2026-10-19,CUST-3229,Amazon,Metro Manila,Credit Card,Baseus 11-in-1 USB-C Docking Station Hub,Power & Hubs,1,2450.0,0.0,0.0,2450.0,4.4,No
+ORD-30242,2026-08-07,CUST-3201,Lazada,Cebu,Credit Card,FIFINE AmpliGame AM8 USB/XLR Dynamic Podcast Microphone,Audio,1,2590.0,0.0,85.0,2675.0,4.9,No
+ORD-30243,2026-10-16,CUST-3320,Lazada,Calabarzon,Credit Card,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,1,8950.0,0.0,85.0,9035.0,4.4,No
+ORD-30243,2026-10-16,CUST-3320,Lazada,Calabarzon,Credit Card,Custom PBT Cherry Profile Keycap Set 136 Keys,Keycaps,1,1290.0,0.0,85.0,1375.0,4.4,No
+ORD-30243,2026-10-16,CUST-3320,Lazada,Calabarzon,Credit Card,Krytox 205g0 Mechanical Keyboard Switch Lube Kit,Keyboard Mods,2,650.0,0.0,85.0,1385.0,4.4,No
+ORD-30243,2026-10-16,CUST-3320,Lazada,Calabarzon,Credit Card,SteelSeries QcK Heavy XL Cloth Gaming Mousepad,Desk Mats,1,1450.0,0.0,85.0,1535.0,4.4,No
+ORD-30244,2026-06-14,CUST-3491,Lazada,Metro Manila,Maya,FIFINE AmpliGame AM8 USB/XLR Dynamic Podcast Microphone,Audio,1,2590.0,0.0,0.0,2590.0,4.9,No
+ORD-30244,2026-06-14,CUST-3491,Lazada,Metro Manila,Maya,Elgato Stream Deck MK.2 15-Key Controller,Controllers,1,7450.0,0.0,0.0,7450.0,4.9,No
+ORD-30244,2026-06-14,CUST-3491,Lazada,Metro Manila,Maya,Logitech G Pro X Superlight 2 Wireless Gaming Mouse,Mice,1,7290.0,0.0,0.0,7290.0,4.9,No
+ORD-30245,2026-07-18,CUST-3268,Lazada,Cebu,COD,Quntis Computer Monitor Lamp Bar Auto-Dimming,Lighting,2,1590.0,0.0,85.0,3265.0,4.4,No
+ORD-30245,2026-07-18,CUST-3268,Lazada,Cebu,COD,Divoom Ditoo Retro Pixel Art Smart Speaker,Desk Decor,1,4490.0,0.0,85.0,4575.0,4.4,No
+ORD-30245,2026-07-18,CUST-3268,Lazada,Cebu,COD,Logitech G Pro X Superlight 2 Wireless Gaming Mouse,Mice,1,7290.0,0.0,85.0,7375.0,4.4,No
+ORD-30246,2026-10-22,CUST-3022,Shopee,Metro Manila,Credit Card,Divoom Ditoo Retro Pixel Art Smart Speaker,Desk Decor,1,4490.0,673.5,0.0,3816.5,4.3,Yes
+ORD-30247,2026-09-17,CUST-3256,Shopee,Metro Manila,Bank Transfer,Logitech G Pro X Superlight 2 Wireless Gaming Mouse,Mice,1,7290.0,0.0,0.0,7290.0,4.7,Yes
+ORD-30247,2026-09-17,CUST-3256,Shopee,Metro Manila,Bank Transfer,SteelSeries QcK Heavy XL Cloth Gaming Mousepad,Desk Mats,1,1450.0,145.0,0.0,1305.0,4.7,Yes
+ORD-30247,2026-09-17,CUST-3256,Shopee,Metro Manila,Bank Transfer,HyperX Cloud III Wireless Gaming Headset,Audio,2,5990.0,599.0,0.0,10782.0,4.7,Yes
+ORD-30248,2026-01-07,CUST-3020,Shopee,Davao,Credit Card,SteelSeries QcK Heavy XL Cloth Gaming Mousepad,Desk Mats,1,1450.0,0.0,85.0,1535.0,4.3,No
+ORD-30248,2026-01-07,CUST-3020,Shopee,Davao,Credit Card,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,1,8950.0,0.0,85.0,9035.0,4.3,No
+ORD-30249,2026-04-24,CUST-3423,Shopee,Calabarzon,Maya,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,1,8950.0,0.0,85.0,9035.0,4.8,No
+ORD-30249,2026-04-24,CUST-3423,Shopee,Calabarzon,Maya,Custom PBT Cherry Profile Keycap Set 136 Keys,Keycaps,1,1290.0,0.0,85.0,1375.0,4.8,No
+ORD-30249,2026-04-24,CUST-3423,Shopee,Calabarzon,Maya,Krytox 205g0 Mechanical Keyboard Switch Lube Kit,Keyboard Mods,2,650.0,0.0,85.0,1385.0,4.8,No
+ORD-30249,2026-04-24,CUST-3423,Shopee,Calabarzon,Maya,HyperX Cloud III Wireless Gaming Headset,Audio,1,5990.0,0.0,85.0,6075.0,4.8,No
+ORD-30249,2026-04-24,CUST-3423,Shopee,Calabarzon,Maya,RK ROYAL KLUDGE RK84 75% Triple Mode Mechanical Keyboard,Keyboards,1,2690.0,0.0,85.0,2775.0,4.8,No
+ORD-30250,2026-10-20,CUST-3405,Amazon,Metro Manila,Credit Card,BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller,Lighting,1,8490.0,1273.5,0.0,7216.5,4.8,Yes
+ORD-30250,2026-10-20,CUST-3405,Amazon,Metro Manila,Credit Card,Grovemade Felt Desk Mat Charcoal Large,Desk Mats,1,4350.0,0.0,0.0,4350.0,4.8,Yes
+ORD-30251,2026-03-09,CUST-3312,Amazon,Calabarzon,Maya,Ugreen Nexode 100W 4-Port GaN Fast Charger,Power & Hubs,2,2290.0,229.0,85.0,4207.0,4.6,Yes
+ORD-30251,2026-03-09,CUST-3312,Amazon,Calabarzon,Maya,Baseus 11-in-1 USB-C Docking Station Hub,Power & Hubs,1,2450.0,245.0,85.0,2290.0,4.6,Yes
+ORD-30251,2026-03-09,CUST-3312,Amazon,Calabarzon,Maya,Moondrop Blessing 3 1DD+4BA In-Ear Monitors IEM,Audio,2,14950.0,1495.0,85.0,26995.0,4.6,Yes
+ORD-30252,2026-08-14,CUST-3159,Amazon,Cebu,GCash,Logitech G Pro X Superlight 2 Wireless Gaming Mouse,Mice,1,7290.0,0.0,85.0,7375.0,4.8,No
+ORD-30252,2026-08-14,CUST-3159,Amazon,Cebu,GCash,Divoom Ditoo Retro Pixel Art Smart Speaker,Desk Decor,1,4490.0,0.0,85.0,4575.0,4.8,No
+ORD-30253,2026-08-30,CUST-3090,Shopee,Pampanga,Bank Transfer,Logitech G Pro X Superlight 2 Wireless Gaming Mouse,Mice,1,7290.0,0.0,85.0,7375.0,5.0,No
+ORD-30253,2026-08-30,CUST-3090,Shopee,Pampanga,Bank Transfer,SteelSeries QcK Heavy XL Cloth Gaming Mousepad,Desk Mats,1,1450.0,0.0,85.0,1535.0,5.0,No
+ORD-30253,2026-08-30,CUST-3090,Shopee,Pampanga,Bank Transfer,HyperX Cloud III Wireless Gaming Headset,Audio,1,5990.0,0.0,85.0,6075.0,5.0,No
+ORD-30254,2026-01-04,CUST-3252,Amazon,Metro Manila,Credit Card,RK ROYAL KLUDGE RK84 75% Triple Mode Mechanical Keyboard,Keyboards,2,2690.0,0.0,0.0,5380.0,4.7,No
+ORD-30254,2026-01-04,CUST-3252,Amazon,Metro Manila,Credit Card,8BitDo Pro 2 Bluetooth Wireless Gamepad,Controllers,1,2150.0,0.0,0.0,2150.0,4.7,No
+ORD-30254,2026-01-04,CUST-3252,Amazon,Metro Manila,Credit Card,NB North Bayou F80 Dual Monitor Desk Mount Arm,Mounts & Stands,1,1650.0,0.0,0.0,1650.0,4.7,No
+ORD-30254,2026-01-04,CUST-3252,Amazon,Metro Manila,Credit Card,HyperX Cloud III Wireless Gaming Headset,Audio,1,5990.0,0.0,0.0,5990.0,4.7,No
+ORD-30255,2026-06-28,CUST-3184,Amazon,Davao,GCash,FIFINE AmpliGame AM8 USB/XLR Dynamic Podcast Microphone,Audio,1,2590.0,0.0,85.0,2675.0,4.3,No
+ORD-30256,2026-09-23,CUST-3094,Shopee,Calabarzon,GCash,Baseus 11-in-1 USB-C Docking Station Hub,Power & Hubs,1,2450.0,245.0,85.0,2290.0,4.6,Yes
+ORD-30257,2026-03-06,CUST-3232,Shopee,Davao,Maya,HyperX Cloud III Wireless Gaming Headset,Audio,1,5990.0,299.5,85.0,5775.5,4.9,Yes
+ORD-30258,2026-08-31,CUST-3311,Lazada,Davao,Credit Card,Logitech G Pro X Superlight 2 Wireless Gaming Mouse,Mice,1,7290.0,1093.5,85.0,6281.5,4.9,Yes
+ORD-30258,2026-08-31,CUST-3311,Lazada,Davao,Credit Card,SteelSeries QcK Heavy XL Cloth Gaming Mousepad,Desk Mats,1,1450.0,72.5,85.0,1462.5,4.9,Yes
+ORD-30258,2026-08-31,CUST-3311,Lazada,Davao,Credit Card,HyperX Cloud III Wireless Gaming Headset,Audio,1,5990.0,898.5,85.0,5176.5,4.9,Yes
+ORD-30259,2026-03-09,CUST-3020,Shopee,Calabarzon,Credit Card,BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller,Lighting,1,8490.0,0.0,85.0,8575.0,4.7,No
+ORD-30259,2026-03-09,CUST-3020,Shopee,Calabarzon,Credit Card,Moondrop Blessing 3 1DD+4BA In-Ear Monitors IEM,Audio,1,14950.0,0.0,85.0,15035.0,4.7,No
+ORD-30259,2026-03-09,CUST-3020,Shopee,Calabarzon,Credit Card,Logitech G Pro X Superlight 2 Wireless Gaming Mouse,Mice,2,7290.0,0.0,85.0,14665.0,4.7,No
+ORD-30259,2026-03-09,CUST-3020,Shopee,Calabarzon,Credit Card,NB North Bayou F80 Dual Monitor Desk Mount Arm,Mounts & Stands,1,1650.0,0.0,85.0,1735.0,4.7,No
+ORD-30260,2026-07-31,CUST-3277,Shopee,Metro Manila,Bank Transfer,RK ROYAL KLUDGE RK84 75% Triple Mode Mechanical Keyboard,Keyboards,1,2690.0,0.0,0.0,2690.0,4.5,No
+ORD-30260,2026-07-31,CUST-3277,Shopee,Metro Manila,Bank Transfer,BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller,Lighting,1,8490.0,0.0,0.0,8490.0,4.5,No
+ORD-30260,2026-07-31,CUST-3277,Shopee,Metro Manila,Bank Transfer,8BitDo Pro 2 Bluetooth Wireless Gamepad,Controllers,1,2150.0,0.0,0.0,2150.0,4.5,No
+ORD-30260,2026-07-31,CUST-3277,Shopee,Metro Manila,Bank Transfer,Krytox 205g0 Mechanical Keyboard Switch Lube Kit,Keyboard Mods,1,650.0,0.0,0.0,650.0,4.5,No
+ORD-30261,2026-09-23,CUST-3423,Lazada,Pampanga,COD,SteelSeries QcK Heavy XL Cloth Gaming Mousepad,Desk Mats,1,1450.0,0.0,85.0,1535.0,4.6,No
+ORD-30261,2026-09-23,CUST-3423,Lazada,Pampanga,COD,Divoom Ditoo Retro Pixel Art Smart Speaker,Desk Decor,1,4490.0,0.0,85.0,4575.0,4.6,No
+ORD-30261,2026-09-23,CUST-3423,Lazada,Pampanga,COD,FIFINE AmpliGame AM8 USB/XLR Dynamic Podcast Microphone,Audio,1,2590.0,0.0,85.0,2675.0,4.6,No
+ORD-30262,2026-07-17,CUST-3180,Shopee,Metro Manila,COD,Logitech G Pro X Superlight 2 Wireless Gaming Mouse,Mice,1,7290.0,0.0,0.0,7290.0,4.4,No
+ORD-30262,2026-07-17,CUST-3180,Shopee,Metro Manila,COD,SteelSeries QcK Heavy XL Cloth Gaming Mousepad,Desk Mats,1,1450.0,0.0,0.0,1450.0,4.4,No
+ORD-30262,2026-07-17,CUST-3180,Shopee,Metro Manila,COD,HyperX Cloud III Wireless Gaming Headset,Audio,1,5990.0,0.0,0.0,5990.0,4.4,No
+ORD-30263,2026-01-20,CUST-3278,Lazada,Metro Manila,Maya,Custom PBT Cherry Profile Keycap Set 136 Keys,Keycaps,1,1290.0,129.0,0.0,1161.0,4.6,Yes
+ORD-30263,2026-01-20,CUST-3278,Lazada,Metro Manila,Maya,FIFINE AmpliGame AM8 USB/XLR Dynamic Podcast Microphone,Audio,1,2590.0,129.5,0.0,2460.5,4.6,Yes
+ORD-30263,2026-01-20,CUST-3278,Lazada,Metro Manila,Maya,RK ROYAL KLUDGE RK84 75% Triple Mode Mechanical Keyboard,Keyboards,1,2690.0,0.0,0.0,2690.0,4.6,Yes
+ORD-30263,2026-01-20,CUST-3278,Lazada,Metro Manila,Maya,Ugreen Nexode 100W 4-Port GaN Fast Charger,Power & Hubs,2,2290.0,114.5,0.0,4351.0,4.6,Yes
+ORD-30264,2026-10-27,CUST-3261,Amazon,Metro Manila,Credit Card,BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller,Lighting,2,8490.0,424.5,0.0,16131.0,4.6,Yes
+ORD-30265,2026-05-12,CUST-3407,Shopee,Davao,GCash,Baseus 11-in-1 USB-C Docking Station Hub,Power & Hubs,1,2450.0,0.0,85.0,2535.0,4.8,No
+ORD-30265,2026-05-12,CUST-3407,Shopee,Davao,GCash,Grovemade Felt Desk Mat Charcoal Large,Desk Mats,1,4350.0,0.0,85.0,4435.0,4.8,No
+ORD-30265,2026-05-12,CUST-3407,Shopee,Davao,GCash,Elgato Stream Deck MK.2 15-Key Controller,Controllers,1,7450.0,0.0,85.0,7535.0,4.8,No
+ORD-30265,2026-05-12,CUST-3407,Shopee,Davao,GCash,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,1,8950.0,0.0,85.0,9035.0,4.8,No
+ORD-30266,2026-09-14,CUST-3390,Shopee,Calabarzon,GCash,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,1,8950.0,0.0,85.0,9035.0,4.6,No
+ORD-30266,2026-09-14,CUST-3390,Shopee,Calabarzon,GCash,RK ROYAL KLUDGE RK84 75% Triple Mode Mechanical Keyboard,Keyboards,1,2690.0,0.0,85.0,2775.0,4.6,No
+ORD-30267,2026-04-25,CUST-3481,Shopee,Davao,Maya,BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller,Lighting,1,8490.0,0.0,85.0,8575.0,4.7,No
+ORD-30267,2026-04-25,CUST-3481,Shopee,Davao,Maya,Grovemade Felt Desk Mat Charcoal Large,Desk Mats,1,4350.0,0.0,85.0,4435.0,4.7,No
+ORD-30267,2026-04-25,CUST-3481,Shopee,Davao,Maya,8BitDo Pro 2 Bluetooth Wireless Gamepad,Controllers,2,2150.0,0.0,85.0,4385.0,4.7,No
+ORD-30267,2026-04-25,CUST-3481,Shopee,Davao,Maya,RK ROYAL KLUDGE RK84 75% Triple Mode Mechanical Keyboard,Keyboards,1,2690.0,0.0,85.0,2775.0,4.7,No
+ORD-30268,2026-10-03,CUST-3335,Lazada,Metro Manila,GCash,RK ROYAL KLUDGE RK84 75% Triple Mode Mechanical Keyboard,Keyboards,1,2690.0,0.0,0.0,2690.0,4.9,No
+ORD-30268,2026-10-03,CUST-3335,Lazada,Metro Manila,GCash,8BitDo Pro 2 Bluetooth Wireless Gamepad,Controllers,2,2150.0,0.0,0.0,4300.0,4.9,No
+ORD-30268,2026-10-03,CUST-3335,Lazada,Metro Manila,GCash,Custom PBT Cherry Profile Keycap Set 136 Keys,Keycaps,1,1290.0,0.0,0.0,1290.0,4.9,No
+ORD-30268,2026-10-03,CUST-3335,Lazada,Metro Manila,GCash,FIFINE AmpliGame AM8 USB/XLR Dynamic Podcast Microphone,Audio,1,2590.0,0.0,0.0,2590.0,4.9,No
+ORD-30269,2026-08-19,CUST-3261,Lazada,Calabarzon,Credit Card,SteelSeries QcK Heavy XL Cloth Gaming Mousepad,Desk Mats,1,1450.0,0.0,85.0,1535.0,4.3,No
+ORD-30269,2026-08-19,CUST-3261,Lazada,Calabarzon,Credit Card,FIFINE AmpliGame AM8 USB/XLR Dynamic Podcast Microphone,Audio,1,2590.0,0.0,85.0,2675.0,4.3,No
+ORD-30270,2026-03-22,CUST-3483,Lazada,Pampanga,Credit Card,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,1,8950.0,0.0,85.0,9035.0,4.4,No
+ORD-30270,2026-03-22,CUST-3483,Lazada,Pampanga,Credit Card,Custom PBT Cherry Profile Keycap Set 136 Keys,Keycaps,1,1290.0,0.0,85.0,1375.0,4.4,No
+ORD-30270,2026-03-22,CUST-3483,Lazada,Pampanga,Credit Card,Krytox 205g0 Mechanical Keyboard Switch Lube Kit,Keyboard Mods,1,650.0,0.0,85.0,735.0,4.4,No
+ORD-30270,2026-03-22,CUST-3483,Lazada,Pampanga,Credit Card,HyperX Cloud III Wireless Gaming Headset,Audio,1,5990.0,0.0,85.0,6075.0,4.4,No
+ORD-30271,2026-10-25,CUST-3146,Amazon,Calabarzon,COD,FIFINE AmpliGame AM8 USB/XLR Dynamic Podcast Microphone,Audio,2,2590.0,0.0,85.0,5265.0,4.5,No
+ORD-30271,2026-10-25,CUST-3146,Amazon,Calabarzon,COD,Elgato Stream Deck MK.2 15-Key Controller,Controllers,1,7450.0,0.0,85.0,7535.0,4.5,No
+ORD-30271,2026-10-25,CUST-3146,Amazon,Calabarzon,COD,Custom PBT Cherry Profile Keycap Set 136 Keys,Keycaps,1,1290.0,0.0,85.0,1375.0,4.5,No
+ORD-30271,2026-10-25,CUST-3146,Amazon,Calabarzon,COD,HyperX Cloud III Wireless Gaming Headset,Audio,1,5990.0,0.0,85.0,6075.0,4.5,No
+ORD-30272,2026-02-14,CUST-3222,Shopee,Calabarzon,GCash,FIFINE AmpliGame AM8 USB/XLR Dynamic Podcast Microphone,Audio,1,2590.0,129.5,85.0,2545.5,4.5,Yes
+ORD-30273,2026-05-21,CUST-3449,Shopee,Metro Manila,GCash,Logitech G Pro X Superlight 2 Wireless Gaming Mouse,Mice,1,7290.0,0.0,0.0,7290.0,4.7,No
+ORD-30274,2026-07-02,CUST-3060,Shopee,Davao,Credit Card,SteelSeries QcK Heavy XL Cloth Gaming Mousepad,Desk Mats,1,1450.0,0.0,85.0,1535.0,4.3,No
+ORD-30274,2026-07-02,CUST-3060,Shopee,Davao,Credit Card,HyperX Cloud III Wireless Gaming Headset,Audio,1,5990.0,0.0,85.0,6075.0,4.3,No
+ORD-30274,2026-07-02,CUST-3060,Shopee,Davao,Credit Card,Quntis Computer Monitor Lamp Bar Auto-Dimming,Lighting,1,1590.0,0.0,85.0,1675.0,4.3,No
+ORD-30274,2026-07-02,CUST-3060,Shopee,Davao,Credit Card,8BitDo Pro 2 Bluetooth Wireless Gamepad,Controllers,1,2150.0,0.0,85.0,2235.0,4.3,No
+ORD-30275,2026-06-04,CUST-3099,Lazada,Calabarzon,COD,RK ROYAL KLUDGE RK84 75% Triple Mode Mechanical Keyboard,Keyboards,1,2690.0,0.0,85.0,2775.0,4.2,No
+ORD-30275,2026-06-04,CUST-3099,Lazada,Calabarzon,COD,8BitDo Pro 2 Bluetooth Wireless Gamepad,Controllers,1,2150.0,0.0,85.0,2235.0,4.2,No
+ORD-30276,2026-10-19,CUST-3185,Amazon,Cebu,GCash,Ugreen Nexode 100W 4-Port GaN Fast Charger,Power & Hubs,1,2290.0,343.5,85.0,2031.5,4.5,Yes
+ORD-30276,2026-10-19,CUST-3185,Amazon,Cebu,GCash,FIFINE AmpliGame AM8 USB/XLR Dynamic Podcast Microphone,Audio,1,2590.0,388.5,85.0,2286.5,4.5,Yes
+ORD-30277,2026-09-17,CUST-3320,Shopee,Metro Manila,GCash,Custom PBT Cherry Profile Keycap Set 136 Keys,Keycaps,2,1290.0,0.0,0.0,2580.0,4.8,Yes
+ORD-30277,2026-09-17,CUST-3320,Shopee,Metro Manila,GCash,Krytox 205g0 Mechanical Keyboard Switch Lube Kit,Keyboard Mods,1,650.0,65.0,0.0,585.0,4.8,Yes
+ORD-30278,2026-04-12,CUST-3249,Shopee,Calabarzon,COD,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,1,8950.0,895.0,85.0,8140.0,4.6,Yes
+ORD-30278,2026-04-12,CUST-3249,Shopee,Calabarzon,COD,Custom PBT Cherry Profile Keycap Set 136 Keys,Keycaps,1,1290.0,193.5,85.0,1181.5,4.6,Yes
+ORD-30278,2026-04-12,CUST-3249,Shopee,Calabarzon,COD,Krytox 205g0 Mechanical Keyboard Switch Lube Kit,Keyboard Mods,1,650.0,65.0,85.0,670.0,4.6,Yes
+ORD-30279,2026-05-06,CUST-3396,Shopee,Central Luzon,GCash,Grovemade Felt Desk Mat Charcoal Large,Desk Mats,1,4350.0,0.0,85.0,4435.0,4.3,No
+ORD-30279,2026-05-06,CUST-3396,Shopee,Central Luzon,GCash,Pulsar X2V2 Wireless Gaming Mouse Lightweight,Mice,1,4890.0,0.0,85.0,4975.0,4.3,No
+ORD-30279,2026-05-06,CUST-3396,Shopee,Central Luzon,GCash,Custom PBT Cherry Profile Keycap Set 136 Keys,Keycaps,1,1290.0,0.0,85.0,1375.0,4.3,No
+ORD-30279,2026-05-06,CUST-3396,Shopee,Central Luzon,GCash,Divoom Ditoo Retro Pixel Art Smart Speaker,Desk Decor,1,4490.0,0.0,85.0,4575.0,4.3,No
+ORD-30280,2026-01-01,CUST-3249,Lazada,Central Luzon,Credit Card,Ugreen Nexode 100W 4-Port GaN Fast Charger,Power & Hubs,1,2290.0,229.0,85.0,2146.0,4.7,Yes
+ORD-30280,2026-01-01,CUST-3249,Lazada,Central Luzon,Credit Card,Baseus 11-in-1 USB-C Docking Station Hub,Power & Hubs,2,2450.0,367.5,85.0,4250.0,4.7,Yes
+ORD-30281,2026-06-07,CUST-3056,Lazada,Metro Manila,Bank Transfer,FIFINE AmpliGame AM8 USB/XLR Dynamic Podcast Microphone,Audio,1,2590.0,0.0,0.0,2590.0,4.2,No
+ORD-30281,2026-06-07,CUST-3056,Lazada,Metro Manila,Bank Transfer,Elgato Stream Deck MK.2 15-Key Controller,Controllers,1,7450.0,0.0,0.0,7450.0,4.2,No
+ORD-30281,2026-06-07,CUST-3056,Lazada,Metro Manila,Bank Transfer,Grovemade Felt Desk Mat Charcoal Large,Desk Mats,1,4350.0,0.0,0.0,4350.0,4.2,No
+ORD-30282,2026-08-31,CUST-3007,Shopee,Metro Manila,COD,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,1,8950.0,0.0,0.0,8950.0,4.2,No
+ORD-30282,2026-08-31,CUST-3007,Shopee,Metro Manila,COD,Custom PBT Cherry Profile Keycap Set 136 Keys,Keycaps,1,1290.0,0.0,0.0,1290.0,4.2,No
+ORD-30282,2026-08-31,CUST-3007,Shopee,Metro Manila,COD,Krytox 205g0 Mechanical Keyboard Switch Lube Kit,Keyboard Mods,2,650.0,0.0,0.0,1300.0,4.2,No
+ORD-30283,2026-07-08,CUST-3222,Lazada,Metro Manila,GCash,Logitech G Pro X Superlight 2 Wireless Gaming Mouse,Mice,1,7290.0,0.0,0.0,7290.0,5.0,Yes
+ORD-30284,2026-05-24,CUST-3164,Shopee,Calabarzon,Credit Card,BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller,Lighting,1,8490.0,0.0,85.0,8575.0,4.3,No
+ORD-30284,2026-05-24,CUST-3164,Shopee,Calabarzon,Credit Card,Grovemade Felt Desk Mat Charcoal Large,Desk Mats,2,4350.0,0.0,85.0,8785.0,4.3,No
+ORD-30285,2026-05-25,CUST-3082,Shopee,Pampanga,COD,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,1,8950.0,0.0,85.0,9035.0,4.8,No
+ORD-30285,2026-05-25,CUST-3082,Shopee,Pampanga,COD,Custom PBT Cherry Profile Keycap Set 136 Keys,Keycaps,1,1290.0,0.0,85.0,1375.0,4.8,No
+ORD-30285,2026-05-25,CUST-3082,Shopee,Pampanga,COD,Krytox 205g0 Mechanical Keyboard Switch Lube Kit,Keyboard Mods,1,650.0,0.0,85.0,735.0,4.8,No
+ORD-30286,2026-09-02,CUST-3466,Lazada,Central Luzon,Bank Transfer,Govee Glide RGBIC LED Wall Light Bars Kit,Lighting,1,3890.0,0.0,85.0,3975.0,4.9,No
+ORD-30286,2026-09-02,CUST-3466,Lazada,Central Luzon,Bank Transfer,Krytox 205g0 Mechanical Keyboard Switch Lube Kit,Keyboard Mods,1,650.0,0.0,85.0,735.0,4.9,No
+ORD-30286,2026-09-02,CUST-3466,Lazada,Central Luzon,Bank Transfer,Divoom Ditoo Retro Pixel Art Smart Speaker,Desk Decor,2,4490.0,0.0,85.0,9065.0,4.9,No
+ORD-30286,2026-09-02,CUST-3466,Lazada,Central Luzon,Bank Transfer,Quntis Computer Monitor Lamp Bar Auto-Dimming,Lighting,1,1590.0,0.0,85.0,1675.0,4.9,No
+ORD-30286,2026-09-02,CUST-3466,Lazada,Central Luzon,Bank Transfer,BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller,Lighting,1,8490.0,0.0,85.0,8575.0,4.9,No
+ORD-30287,2026-07-27,CUST-3198,Shopee,Pampanga,Bank Transfer,BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller,Lighting,1,8490.0,0.0,85.0,8575.0,4.7,No
+ORD-30287,2026-07-27,CUST-3198,Shopee,Pampanga,Bank Transfer,Grovemade Felt Desk Mat Charcoal Large,Desk Mats,1,4350.0,0.0,85.0,4435.0,4.7,No
+ORD-30288,2026-05-08,CUST-3146,Lazada,Pampanga,GCash,NB North Bayou F80 Dual Monitor Desk Mount Arm,Mounts & Stands,1,1650.0,0.0,85.0,1735.0,4.8,No
+ORD-30289,2026-02-24,CUST-3300,Lazada,Central Luzon,Bank Transfer,Pulsar X2V2 Wireless Gaming Mouse Lightweight,Mice,1,4890.0,489.0,85.0,4486.0,4.4,Yes
+ORD-30289,2026-02-24,CUST-3300,Lazada,Central Luzon,Bank Transfer,SteelSeries QcK Heavy XL Cloth Gaming Mousepad,Desk Mats,1,1450.0,72.5,85.0,1462.5,4.4,Yes
+ORD-30289,2026-02-24,CUST-3300,Lazada,Central Luzon,Bank Transfer,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,1,8950.0,0.0,85.0,9035.0,4.4,Yes
+ORD-30289,2026-02-24,CUST-3300,Lazada,Central Luzon,Bank Transfer,Quntis Computer Monitor Lamp Bar Auto-Dimming,Lighting,1,1590.0,0.0,85.0,1675.0,4.4,Yes
+ORD-30289,2026-02-24,CUST-3300,Lazada,Central Luzon,Bank Transfer,Divoom Ditoo Retro Pixel Art Smart Speaker,Desk Decor,1,4490.0,0.0,85.0,4575.0,4.4,Yes
+ORD-30290,2026-01-24,CUST-3090,Shopee,Metro Manila,Maya,Moondrop Blessing 3 1DD+4BA In-Ear Monitors IEM,Audio,2,14950.0,747.5,0.0,28405.0,4.3,Yes
+ORD-30290,2026-01-24,CUST-3090,Shopee,Metro Manila,Maya,Ugreen Nexode 100W 4-Port GaN Fast Charger,Power & Hubs,1,2290.0,343.5,0.0,1946.5,4.3,Yes
+ORD-30290,2026-01-24,CUST-3090,Shopee,Metro Manila,Maya,Pulsar X2V2 Wireless Gaming Mouse Lightweight,Mice,2,4890.0,0.0,0.0,9780.0,4.3,Yes
+ORD-30290,2026-01-24,CUST-3090,Shopee,Metro Manila,Maya,NB North Bayou F80 Dual Monitor Desk Mount Arm,Mounts & Stands,1,1650.0,247.5,0.0,1402.5,4.3,Yes
+ORD-30291,2026-03-17,CUST-3320,Lazada,Central Luzon,Bank Transfer,RK ROYAL KLUDGE RK84 75% Triple Mode Mechanical Keyboard,Keyboards,1,2690.0,0.0,85.0,2775.0,4.7,No
+ORD-30291,2026-03-17,CUST-3320,Lazada,Central Luzon,Bank Transfer,8BitDo Pro 2 Bluetooth Wireless Gamepad,Controllers,1,2150.0,0.0,85.0,2235.0,4.7,No
+ORD-30292,2026-10-22,CUST-3167,Shopee,Calabarzon,Credit Card,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,1,8950.0,0.0,85.0,9035.0,4.9,No
+ORD-30292,2026-10-22,CUST-3167,Shopee,Calabarzon,Credit Card,Custom PBT Cherry Profile Keycap Set 136 Keys,Keycaps,1,1290.0,0.0,85.0,1375.0,4.9,No
+ORD-30293,2026-02-27,CUST-3114,Amazon,Pampanga,Credit Card,Ugreen Nexode 100W 4-Port GaN Fast Charger,Power & Hubs,1,2290.0,0.0,85.0,2375.0,4.6,No
+ORD-30293,2026-02-27,CUST-3114,Amazon,Pampanga,Credit Card,8BitDo Pro 2 Bluetooth Wireless Gamepad,Controllers,1,2150.0,0.0,85.0,2235.0,4.6,No
+ORD-30293,2026-02-27,CUST-3114,Amazon,Pampanga,Credit Card,Logitech G Pro X Superlight 2 Wireless Gaming Mouse,Mice,1,7290.0,0.0,85.0,7375.0,4.6,No
+ORD-30293,2026-02-27,CUST-3114,Amazon,Pampanga,Credit Card,Krytox 205g0 Mechanical Keyboard Switch Lube Kit,Keyboard Mods,1,650.0,0.0,85.0,735.0,4.6,No
+ORD-30294,2026-07-01,CUST-3461,Lazada,Cebu,Credit Card,BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller,Lighting,1,8490.0,0.0,85.0,8575.0,5.0,No
+ORD-30294,2026-07-01,CUST-3461,Lazada,Cebu,Credit Card,Grovemade Felt Desk Mat Charcoal Large,Desk Mats,2,4350.0,0.0,85.0,8785.0,5.0,No
+ORD-30295,2026-08-30,CUST-3005,Shopee,Calabarzon,GCash,FIFINE AmpliGame AM8 USB/XLR Dynamic Podcast Microphone,Audio,1,2590.0,0.0,85.0,2675.0,4.3,No
+ORD-30295,2026-08-30,CUST-3005,Shopee,Calabarzon,GCash,Elgato Stream Deck MK.2 15-Key Controller,Controllers,1,7450.0,0.0,85.0,7535.0,4.3,No
+ORD-30295,2026-08-30,CUST-3005,Shopee,Calabarzon,GCash,Krytox 205g0 Mechanical Keyboard Switch Lube Kit,Keyboard Mods,1,650.0,0.0,85.0,735.0,4.3,No
+ORD-30295,2026-08-30,CUST-3005,Shopee,Calabarzon,GCash,Custom PBT Cherry Profile Keycap Set 136 Keys,Keycaps,1,1290.0,0.0,85.0,1375.0,4.3,No
+ORD-30296,2026-05-17,CUST-3239,Lazada,Calabarzon,COD,Logitech G Pro X Superlight 2 Wireless Gaming Mouse,Mice,1,7290.0,364.5,85.0,7010.5,4.7,Yes
+ORD-30297,2026-01-24,CUST-3051,Shopee,Pampanga,GCash,NB North Bayou F80 Dual Monitor Desk Mount Arm,Mounts & Stands,1,1650.0,0.0,85.0,1735.0,4.5,No
+ORD-30297,2026-01-24,CUST-3051,Shopee,Pampanga,GCash,Baseus 11-in-1 USB-C Docking Station Hub,Power & Hubs,1,2450.0,0.0,85.0,2535.0,4.5,No
+ORD-30297,2026-01-24,CUST-3051,Shopee,Pampanga,GCash,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,2,8950.0,0.0,85.0,17985.0,4.5,No
+ORD-30298,2026-03-11,CUST-3176,Lazada,Calabarzon,GCash,RK ROYAL KLUDGE RK84 75% Triple Mode Mechanical Keyboard,Keyboards,1,2690.0,134.5,85.0,2640.5,4.8,Yes
+ORD-30298,2026-03-11,CUST-3176,Lazada,Calabarzon,GCash,BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller,Lighting,2,8490.0,424.5,85.0,16216.0,4.8,Yes
+ORD-30299,2026-03-31,CUST-3424,Lazada,Metro Manila,COD,FIFINE AmpliGame AM8 USB/XLR Dynamic Podcast Microphone,Audio,1,2590.0,129.5,0.0,2460.5,4.8,Yes
+ORD-30299,2026-03-31,CUST-3424,Lazada,Metro Manila,COD,Elgato Stream Deck MK.2 15-Key Controller,Controllers,1,7450.0,0.0,0.0,7450.0,4.8,Yes
+ORD-30299,2026-03-31,CUST-3424,Lazada,Metro Manila,COD,Pulsar X2V2 Wireless Gaming Mouse Lightweight,Mice,1,4890.0,489.0,0.0,4401.0,4.8,Yes
+ORD-30299,2026-03-31,CUST-3424,Lazada,Metro Manila,COD,8BitDo Pro 2 Bluetooth Wireless Gamepad,Controllers,1,2150.0,107.5,0.0,2042.5,4.8,Yes
+ORD-30299,2026-03-31,CUST-3424,Lazada,Metro Manila,COD,Ugreen Nexode 100W 4-Port GaN Fast Charger,Power & Hubs,1,2290.0,114.5,0.0,2175.5,4.8,Yes
+ORD-30300,2026-10-10,CUST-3364,Shopee,Central Luzon,Bank Transfer,FIFINE AmpliGame AM8 USB/XLR Dynamic Podcast Microphone,Audio,1,2590.0,0.0,85.0,2675.0,4.8,No
+ORD-30300,2026-10-10,CUST-3364,Shopee,Central Luzon,Bank Transfer,Elgato Stream Deck MK.2 15-Key Controller,Controllers,1,7450.0,0.0,85.0,7535.0,4.8,No
+ORD-30300,2026-10-10,CUST-3364,Shopee,Central Luzon,Bank Transfer,SteelSeries QcK Heavy XL Cloth Gaming Mousepad,Desk Mats,1,1450.0,0.0,85.0,1535.0,4.8,No
+ORD-30300,2026-10-10,CUST-3364,Shopee,Central Luzon,Bank Transfer,Logitech G Pro X Superlight 2 Wireless Gaming Mouse,Mice,1,7290.0,0.0,85.0,7375.0,4.8,No
+ORD-30301,2026-07-27,CUST-3322,Shopee,Metro Manila,Bank Transfer,SteelSeries QcK Heavy XL Cloth Gaming Mousepad,Desk Mats,1,1450.0,0.0,0.0,1450.0,4.8,No
+ORD-30301,2026-07-27,CUST-3322,Shopee,Metro Manila,Bank Transfer,FIFINE AmpliGame AM8 USB/XLR Dynamic Podcast Microphone,Audio,1,2590.0,0.0,0.0,2590.0,4.8,No
+ORD-30301,2026-07-27,CUST-3322,Shopee,Metro Manila,Bank Transfer,RK ROYAL KLUDGE RK84 75% Triple Mode Mechanical Keyboard,Keyboards,1,2690.0,0.0,0.0,2690.0,4.8,No
+ORD-30302,2026-10-06,CUST-3473,Amazon,Calabarzon,Bank Transfer,Logitech G Pro X Superlight 2 Wireless Gaming Mouse,Mice,1,7290.0,0.0,85.0,7375.0,5.0,Yes
+ORD-30302,2026-10-06,CUST-3473,Amazon,Calabarzon,Bank Transfer,SteelSeries QcK Heavy XL Cloth Gaming Mousepad,Desk Mats,1,1450.0,145.0,85.0,1390.0,5.0,Yes
+ORD-30302,2026-10-06,CUST-3473,Amazon,Calabarzon,Bank Transfer,HyperX Cloud III Wireless Gaming Headset,Audio,1,5990.0,898.5,85.0,5176.5,5.0,Yes
+ORD-30303,2026-05-10,CUST-3011,Shopee,Cebu,COD,Logitech G Pro X Superlight 2 Wireless Gaming Mouse,Mice,1,7290.0,1093.5,85.0,6281.5,4.5,Yes
+ORD-30304,2026-07-25,CUST-3173,Shopee,Central Luzon,Maya,Elgato Stream Deck MK.2 15-Key Controller,Controllers,1,7450.0,0.0,85.0,7535.0,5.0,No
+ORD-30304,2026-07-25,CUST-3173,Shopee,Central Luzon,Maya,Custom PBT Cherry Profile Keycap Set 136 Keys,Keycaps,1,1290.0,0.0,85.0,1375.0,5.0,No
+ORD-30304,2026-07-25,CUST-3173,Shopee,Central Luzon,Maya,Moondrop Blessing 3 1DD+4BA In-Ear Monitors IEM,Audio,1,14950.0,0.0,85.0,15035.0,5.0,No
+ORD-30304,2026-07-25,CUST-3173,Shopee,Central Luzon,Maya,8BitDo Pro 2 Bluetooth Wireless Gamepad,Controllers,1,2150.0,0.0,85.0,2235.0,5.0,No
+ORD-30304,2026-07-25,CUST-3173,Shopee,Central Luzon,Maya,Baseus 11-in-1 USB-C Docking Station Hub,Power & Hubs,2,2450.0,0.0,85.0,4985.0,5.0,No
+ORD-30305,2026-07-15,CUST-3296,Shopee,Pampanga,Credit Card,FIFINE AmpliGame AM8 USB/XLR Dynamic Podcast Microphone,Audio,2,2590.0,0.0,85.0,5265.0,4.3,No
+ORD-30306,2026-04-26,CUST-3307,Lazada,Metro Manila,Bank Transfer,FIFINE AmpliGame AM8 USB/XLR Dynamic Podcast Microphone,Audio,1,2590.0,0.0,0.0,2590.0,4.8,No
+ORD-30306,2026-04-26,CUST-3307,Lazada,Metro Manila,Bank Transfer,Elgato Stream Deck MK.2 15-Key Controller,Controllers,1,7450.0,0.0,0.0,7450.0,4.8,No
+ORD-30306,2026-04-26,CUST-3307,Lazada,Metro Manila,Bank Transfer,Baseus 11-in-1 USB-C Docking Station Hub,Power & Hubs,1,2450.0,0.0,0.0,2450.0,4.8,No
+ORD-30306,2026-04-26,CUST-3307,Lazada,Metro Manila,Bank Transfer,Pulsar X2V2 Wireless Gaming Mouse Lightweight,Mice,1,4890.0,0.0,0.0,4890.0,4.8,No
+ORD-30307,2026-10-08,CUST-3267,Lazada,Pampanga,COD,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,1,8950.0,0.0,85.0,9035.0,4.8,No
+ORD-30307,2026-10-08,CUST-3267,Lazada,Pampanga,COD,Custom PBT Cherry Profile Keycap Set 136 Keys,Keycaps,1,1290.0,0.0,85.0,1375.0,4.8,No
+ORD-30307,2026-10-08,CUST-3267,Lazada,Pampanga,COD,Krytox 205g0 Mechanical Keyboard Switch Lube Kit,Keyboard Mods,2,650.0,0.0,85.0,1385.0,4.8,No
+ORD-30308,2026-04-12,CUST-3451,Shopee,Central Luzon,Maya,RK ROYAL KLUDGE RK84 75% Triple Mode Mechanical Keyboard,Keyboards,1,2690.0,0.0,85.0,2775.0,4.5,No
+ORD-30308,2026-04-12,CUST-3451,Shopee,Central Luzon,Maya,8BitDo Pro 2 Bluetooth Wireless Gamepad,Controllers,1,2150.0,0.0,85.0,2235.0,4.5,No
+ORD-30308,2026-04-12,CUST-3451,Shopee,Central Luzon,Maya,Krytox 205g0 Mechanical Keyboard Switch Lube Kit,Keyboard Mods,1,650.0,0.0,85.0,735.0,4.5,No
+ORD-30308,2026-04-12,CUST-3451,Shopee,Central Luzon,Maya,Divoom Ditoo Retro Pixel Art Smart Speaker,Desk Decor,1,4490.0,0.0,85.0,4575.0,4.5,No
+ORD-30309,2026-02-19,CUST-3444,Shopee,Calabarzon,COD,Ugreen Nexode 100W 4-Port GaN Fast Charger,Power & Hubs,1,2290.0,0.0,85.0,2375.0,4.3,No
+ORD-30309,2026-02-19,CUST-3444,Shopee,Calabarzon,COD,Baseus 11-in-1 USB-C Docking Station Hub,Power & Hubs,1,2450.0,0.0,85.0,2535.0,4.3,No
+ORD-30309,2026-02-19,CUST-3444,Shopee,Calabarzon,COD,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,2,8950.0,0.0,85.0,17985.0,4.3,No
+ORD-30310,2026-07-27,CUST-3409,Shopee,Davao,Bank Transfer,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,2,8950.0,0.0,85.0,17985.0,4.6,No
+ORD-30310,2026-07-27,CUST-3409,Shopee,Davao,Bank Transfer,SteelSeries QcK Heavy XL Cloth Gaming Mousepad,Desk Mats,1,1450.0,0.0,85.0,1535.0,4.6,No
+ORD-30311,2026-01-04,CUST-3123,Amazon,Central Luzon,Maya,Ugreen Nexode 100W 4-Port GaN Fast Charger,Power & Hubs,1,2290.0,0.0,85.0,2375.0,4.3,No
+ORD-30312,2026-07-27,CUST-3016,Shopee,Calabarzon,GCash,BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller,Lighting,1,8490.0,0.0,85.0,8575.0,5.0,No
+ORD-30312,2026-07-27,CUST-3016,Shopee,Calabarzon,GCash,Grovemade Felt Desk Mat Charcoal Large,Desk Mats,1,4350.0,0.0,85.0,4435.0,5.0,No
+ORD-30313,2026-04-16,CUST-3194,Shopee,Metro Manila,Maya,Moondrop Blessing 3 1DD+4BA In-Ear Monitors IEM,Audio,1,14950.0,0.0,0.0,14950.0,4.4,No
+ORD-30313,2026-04-16,CUST-3194,Shopee,Metro Manila,Maya,Grovemade Felt Desk Mat Charcoal Large,Desk Mats,1,4350.0,0.0,0.0,4350.0,4.4,No
+ORD-30314,2026-05-23,CUST-3024,Lazada,Central Luzon,Credit Card,Ugreen Nexode 100W 4-Port GaN Fast Charger,Power & Hubs,2,2290.0,0.0,85.0,4665.0,4.5,No
+ORD-30314,2026-05-23,CUST-3024,Lazada,Central Luzon,Credit Card,Baseus 11-in-1 USB-C Docking Station Hub,Power & Hubs,1,2450.0,0.0,85.0,2535.0,4.5,No
+ORD-30314,2026-05-23,CUST-3024,Lazada,Central Luzon,Credit Card,NB North Bayou F80 Dual Monitor Desk Mount Arm,Mounts & Stands,1,1650.0,0.0,85.0,1735.0,4.5,No
+ORD-30315,2026-07-21,CUST-3221,Shopee,Central Luzon,Maya,RK ROYAL KLUDGE RK84 75% Triple Mode Mechanical Keyboard,Keyboards,1,2690.0,0.0,85.0,2775.0,4.4,No
+ORD-30315,2026-07-21,CUST-3221,Shopee,Central Luzon,Maya,8BitDo Pro 2 Bluetooth Wireless Gamepad,Controllers,1,2150.0,0.0,85.0,2235.0,4.4,No
+ORD-30316,2026-03-17,CUST-3325,Shopee,Metro Manila,COD,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,1,8950.0,895.0,0.0,8055.0,4.8,Yes
+ORD-30316,2026-03-17,CUST-3325,Shopee,Metro Manila,COD,Custom PBT Cherry Profile Keycap Set 136 Keys,Keycaps,1,1290.0,64.5,0.0,1225.5,4.8,Yes
+ORD-30316,2026-03-17,CUST-3325,Shopee,Metro Manila,COD,Krytox 205g0 Mechanical Keyboard Switch Lube Kit,Keyboard Mods,2,650.0,32.5,0.0,1235.0,4.8,Yes
+ORD-30316,2026-03-17,CUST-3325,Shopee,Metro Manila,COD,NB North Bayou F80 Dual Monitor Desk Mount Arm,Mounts & Stands,1,1650.0,165.0,0.0,1485.0,4.8,Yes
+ORD-30317,2026-07-12,CUST-3024,Shopee,Metro Manila,Maya,Ugreen Nexode 100W 4-Port GaN Fast Charger,Power & Hubs,1,2290.0,0.0,0.0,2290.0,4.6,No
+ORD-30318,2026-06-13,CUST-3434,Lazada,Metro Manila,Maya,RK ROYAL KLUDGE RK84 75% Triple Mode Mechanical Keyboard,Keyboards,1,2690.0,0.0,0.0,2690.0,4.9,No
+ORD-30318,2026-06-13,CUST-3434,Lazada,Metro Manila,Maya,8BitDo Pro 2 Bluetooth Wireless Gamepad,Controllers,1,2150.0,0.0,0.0,2150.0,4.9,No
+ORD-30318,2026-06-13,CUST-3434,Lazada,Metro Manila,Maya,NB North Bayou F80 Dual Monitor Desk Mount Arm,Mounts & Stands,1,1650.0,0.0,0.0,1650.0,4.9,No
+ORD-30318,2026-06-13,CUST-3434,Lazada,Metro Manila,Maya,HyperX Cloud III Wireless Gaming Headset,Audio,1,5990.0,0.0,0.0,5990.0,4.9,No
+ORD-30319,2026-10-24,CUST-3063,Lazada,Calabarzon,Credit Card,Logitech G Pro X Superlight 2 Wireless Gaming Mouse,Mice,1,7290.0,0.0,85.0,7375.0,4.6,No
+ORD-30319,2026-10-24,CUST-3063,Lazada,Calabarzon,Credit Card,FIFINE AmpliGame AM8 USB/XLR Dynamic Podcast Microphone,Audio,1,2590.0,0.0,85.0,2675.0,4.6,No
+ORD-30320,2026-05-15,CUST-3028,Shopee,Metro Manila,Bank Transfer,RK ROYAL KLUDGE RK84 75% Triple Mode Mechanical Keyboard,Keyboards,1,2690.0,269.0,0.0,2421.0,4.8,Yes
+ORD-30320,2026-05-15,CUST-3028,Shopee,Metro Manila,Bank Transfer,8BitDo Pro 2 Bluetooth Wireless Gamepad,Controllers,1,2150.0,0.0,0.0,2150.0,4.8,Yes
+ORD-30320,2026-05-15,CUST-3028,Shopee,Metro Manila,Bank Transfer,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,1,8950.0,0.0,0.0,8950.0,4.8,Yes
+ORD-30320,2026-05-15,CUST-3028,Shopee,Metro Manila,Bank Transfer,Krytox 205g0 Mechanical Keyboard Switch Lube Kit,Keyboard Mods,1,650.0,65.0,0.0,585.0,4.8,Yes
+ORD-30320,2026-05-15,CUST-3028,Shopee,Metro Manila,Bank Transfer,Moondrop Blessing 3 1DD+4BA In-Ear Monitors IEM,Audio,1,14950.0,747.5,0.0,14202.5,4.8,Yes
+ORD-30321,2026-08-25,CUST-3393,Shopee,Central Luzon,COD,BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller,Lighting,1,8490.0,0.0,85.0,8575.0,4.8,No
+ORD-30321,2026-08-25,CUST-3393,Shopee,Central Luzon,COD,Grovemade Felt Desk Mat Charcoal Large,Desk Mats,1,4350.0,0.0,85.0,4435.0,4.8,No
+ORD-30321,2026-08-25,CUST-3393,Shopee,Central Luzon,COD,Elgato Stream Deck MK.2 15-Key Controller,Controllers,1,7450.0,0.0,85.0,7535.0,4.8,No
+ORD-30321,2026-08-25,CUST-3393,Shopee,Central Luzon,COD,Baseus 11-in-1 USB-C Docking Station Hub,Power & Hubs,1,2450.0,0.0,85.0,2535.0,4.8,No
+ORD-30322,2026-01-15,CUST-3138,Shopee,Calabarzon,Credit Card,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,1,8950.0,0.0,85.0,9035.0,4.6,No
+ORD-30322,2026-01-15,CUST-3138,Shopee,Calabarzon,Credit Card,Logitech G Pro X Superlight 2 Wireless Gaming Mouse,Mice,1,7290.0,0.0,85.0,7375.0,4.6,No
+ORD-30322,2026-01-15,CUST-3138,Shopee,Calabarzon,Credit Card,NB North Bayou F80 Dual Monitor Desk Mount Arm,Mounts & Stands,1,1650.0,0.0,85.0,1735.0,4.6,No
+ORD-30322,2026-01-15,CUST-3138,Shopee,Calabarzon,Credit Card,FIFINE AmpliGame AM8 USB/XLR Dynamic Podcast Microphone,Audio,2,2590.0,0.0,85.0,5265.0,4.6,No
+ORD-30323,2026-08-28,CUST-3287,Shopee,Calabarzon,COD,BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller,Lighting,1,8490.0,0.0,85.0,8575.0,4.6,No
+ORD-30324,2026-03-27,CUST-3128,Lazada,Central Luzon,Bank Transfer,Logitech G Pro X Superlight 2 Wireless Gaming Mouse,Mice,1,7290.0,1093.5,85.0,6281.5,4.2,Yes
+ORD-30324,2026-03-27,CUST-3128,Lazada,Central Luzon,Bank Transfer,Krytox 205g0 Mechanical Keyboard Switch Lube Kit,Keyboard Mods,1,650.0,65.0,85.0,670.0,4.2,Yes
+ORD-30324,2026-03-27,CUST-3128,Lazada,Central Luzon,Bank Transfer,BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller,Lighting,1,8490.0,849.0,85.0,7726.0,4.2,Yes
+ORD-30325,2026-08-14,CUST-3034,Lazada,Calabarzon,Maya,FIFINE AmpliGame AM8 USB/XLR Dynamic Podcast Microphone,Audio,1,2590.0,0.0,85.0,2675.0,5.0,No
+ORD-30326,2026-08-27,CUST-3296,Shopee,Calabarzon,COD,RK ROYAL KLUDGE RK84 75% Triple Mode Mechanical Keyboard,Keyboards,1,2690.0,0.0,85.0,2775.0,4.9,No
+ORD-30326,2026-08-27,CUST-3296,Shopee,Calabarzon,COD,8BitDo Pro 2 Bluetooth Wireless Gamepad,Controllers,1,2150.0,0.0,85.0,2235.0,4.9,No
+ORD-30327,2026-07-13,CUST-3339,Shopee,Metro Manila,Maya,BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller,Lighting,2,8490.0,0.0,0.0,16980.0,4.6,No
+ORD-30327,2026-07-13,CUST-3339,Shopee,Metro Manila,Maya,Grovemade Felt Desk Mat Charcoal Large,Desk Mats,1,4350.0,0.0,0.0,4350.0,4.6,No
+ORD-30328,2026-08-02,CUST-3443,Lazada,Central Luzon,GCash,Logitech G Pro X Superlight 2 Wireless Gaming Mouse,Mice,1,7290.0,729.0,85.0,6646.0,4.2,Yes
+ORD-30328,2026-08-02,CUST-3443,Lazada,Central Luzon,GCash,SteelSeries QcK Heavy XL Cloth Gaming Mousepad,Desk Mats,2,1450.0,217.5,85.0,2550.0,4.2,Yes
+ORD-30328,2026-08-02,CUST-3443,Lazada,Central Luzon,GCash,HyperX Cloud III Wireless Gaming Headset,Audio,1,5990.0,0.0,85.0,6075.0,4.2,Yes
+ORD-30328,2026-08-02,CUST-3443,Lazada,Central Luzon,GCash,Govee Glide RGBIC LED Wall Light Bars Kit,Lighting,1,3890.0,389.0,85.0,3586.0,4.2,Yes
+ORD-30328,2026-08-02,CUST-3443,Lazada,Central Luzon,GCash,Grovemade Felt Desk Mat Charcoal Large,Desk Mats,2,4350.0,0.0,85.0,8785.0,4.2,Yes
+ORD-30329,2026-03-07,CUST-3407,Shopee,Metro Manila,GCash,RK ROYAL KLUDGE RK84 75% Triple Mode Mechanical Keyboard,Keyboards,2,2690.0,0.0,0.0,5380.0,5.0,No
+ORD-30330,2026-06-23,CUST-3366,Lazada,Calabarzon,COD,Elgato Stream Deck MK.2 15-Key Controller,Controllers,2,7450.0,745.0,85.0,13495.0,4.8,Yes
+ORD-30330,2026-06-23,CUST-3366,Lazada,Calabarzon,COD,RK ROYAL KLUDGE RK84 75% Triple Mode Mechanical Keyboard,Keyboards,1,2690.0,269.0,85.0,2506.0,4.8,Yes
+ORD-30330,2026-06-23,CUST-3366,Lazada,Calabarzon,COD,Custom PBT Cherry Profile Keycap Set 136 Keys,Keycaps,2,1290.0,64.5,85.0,2536.0,4.8,Yes
+ORD-30330,2026-06-23,CUST-3366,Lazada,Calabarzon,COD,8BitDo Pro 2 Bluetooth Wireless Gamepad,Controllers,2,2150.0,107.5,85.0,4170.0,4.8,Yes
+ORD-30331,2026-01-07,CUST-3486,Shopee,Metro Manila,Bank Transfer,Ugreen Nexode 100W 4-Port GaN Fast Charger,Power & Hubs,1,2290.0,0.0,0.0,2290.0,4.6,No
+ORD-30331,2026-01-07,CUST-3486,Shopee,Metro Manila,Bank Transfer,Baseus 11-in-1 USB-C Docking Station Hub,Power & Hubs,2,2450.0,0.0,0.0,4900.0,4.6,No
+ORD-30332,2026-05-19,CUST-3351,Lazada,Metro Manila,Bank Transfer,FIFINE AmpliGame AM8 USB/XLR Dynamic Podcast Microphone,Audio,1,2590.0,0.0,0.0,2590.0,4.4,No
+ORD-30332,2026-05-19,CUST-3351,Lazada,Metro Manila,Bank Transfer,Elgato Stream Deck MK.2 15-Key Controller,Controllers,1,7450.0,0.0,0.0,7450.0,4.4,No
+ORD-30333,2026-08-25,CUST-3081,Lazada,Pampanga,GCash,FIFINE AmpliGame AM8 USB/XLR Dynamic Podcast Microphone,Audio,1,2590.0,0.0,85.0,2675.0,4.2,No
+ORD-30333,2026-08-25,CUST-3081,Lazada,Pampanga,GCash,Elgato Stream Deck MK.2 15-Key Controller,Controllers,2,7450.0,0.0,85.0,14985.0,4.2,No
+ORD-30333,2026-08-25,CUST-3081,Lazada,Pampanga,GCash,Divoom Ditoo Retro Pixel Art Smart Speaker,Desk Decor,1,4490.0,0.0,85.0,4575.0,4.2,No
+ORD-30334,2026-09-10,CUST-3461,Lazada,Metro Manila,Credit Card,RK ROYAL KLUDGE RK84 75% Triple Mode Mechanical Keyboard,Keyboards,1,2690.0,0.0,0.0,2690.0,4.4,No
+ORD-30334,2026-09-10,CUST-3461,Lazada,Metro Manila,Credit Card,8BitDo Pro 2 Bluetooth Wireless Gamepad,Controllers,1,2150.0,0.0,0.0,2150.0,4.4,No
+ORD-30334,2026-09-10,CUST-3461,Lazada,Metro Manila,Credit Card,Quntis Computer Monitor Lamp Bar Auto-Dimming,Lighting,1,1590.0,0.0,0.0,1590.0,4.4,No
+ORD-30334,2026-09-10,CUST-3461,Lazada,Metro Manila,Credit Card,Grovemade Felt Desk Mat Charcoal Large,Desk Mats,1,4350.0,0.0,0.0,4350.0,4.4,No
+ORD-30335,2026-05-04,CUST-3158,Lazada,Metro Manila,COD,Moondrop Blessing 3 1DD+4BA In-Ear Monitors IEM,Audio,1,14950.0,0.0,0.0,14950.0,4.3,No
+ORD-30335,2026-05-04,CUST-3158,Lazada,Metro Manila,COD,FIFINE AmpliGame AM8 USB/XLR Dynamic Podcast Microphone,Audio,1,2590.0,0.0,0.0,2590.0,4.3,No
+ORD-30335,2026-05-04,CUST-3158,Lazada,Metro Manila,COD,Divoom Ditoo Retro Pixel Art Smart Speaker,Desk Decor,1,4490.0,0.0,0.0,4490.0,4.3,No
+ORD-30336,2026-01-04,CUST-3479,Amazon,Metro Manila,COD,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,1,8950.0,0.0,0.0,8950.0,4.5,No
+ORD-30336,2026-01-04,CUST-3479,Amazon,Metro Manila,COD,Custom PBT Cherry Profile Keycap Set 136 Keys,Keycaps,1,1290.0,0.0,0.0,1290.0,4.5,No
+ORD-30337,2026-09-15,CUST-3063,Lazada,Central Luzon,Credit Card,Logitech G Pro X Superlight 2 Wireless Gaming Mouse,Mice,1,7290.0,0.0,85.0,7375.0,4.9,No
+ORD-30337,2026-09-15,CUST-3063,Lazada,Central Luzon,Credit Card,SteelSeries QcK Heavy XL Cloth Gaming Mousepad,Desk Mats,1,1450.0,0.0,85.0,1535.0,4.9,No
+ORD-30337,2026-09-15,CUST-3063,Lazada,Central Luzon,Credit Card,HyperX Cloud III Wireless Gaming Headset,Audio,1,5990.0,0.0,85.0,6075.0,4.9,No
+ORD-30338,2026-01-22,CUST-3116,Lazada,Cebu,Credit Card,Divoom Ditoo Retro Pixel Art Smart Speaker,Desk Decor,1,4490.0,0.0,85.0,4575.0,4.7,No
+ORD-30338,2026-01-22,CUST-3116,Lazada,Cebu,Credit Card,HyperX Cloud III Wireless Gaming Headset,Audio,1,5990.0,0.0,85.0,6075.0,4.7,No
+ORD-30339,2026-02-18,CUST-3056,Shopee,Pampanga,GCash,Grovemade Felt Desk Mat Charcoal Large,Desk Mats,1,4350.0,652.5,85.0,3782.5,4.6,Yes
+ORD-30340,2026-07-29,CUST-3284,Lazada,Calabarzon,Bank Transfer,RK ROYAL KLUDGE RK84 75% Triple Mode Mechanical Keyboard,Keyboards,1,2690.0,0.0,85.0,2775.0,4.3,No
+ORD-30340,2026-07-29,CUST-3284,Lazada,Calabarzon,Bank Transfer,8BitDo Pro 2 Bluetooth Wireless Gamepad,Controllers,2,2150.0,0.0,85.0,4385.0,4.3,No
+ORD-30340,2026-07-29,CUST-3284,Lazada,Calabarzon,Bank Transfer,Govee Glide RGBIC LED Wall Light Bars Kit,Lighting,1,3890.0,0.0,85.0,3975.0,4.3,No
+ORD-30341,2026-03-29,CUST-3312,Shopee,Davao,Bank Transfer,RK ROYAL KLUDGE RK84 75% Triple Mode Mechanical Keyboard,Keyboards,1,2690.0,0.0,85.0,2775.0,5.0,No
+ORD-30341,2026-03-29,CUST-3312,Shopee,Davao,Bank Transfer,Grovemade Felt Desk Mat Charcoal Large,Desk Mats,2,4350.0,0.0,85.0,8785.0,5.0,No
+ORD-30341,2026-03-29,CUST-3312,Shopee,Davao,Bank Transfer,Divoom Ditoo Retro Pixel Art Smart Speaker,Desk Decor,1,4490.0,0.0,85.0,4575.0,5.0,No
+ORD-30342,2026-09-04,CUST-3339,Shopee,Metro Manila,COD,Logitech G Pro X Superlight 2 Wireless Gaming Mouse,Mice,1,7290.0,0.0,0.0,7290.0,4.4,No
+ORD-30342,2026-09-04,CUST-3339,Shopee,Metro Manila,COD,SteelSeries QcK Heavy XL Cloth Gaming Mousepad,Desk Mats,2,1450.0,0.0,0.0,2900.0,4.4,No
+ORD-30343,2026-09-30,CUST-3084,Amazon,Davao,COD,Logitech G Pro X Superlight 2 Wireless Gaming Mouse,Mice,1,7290.0,0.0,85.0,7375.0,4.6,No
+ORD-30343,2026-09-30,CUST-3084,Amazon,Davao,COD,SteelSeries QcK Heavy XL Cloth Gaming Mousepad,Desk Mats,1,1450.0,0.0,85.0,1535.0,4.6,No
+ORD-30343,2026-09-30,CUST-3084,Amazon,Davao,COD,HyperX Cloud III Wireless Gaming Headset,Audio,1,5990.0,0.0,85.0,6075.0,4.6,No
+ORD-30343,2026-09-30,CUST-3084,Amazon,Davao,COD,Krytox 205g0 Mechanical Keyboard Switch Lube Kit,Keyboard Mods,1,650.0,0.0,85.0,735.0,4.6,No
+ORD-30343,2026-09-30,CUST-3084,Amazon,Davao,COD,RK ROYAL KLUDGE RK84 75% Triple Mode Mechanical Keyboard,Keyboards,1,2690.0,0.0,85.0,2775.0,4.6,No
+ORD-30344,2026-08-16,CUST-3283,Lazada,Davao,Bank Transfer,Logitech G Pro X Superlight 2 Wireless Gaming Mouse,Mice,1,7290.0,0.0,85.0,7375.0,4.3,No
+ORD-30344,2026-08-16,CUST-3283,Lazada,Davao,Bank Transfer,SteelSeries QcK Heavy XL Cloth Gaming Mousepad,Desk Mats,1,1450.0,0.0,85.0,1535.0,4.3,No
+ORD-30345,2026-02-09,CUST-3259,Shopee,Calabarzon,GCash,BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller,Lighting,2,8490.0,0.0,85.0,17065.0,4.9,No
+ORD-30345,2026-02-09,CUST-3259,Shopee,Calabarzon,GCash,Grovemade Felt Desk Mat Charcoal Large,Desk Mats,1,4350.0,0.0,85.0,4435.0,4.9,No
+ORD-30345,2026-02-09,CUST-3259,Shopee,Calabarzon,GCash,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,1,8950.0,0.0,85.0,9035.0,4.9,No
+ORD-30346,2026-06-13,CUST-3307,Shopee,Central Luzon,Maya,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,1,8950.0,0.0,85.0,9035.0,4.9,No
+ORD-30346,2026-06-13,CUST-3307,Shopee,Central Luzon,Maya,Custom PBT Cherry Profile Keycap Set 136 Keys,Keycaps,2,1290.0,0.0,85.0,2665.0,4.9,No
+ORD-30347,2026-07-08,CUST-3319,Shopee,Calabarzon,COD,Quntis Computer Monitor Lamp Bar Auto-Dimming,Lighting,1,1590.0,0.0,85.0,1675.0,4.5,No
+ORD-30348,2026-05-08,CUST-3394,Lazada,Metro Manila,Bank Transfer,FIFINE AmpliGame AM8 USB/XLR Dynamic Podcast Microphone,Audio,1,2590.0,0.0,0.0,2590.0,4.6,Yes
+ORD-30348,2026-05-08,CUST-3394,Lazada,Metro Manila,Bank Transfer,Elgato Stream Deck MK.2 15-Key Controller,Controllers,1,7450.0,1117.5,0.0,6332.5,4.6,Yes
+ORD-30348,2026-05-08,CUST-3394,Lazada,Metro Manila,Bank Transfer,Govee Glide RGBIC LED Wall Light Bars Kit,Lighting,1,3890.0,583.5,0.0,3306.5,4.6,Yes
+ORD-30349,2026-09-19,CUST-3244,Shopee,Davao,Bank Transfer,Ugreen Nexode 100W 4-Port GaN Fast Charger,Power & Hubs,1,2290.0,343.5,85.0,2031.5,4.6,Yes
+ORD-30349,2026-09-19,CUST-3244,Shopee,Davao,Bank Transfer,Baseus 11-in-1 USB-C Docking Station Hub,Power & Hubs,2,2450.0,0.0,85.0,4985.0,4.6,Yes
+ORD-30349,2026-09-19,CUST-3244,Shopee,Davao,Bank Transfer,BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller,Lighting,1,8490.0,1273.5,85.0,7301.5,4.6,Yes
+ORD-30350,2026-02-11,CUST-3432,Lazada,Cebu,GCash,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,1,8950.0,0.0,85.0,9035.0,4.2,No
+ORD-30350,2026-02-11,CUST-3432,Lazada,Cebu,GCash,Custom PBT Cherry Profile Keycap Set 136 Keys,Keycaps,1,1290.0,0.0,85.0,1375.0,4.2,No
+ORD-30351,2026-07-04,CUST-3389,Shopee,Metro Manila,Maya,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,1,8950.0,0.0,0.0,8950.0,4.9,Yes
+ORD-30351,2026-07-04,CUST-3389,Shopee,Metro Manila,Maya,Govee Glide RGBIC LED Wall Light Bars Kit,Lighting,1,3890.0,194.5,0.0,3695.5,4.9,Yes
+ORD-30352,2026-05-19,CUST-3228,Shopee,Metro Manila,COD,Custom PBT Cherry Profile Keycap Set 136 Keys,Keycaps,1,1290.0,0.0,0.0,1290.0,4.4,No
+ORD-30353,2026-10-21,CUST-3443,Lazada,Pampanga,COD,BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller,Lighting,1,8490.0,0.0,85.0,8575.0,4.4,No
+ORD-30353,2026-10-21,CUST-3443,Lazada,Pampanga,COD,Grovemade Felt Desk Mat Charcoal Large,Desk Mats,1,4350.0,0.0,85.0,4435.0,4.4,No
+ORD-30353,2026-10-21,CUST-3443,Lazada,Pampanga,COD,Moondrop Blessing 3 1DD+4BA In-Ear Monitors IEM,Audio,1,14950.0,0.0,85.0,15035.0,4.4,No
+ORD-30354,2026-09-27,CUST-3238,Lazada,Calabarzon,GCash,Baseus 11-in-1 USB-C Docking Station Hub,Power & Hubs,1,2450.0,0.0,85.0,2535.0,4.6,No
+ORD-30354,2026-09-27,CUST-3238,Lazada,Calabarzon,GCash,Custom PBT Cherry Profile Keycap Set 136 Keys,Keycaps,2,1290.0,0.0,85.0,2665.0,4.6,No
+ORD-30355,2026-05-06,CUST-3455,Shopee,Central Luzon,COD,HyperX Cloud III Wireless Gaming Headset,Audio,2,5990.0,0.0,85.0,12065.0,4.2,No
+ORD-30356,2026-01-26,CUST-3052,Shopee,Cebu,GCash,FIFINE AmpliGame AM8 USB/XLR Dynamic Podcast Microphone,Audio,1,2590.0,388.5,85.0,2286.5,4.6,Yes
+ORD-30357,2026-04-25,CUST-3426,Shopee,Davao,Bank Transfer,Logitech G Pro X Superlight 2 Wireless Gaming Mouse,Mice,1,7290.0,0.0,85.0,7375.0,4.4,No
+ORD-30357,2026-04-25,CUST-3426,Shopee,Davao,Bank Transfer,SteelSeries QcK Heavy XL Cloth Gaming Mousepad,Desk Mats,1,1450.0,0.0,85.0,1535.0,4.4,No
+ORD-30357,2026-04-25,CUST-3426,Shopee,Davao,Bank Transfer,HyperX Cloud III Wireless Gaming Headset,Audio,1,5990.0,0.0,85.0,6075.0,4.4,No
+ORD-30358,2026-08-17,CUST-3192,Shopee,Metro Manila,Bank Transfer,Ugreen Nexode 100W 4-Port GaN Fast Charger,Power & Hubs,1,2290.0,229.0,0.0,2061.0,4.5,Yes
+ORD-30358,2026-08-17,CUST-3192,Shopee,Metro Manila,Bank Transfer,Baseus 11-in-1 USB-C Docking Station Hub,Power & Hubs,1,2450.0,245.0,0.0,2205.0,4.5,Yes
+ORD-30359,2026-03-24,CUST-3455,Shopee,Davao,Credit Card,Elgato Stream Deck MK.2 15-Key Controller,Controllers,1,7450.0,0.0,85.0,7535.0,4.6,No
+ORD-30359,2026-03-24,CUST-3455,Shopee,Davao,Credit Card,Pulsar X2V2 Wireless Gaming Mouse Lightweight,Mice,1,4890.0,0.0,85.0,4975.0,4.6,No
+ORD-30359,2026-03-24,CUST-3455,Shopee,Davao,Credit Card,Quntis Computer Monitor Lamp Bar Auto-Dimming,Lighting,1,1590.0,0.0,85.0,1675.0,4.6,No
+ORD-30360,2026-06-13,CUST-3403,Shopee,Calabarzon,Credit Card,Ugreen Nexode 100W 4-Port GaN Fast Charger,Power & Hubs,1,2290.0,0.0,85.0,2375.0,4.9,No
+ORD-30360,2026-06-13,CUST-3403,Shopee,Calabarzon,Credit Card,Baseus 11-in-1 USB-C Docking Station Hub,Power & Hubs,1,2450.0,0.0,85.0,2535.0,4.9,No
+ORD-30361,2026-06-18,CUST-3249,Lazada,Calabarzon,COD,Ugreen Nexode 100W 4-Port GaN Fast Charger,Power & Hubs,1,2290.0,0.0,85.0,2375.0,4.5,No
+ORD-30362,2026-02-26,CUST-3040,Amazon,Metro Manila,COD,RK ROYAL KLUDGE RK84 75% Triple Mode Mechanical Keyboard,Keyboards,1,2690.0,0.0,0.0,2690.0,4.7,No
+ORD-30362,2026-02-26,CUST-3040,Amazon,Metro Manila,COD,8BitDo Pro 2 Bluetooth Wireless Gamepad,Controllers,1,2150.0,0.0,0.0,2150.0,4.7,No
+ORD-30363,2026-02-23,CUST-3379,Lazada,Calabarzon,COD,HyperX Cloud III Wireless Gaming Headset,Audio,1,5990.0,898.5,85.0,5176.5,4.8,Yes
+ORD-30363,2026-02-23,CUST-3379,Lazada,Calabarzon,COD,BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller,Lighting,1,8490.0,424.5,85.0,8150.5,4.8,Yes
+ORD-30364,2026-10-25,CUST-3463,Shopee,Calabarzon,Bank Transfer,Logitech G Pro X Superlight 2 Wireless Gaming Mouse,Mice,1,7290.0,0.0,85.0,7375.0,4.9,No
+ORD-30364,2026-10-25,CUST-3463,Shopee,Calabarzon,Bank Transfer,SteelSeries QcK Heavy XL Cloth Gaming Mousepad,Desk Mats,1,1450.0,0.0,85.0,1535.0,4.9,No
+ORD-30365,2026-05-09,CUST-3333,Lazada,Metro Manila,Credit Card,Ugreen Nexode 100W 4-Port GaN Fast Charger,Power & Hubs,1,2290.0,0.0,0.0,2290.0,4.9,No
+ORD-30366,2026-06-03,CUST-3037,Shopee,Pampanga,Bank Transfer,Grovemade Felt Desk Mat Charcoal Large,Desk Mats,1,4350.0,217.5,85.0,4217.5,4.9,Yes
+ORD-30366,2026-06-03,CUST-3037,Shopee,Pampanga,Bank Transfer,Pulsar X2V2 Wireless Gaming Mouse Lightweight,Mice,2,4890.0,0.0,85.0,9865.0,4.9,Yes
+ORD-30366,2026-06-03,CUST-3037,Shopee,Pampanga,Bank Transfer,Divoom Ditoo Retro Pixel Art Smart Speaker,Desk Decor,1,4490.0,224.5,85.0,4350.5,4.9,Yes
+ORD-30366,2026-06-03,CUST-3037,Shopee,Pampanga,Bank Transfer,Krytox 205g0 Mechanical Keyboard Switch Lube Kit,Keyboard Mods,1,650.0,0.0,85.0,735.0,4.9,Yes
+ORD-30366,2026-06-03,CUST-3037,Shopee,Pampanga,Bank Transfer,Govee Glide RGBIC LED Wall Light Bars Kit,Lighting,1,3890.0,389.0,85.0,3586.0,4.9,Yes
+ORD-30367,2026-08-27,CUST-3164,Shopee,Metro Manila,COD,NB North Bayou F80 Dual Monitor Desk Mount Arm,Mounts & Stands,1,1650.0,82.5,0.0,1567.5,4.2,Yes
+ORD-30367,2026-08-27,CUST-3164,Shopee,Metro Manila,COD,Baseus 11-in-1 USB-C Docking Station Hub,Power & Hubs,1,2450.0,245.0,0.0,2205.0,4.2,Yes
+ORD-30367,2026-08-27,CUST-3164,Shopee,Metro Manila,COD,Quntis Computer Monitor Lamp Bar Auto-Dimming,Lighting,1,1590.0,79.5,0.0,1510.5,4.2,Yes
+ORD-30367,2026-08-27,CUST-3164,Shopee,Metro Manila,COD,Logitech G Pro X Superlight 2 Wireless Gaming Mouse,Mice,1,7290.0,1093.5,0.0,6196.5,4.2,Yes
+ORD-30368,2026-09-15,CUST-3068,Shopee,Pampanga,Credit Card,Govee Glide RGBIC LED Wall Light Bars Kit,Lighting,1,3890.0,0.0,85.0,3975.0,4.8,No
+ORD-30368,2026-09-15,CUST-3068,Shopee,Pampanga,Credit Card,FIFINE AmpliGame AM8 USB/XLR Dynamic Podcast Microphone,Audio,1,2590.0,0.0,85.0,2675.0,4.8,No
+ORD-30368,2026-09-15,CUST-3068,Shopee,Pampanga,Credit Card,8BitDo Pro 2 Bluetooth Wireless Gamepad,Controllers,1,2150.0,0.0,85.0,2235.0,4.8,No
+ORD-30369,2026-03-07,CUST-3043,Amazon,Calabarzon,Bank Transfer,Logitech G Pro X Superlight 2 Wireless Gaming Mouse,Mice,1,7290.0,364.5,85.0,7010.5,4.4,Yes
+ORD-30369,2026-03-07,CUST-3043,Amazon,Calabarzon,Bank Transfer,SteelSeries QcK Heavy XL Cloth Gaming Mousepad,Desk Mats,1,1450.0,72.5,85.0,1462.5,4.4,Yes
+ORD-30369,2026-03-07,CUST-3043,Amazon,Calabarzon,Bank Transfer,HyperX Cloud III Wireless Gaming Headset,Audio,2,5990.0,599.0,85.0,10867.0,4.4,Yes
+ORD-30369,2026-03-07,CUST-3043,Amazon,Calabarzon,Bank Transfer,Divoom Ditoo Retro Pixel Art Smart Speaker,Desk Decor,1,4490.0,673.5,85.0,3901.5,4.4,Yes
+ORD-30370,2026-01-02,CUST-3252,Amazon,Pampanga,Maya,Custom PBT Cherry Profile Keycap Set 136 Keys,Keycaps,1,1290.0,0.0,85.0,1375.0,4.5,No
+ORD-30370,2026-01-02,CUST-3252,Amazon,Pampanga,Maya,Divoom Ditoo Retro Pixel Art Smart Speaker,Desk Decor,1,4490.0,0.0,85.0,4575.0,4.5,No
+ORD-30370,2026-01-02,CUST-3252,Amazon,Pampanga,Maya,Quntis Computer Monitor Lamp Bar Auto-Dimming,Lighting,2,1590.0,0.0,85.0,3265.0,4.5,No
+ORD-30371,2026-09-11,CUST-3296,Shopee,Metro Manila,COD,NB North Bayou F80 Dual Monitor Desk Mount Arm,Mounts & Stands,1,1650.0,0.0,0.0,1650.0,4.5,No
+ORD-30372,2026-03-19,CUST-3374,Lazada,Davao,GCash,Moondrop Blessing 3 1DD+4BA In-Ear Monitors IEM,Audio,1,14950.0,2242.5,85.0,12792.5,4.5,Yes
+ORD-30372,2026-03-19,CUST-3374,Lazada,Davao,GCash,Logitech G Pro X Superlight 2 Wireless Gaming Mouse,Mice,1,7290.0,729.0,85.0,6646.0,4.5,Yes
+ORD-30372,2026-03-19,CUST-3374,Lazada,Davao,GCash,BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller,Lighting,2,8490.0,849.0,85.0,15367.0,4.5,Yes
+ORD-30372,2026-03-19,CUST-3374,Lazada,Davao,GCash,FIFINE AmpliGame AM8 USB/XLR Dynamic Podcast Microphone,Audio,2,2590.0,388.5,85.0,4488.0,4.5,Yes
+ORD-30373,2026-05-29,CUST-3321,Amazon,Pampanga,Maya,RK ROYAL KLUDGE RK84 75% Triple Mode Mechanical Keyboard,Keyboards,1,2690.0,0.0,85.0,2775.0,4.7,No
+ORD-30374,2026-10-02,CUST-3121,Shopee,Calabarzon,COD,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,1,8950.0,895.0,85.0,8140.0,4.6,Yes
+ORD-30374,2026-10-02,CUST-3121,Shopee,Calabarzon,COD,Custom PBT Cherry Profile Keycap Set 136 Keys,Keycaps,1,1290.0,193.5,85.0,1181.5,4.6,Yes
+ORD-30374,2026-10-02,CUST-3121,Shopee,Calabarzon,COD,Krytox 205g0 Mechanical Keyboard Switch Lube Kit,Keyboard Mods,1,650.0,0.0,85.0,735.0,4.6,Yes
+ORD-30374,2026-10-02,CUST-3121,Shopee,Calabarzon,COD,SteelSeries QcK Heavy XL Cloth Gaming Mousepad,Desk Mats,1,1450.0,0.0,85.0,1535.0,4.6,Yes
+ORD-30375,2026-01-26,CUST-3398,Shopee,Calabarzon,Bank Transfer,Ugreen Nexode 100W 4-Port GaN Fast Charger,Power & Hubs,1,2290.0,0.0,85.0,2375.0,4.2,No
+ORD-30375,2026-01-26,CUST-3398,Shopee,Calabarzon,Bank Transfer,Pulsar X2V2 Wireless Gaming Mouse Lightweight,Mice,1,4890.0,0.0,85.0,4975.0,4.2,No
+ORD-30375,2026-01-26,CUST-3398,Shopee,Calabarzon,Bank Transfer,Quntis Computer Monitor Lamp Bar Auto-Dimming,Lighting,1,1590.0,0.0,85.0,1675.0,4.2,No
+ORD-30376,2026-01-10,CUST-3066,Lazada,Metro Manila,Credit Card,RK ROYAL KLUDGE RK84 75% Triple Mode Mechanical Keyboard,Keyboards,2,2690.0,269.0,0.0,4842.0,4.9,Yes
+ORD-30376,2026-01-10,CUST-3066,Lazada,Metro Manila,Credit Card,8BitDo Pro 2 Bluetooth Wireless Gamepad,Controllers,1,2150.0,0.0,0.0,2150.0,4.9,Yes
+ORD-30377,2026-07-01,CUST-3420,Lazada,Davao,GCash,Logitech G Pro X Superlight 2 Wireless Gaming Mouse,Mice,1,7290.0,0.0,85.0,7375.0,4.7,Yes
+ORD-30378,2026-03-10,CUST-3130,Lazada,Metro Manila,COD,Ugreen Nexode 100W 4-Port GaN Fast Charger,Power & Hubs,1,2290.0,0.0,0.0,2290.0,4.7,No
+ORD-30378,2026-03-10,CUST-3130,Lazada,Metro Manila,COD,Baseus 11-in-1 USB-C Docking Station Hub,Power & Hubs,1,2450.0,0.0,0.0,2450.0,4.7,No
+ORD-30378,2026-03-10,CUST-3130,Lazada,Metro Manila,COD,NB North Bayou F80 Dual Monitor Desk Mount Arm,Mounts & Stands,2,1650.0,0.0,0.0,3300.0,4.7,No
+ORD-30378,2026-03-10,CUST-3130,Lazada,Metro Manila,COD,Logitech G Pro X Superlight 2 Wireless Gaming Mouse,Mice,1,7290.0,0.0,0.0,7290.0,4.7,No
+ORD-30379,2026-01-09,CUST-3293,Shopee,Cebu,COD,Ugreen Nexode 100W 4-Port GaN Fast Charger,Power & Hubs,1,2290.0,0.0,85.0,2375.0,4.8,No
+ORD-30380,2026-09-25,CUST-3247,Lazada,Metro Manila,GCash,FIFINE AmpliGame AM8 USB/XLR Dynamic Podcast Microphone,Audio,1,2590.0,0.0,0.0,2590.0,4.3,No
+ORD-30380,2026-09-25,CUST-3247,Lazada,Metro Manila,GCash,Elgato Stream Deck MK.2 15-Key Controller,Controllers,1,7450.0,0.0,0.0,7450.0,4.3,No
+ORD-30380,2026-09-25,CUST-3247,Lazada,Metro Manila,GCash,Krytox 205g0 Mechanical Keyboard Switch Lube Kit,Keyboard Mods,1,650.0,0.0,0.0,650.0,4.3,No
+ORD-30380,2026-09-25,CUST-3247,Lazada,Metro Manila,GCash,NB North Bayou F80 Dual Monitor Desk Mount Arm,Mounts & Stands,1,1650.0,0.0,0.0,1650.0,4.3,No
+ORD-30381,2026-01-28,CUST-3016,Shopee,Metro Manila,COD,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,1,8950.0,0.0,0.0,8950.0,4.6,No
+ORD-30381,2026-01-28,CUST-3016,Shopee,Metro Manila,COD,Custom PBT Cherry Profile Keycap Set 136 Keys,Keycaps,1,1290.0,0.0,0.0,1290.0,4.6,No
+ORD-30381,2026-01-28,CUST-3016,Shopee,Metro Manila,COD,Krytox 205g0 Mechanical Keyboard Switch Lube Kit,Keyboard Mods,1,650.0,0.0,0.0,650.0,4.6,No
+ORD-30382,2026-07-06,CUST-3073,Shopee,Calabarzon,GCash,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,2,8950.0,0.0,85.0,17985.0,4.5,No
+ORD-30383,2026-07-28,CUST-3127,Amazon,Central Luzon,COD,Elgato Stream Deck MK.2 15-Key Controller,Controllers,1,7450.0,0.0,85.0,7535.0,4.7,No
+ORD-30384,2026-09-25,CUST-3185,Lazada,Metro Manila,COD,Quntis Computer Monitor Lamp Bar Auto-Dimming,Lighting,1,1590.0,0.0,0.0,1590.0,4.6,No
+ORD-30384,2026-09-25,CUST-3185,Lazada,Metro Manila,COD,BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller,Lighting,1,8490.0,0.0,0.0,8490.0,4.6,No
+ORD-30385,2026-01-09,CUST-3181,Lazada,Pampanga,Credit Card,Custom PBT Cherry Profile Keycap Set 136 Keys,Keycaps,1,1290.0,0.0,85.0,1375.0,4.8,Yes
+ORD-30386,2026-07-15,CUST-3159,Shopee,Cebu,Credit Card,Elgato Stream Deck MK.2 15-Key Controller,Controllers,1,7450.0,0.0,85.0,7535.0,4.7,No
+ORD-30387,2026-09-04,CUST-3158,Shopee,Pampanga,Maya,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,1,8950.0,0.0,85.0,9035.0,5.0,No
+ORD-30387,2026-09-04,CUST-3158,Shopee,Pampanga,Maya,Custom PBT Cherry Profile Keycap Set 136 Keys,Keycaps,1,1290.0,0.0,85.0,1375.0,5.0,No
+ORD-30388,2026-02-25,CUST-3418,Shopee,Central Luzon,GCash,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,1,8950.0,0.0,85.0,9035.0,4.7,Yes
+ORD-30388,2026-02-25,CUST-3418,Shopee,Central Luzon,GCash,Custom PBT Cherry Profile Keycap Set 136 Keys,Keycaps,1,1290.0,193.5,85.0,1181.5,4.7,Yes
+ORD-30388,2026-02-25,CUST-3418,Shopee,Central Luzon,GCash,Krytox 205g0 Mechanical Keyboard Switch Lube Kit,Keyboard Mods,1,650.0,65.0,85.0,670.0,4.7,Yes
+ORD-30389,2026-09-03,CUST-3066,Lazada,Davao,Credit Card,FIFINE AmpliGame AM8 USB/XLR Dynamic Podcast Microphone,Audio,1,2590.0,0.0,85.0,2675.0,4.8,No
+ORD-30389,2026-09-03,CUST-3066,Lazada,Davao,Credit Card,Custom PBT Cherry Profile Keycap Set 136 Keys,Keycaps,1,1290.0,0.0,85.0,1375.0,4.8,No
+ORD-30390,2026-03-02,CUST-3053,Shopee,Central Luzon,COD,Ugreen Nexode 100W 4-Port GaN Fast Charger,Power & Hubs,1,2290.0,0.0,85.0,2375.0,4.7,No
+ORD-30390,2026-03-02,CUST-3053,Shopee,Central Luzon,COD,Baseus 11-in-1 USB-C Docking Station Hub,Power & Hubs,1,2450.0,0.0,85.0,2535.0,4.7,No
+ORD-30391,2026-07-12,CUST-3427,Lazada,Metro Manila,Maya,Govee Glide RGBIC LED Wall Light Bars Kit,Lighting,1,3890.0,0.0,0.0,3890.0,4.8,No
+ORD-30391,2026-07-12,CUST-3427,Lazada,Metro Manila,Maya,Baseus 11-in-1 USB-C Docking Station Hub,Power & Hubs,2,2450.0,0.0,0.0,4900.0,4.8,No
+ORD-30391,2026-07-12,CUST-3427,Lazada,Metro Manila,Maya,HyperX Cloud III Wireless Gaming Headset,Audio,1,5990.0,0.0,0.0,5990.0,4.8,No
+ORD-30391,2026-07-12,CUST-3427,Lazada,Metro Manila,Maya,NB North Bayou F80 Dual Monitor Desk Mount Arm,Mounts & Stands,1,1650.0,0.0,0.0,1650.0,4.8,No
+ORD-30391,2026-07-12,CUST-3427,Lazada,Metro Manila,Maya,8BitDo Pro 2 Bluetooth Wireless Gamepad,Controllers,1,2150.0,0.0,0.0,2150.0,4.8,No
+ORD-30392,2026-09-24,CUST-3252,Lazada,Metro Manila,COD,RK ROYAL KLUDGE RK84 75% Triple Mode Mechanical Keyboard,Keyboards,1,2690.0,403.5,0.0,2286.5,5.0,Yes
+ORD-30392,2026-09-24,CUST-3252,Lazada,Metro Manila,COD,8BitDo Pro 2 Bluetooth Wireless Gamepad,Controllers,1,2150.0,107.5,0.0,2042.5,5.0,Yes
+ORD-30392,2026-09-24,CUST-3252,Lazada,Metro Manila,COD,SteelSeries QcK Heavy XL Cloth Gaming Mousepad,Desk Mats,2,1450.0,145.0,0.0,2610.0,5.0,Yes
+ORD-30392,2026-09-24,CUST-3252,Lazada,Metro Manila,COD,Krytox 205g0 Mechanical Keyboard Switch Lube Kit,Keyboard Mods,1,650.0,97.5,0.0,552.5,5.0,Yes
+ORD-30393,2026-04-14,CUST-3143,Amazon,Metro Manila,GCash,BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller,Lighting,1,8490.0,0.0,0.0,8490.0,4.4,No
+ORD-30393,2026-04-14,CUST-3143,Amazon,Metro Manila,GCash,Grovemade Felt Desk Mat Charcoal Large,Desk Mats,1,4350.0,0.0,0.0,4350.0,4.4,No
+ORD-30394,2026-06-15,CUST-3124,Lazada,Pampanga,GCash,RK ROYAL KLUDGE RK84 75% Triple Mode Mechanical Keyboard,Keyboards,1,2690.0,0.0,85.0,2775.0,4.7,No
+ORD-30394,2026-06-15,CUST-3124,Lazada,Pampanga,GCash,8BitDo Pro 2 Bluetooth Wireless Gamepad,Controllers,1,2150.0,0.0,85.0,2235.0,4.7,No
+ORD-30395,2026-07-03,CUST-3021,Shopee,Davao,GCash,RK ROYAL KLUDGE RK84 75% Triple Mode Mechanical Keyboard,Keyboards,1,2690.0,0.0,85.0,2775.0,4.7,No
+ORD-30395,2026-07-03,CUST-3021,Shopee,Davao,GCash,8BitDo Pro 2 Bluetooth Wireless Gamepad,Controllers,1,2150.0,0.0,85.0,2235.0,4.7,No
+ORD-30396,2026-03-30,CUST-3060,Shopee,Metro Manila,GCash,BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller,Lighting,2,8490.0,1273.5,0.0,14433.0,4.9,Yes
+ORD-30396,2026-03-30,CUST-3060,Shopee,Metro Manila,GCash,Grovemade Felt Desk Mat Charcoal Large,Desk Mats,1,4350.0,435.0,0.0,3915.0,4.9,Yes
+ORD-30397,2026-09-16,CUST-3330,Lazada,Calabarzon,Bank Transfer,8BitDo Pro 2 Bluetooth Wireless Gamepad,Controllers,1,2150.0,0.0,85.0,2235.0,4.5,No
+ORD-30397,2026-09-16,CUST-3330,Lazada,Calabarzon,Bank Transfer,HyperX Cloud III Wireless Gaming Headset,Audio,1,5990.0,0.0,85.0,6075.0,4.5,No
+ORD-30397,2026-09-16,CUST-3330,Lazada,Calabarzon,Bank Transfer,Krytox 205g0 Mechanical Keyboard Switch Lube Kit,Keyboard Mods,1,650.0,0.0,85.0,735.0,4.5,No
+ORD-30397,2026-09-16,CUST-3330,Lazada,Calabarzon,Bank Transfer,Divoom Ditoo Retro Pixel Art Smart Speaker,Desk Decor,1,4490.0,0.0,85.0,4575.0,4.5,No
+ORD-30398,2026-04-08,CUST-3293,Shopee,Metro Manila,Bank Transfer,Logitech G Pro X Superlight 2 Wireless Gaming Mouse,Mice,1,7290.0,0.0,0.0,7290.0,4.2,No
+ORD-30398,2026-04-08,CUST-3293,Shopee,Metro Manila,Bank Transfer,SteelSeries QcK Heavy XL Cloth Gaming Mousepad,Desk Mats,1,1450.0,0.0,0.0,1450.0,4.2,No
+ORD-30398,2026-04-08,CUST-3293,Shopee,Metro Manila,Bank Transfer,HyperX Cloud III Wireless Gaming Headset,Audio,1,5990.0,0.0,0.0,5990.0,4.2,No
+ORD-30399,2026-08-27,CUST-3384,Shopee,Pampanga,COD,BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller,Lighting,1,8490.0,0.0,85.0,8575.0,4.6,No
+ORD-30399,2026-08-27,CUST-3384,Shopee,Pampanga,COD,Grovemade Felt Desk Mat Charcoal Large,Desk Mats,1,4350.0,0.0,85.0,4435.0,4.6,No
+ORD-30399,2026-08-27,CUST-3384,Shopee,Pampanga,COD,Ugreen Nexode 100W 4-Port GaN Fast Charger,Power & Hubs,2,2290.0,0.0,85.0,4665.0,4.6,No
+ORD-30400,2026-01-29,CUST-3423,Shopee,Cebu,GCash,Logitech G Pro X Superlight 2 Wireless Gaming Mouse,Mice,1,7290.0,0.0,85.0,7375.0,4.5,No
+ORD-30400,2026-01-29,CUST-3423,Shopee,Cebu,GCash,SteelSeries QcK Heavy XL Cloth Gaming Mousepad,Desk Mats,1,1450.0,0.0,85.0,1535.0,4.5,No
+ORD-30400,2026-01-29,CUST-3423,Shopee,Cebu,GCash,HyperX Cloud III Wireless Gaming Headset,Audio,1,5990.0,0.0,85.0,6075.0,4.5,No
+ORD-30401,2026-01-01,CUST-3474,Lazada,Calabarzon,GCash,FIFINE AmpliGame AM8 USB/XLR Dynamic Podcast Microphone,Audio,1,2590.0,0.0,85.0,2675.0,4.9,No
+ORD-30401,2026-01-01,CUST-3474,Lazada,Calabarzon,GCash,NB North Bayou F80 Dual Monitor Desk Mount Arm,Mounts & Stands,1,1650.0,0.0,85.0,1735.0,4.9,No
+ORD-30402,2026-01-02,CUST-3430,Shopee,Metro Manila,Bank Transfer,NB North Bayou F80 Dual Monitor Desk Mount Arm,Mounts & Stands,2,1650.0,0.0,0.0,3300.0,4.6,Yes
+ORD-30402,2026-01-02,CUST-3430,Shopee,Metro Manila,Bank Transfer,Govee Glide RGBIC LED Wall Light Bars Kit,Lighting,1,3890.0,194.5,0.0,3695.5,4.6,Yes
+ORD-30402,2026-01-02,CUST-3430,Shopee,Metro Manila,Bank Transfer,Custom PBT Cherry Profile Keycap Set 136 Keys,Keycaps,2,1290.0,129.0,0.0,2322.0,4.6,Yes
+ORD-30403,2026-07-15,CUST-3465,Shopee,Metro Manila,Maya,RK ROYAL KLUDGE RK84 75% Triple Mode Mechanical Keyboard,Keyboards,1,2690.0,0.0,0.0,2690.0,4.4,No
+ORD-30404,2026-09-17,CUST-3229,Amazon,Central Luzon,Maya,SteelSeries QcK Heavy XL Cloth Gaming Mousepad,Desk Mats,1,1450.0,0.0,85.0,1535.0,4.3,Yes
+ORD-30404,2026-09-17,CUST-3229,Amazon,Central Luzon,Maya,NB North Bayou F80 Dual Monitor Desk Mount Arm,Mounts & Stands,1,1650.0,0.0,85.0,1735.0,4.3,Yes
+ORD-30405,2026-01-27,CUST-3412,Shopee,Calabarzon,Bank Transfer,FIFINE AmpliGame AM8 USB/XLR Dynamic Podcast Microphone,Audio,2,2590.0,0.0,85.0,5265.0,4.5,No
+ORD-30405,2026-01-27,CUST-3412,Shopee,Calabarzon,Bank Transfer,Elgato Stream Deck MK.2 15-Key Controller,Controllers,2,7450.0,0.0,85.0,14985.0,4.5,No
+ORD-30405,2026-01-27,CUST-3412,Shopee,Calabarzon,Bank Transfer,Custom PBT Cherry Profile Keycap Set 136 Keys,Keycaps,1,1290.0,0.0,85.0,1375.0,4.5,No
+ORD-30406,2026-02-16,CUST-3099,Lazada,Calabarzon,COD,Ugreen Nexode 100W 4-Port GaN Fast Charger,Power & Hubs,2,2290.0,0.0,85.0,4665.0,4.6,No
+ORD-30406,2026-02-16,CUST-3099,Lazada,Calabarzon,COD,Grovemade Felt Desk Mat Charcoal Large,Desk Mats,1,4350.0,0.0,85.0,4435.0,4.6,No
+ORD-30406,2026-02-16,CUST-3099,Lazada,Calabarzon,COD,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,1,8950.0,0.0,85.0,9035.0,4.6,No
+ORD-30407,2026-01-27,CUST-3140,Shopee,Metro Manila,GCash,RK ROYAL KLUDGE RK84 75% Triple Mode Mechanical Keyboard,Keyboards,1,2690.0,0.0,0.0,2690.0,4.8,No
+ORD-30407,2026-01-27,CUST-3140,Shopee,Metro Manila,GCash,8BitDo Pro 2 Bluetooth Wireless Gamepad,Controllers,1,2150.0,0.0,0.0,2150.0,4.8,No
+ORD-30407,2026-01-27,CUST-3140,Shopee,Metro Manila,GCash,Moondrop Blessing 3 1DD+4BA In-Ear Monitors IEM,Audio,1,14950.0,0.0,0.0,14950.0,4.8,No
+ORD-30408,2026-02-23,CUST-3286,Shopee,Central Luzon,Bank Transfer,FIFINE AmpliGame AM8 USB/XLR Dynamic Podcast Microphone,Audio,1,2590.0,0.0,85.0,2675.0,4.8,No
+ORD-30408,2026-02-23,CUST-3286,Shopee,Central Luzon,Bank Transfer,Elgato Stream Deck MK.2 15-Key Controller,Controllers,1,7450.0,0.0,85.0,7535.0,4.8,No
+ORD-30408,2026-02-23,CUST-3286,Shopee,Central Luzon,Bank Transfer,BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller,Lighting,1,8490.0,0.0,85.0,8575.0,4.8,No
+ORD-30409,2026-06-27,CUST-3488,Shopee,Pampanga,Maya,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,1,8950.0,1342.5,85.0,7692.5,5.0,Yes
+ORD-30409,2026-06-27,CUST-3488,Shopee,Pampanga,Maya,Custom PBT Cherry Profile Keycap Set 136 Keys,Keycaps,1,1290.0,0.0,85.0,1375.0,5.0,Yes
+ORD-30409,2026-06-27,CUST-3488,Shopee,Pampanga,Maya,Krytox 205g0 Mechanical Keyboard Switch Lube Kit,Keyboard Mods,1,650.0,97.5,85.0,637.5,5.0,Yes
+ORD-30410,2026-06-16,CUST-3369,Shopee,Metro Manila,Credit Card,RK ROYAL KLUDGE RK84 75% Triple Mode Mechanical Keyboard,Keyboards,1,2690.0,0.0,0.0,2690.0,4.3,No
+ORD-30410,2026-06-16,CUST-3369,Shopee,Metro Manila,Credit Card,8BitDo Pro 2 Bluetooth Wireless Gamepad,Controllers,1,2150.0,0.0,0.0,2150.0,4.3,No
+ORD-30411,2026-08-19,CUST-3090,Shopee,Cebu,GCash,Logitech G Pro X Superlight 2 Wireless Gaming Mouse,Mice,1,7290.0,0.0,85.0,7375.0,4.6,Yes
+ORD-30412,2026-04-08,CUST-3095,Shopee,Calabarzon,Bank Transfer,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,1,8950.0,0.0,85.0,9035.0,4.8,No
+ORD-30412,2026-04-08,CUST-3095,Shopee,Calabarzon,Bank Transfer,Custom PBT Cherry Profile Keycap Set 136 Keys,Keycaps,1,1290.0,0.0,85.0,1375.0,4.8,No
+ORD-30413,2026-08-23,CUST-3140,Shopee,Metro Manila,Maya,8BitDo Pro 2 Bluetooth Wireless Gamepad,Controllers,1,2150.0,215.0,0.0,1935.0,4.9,Yes
+ORD-30413,2026-08-23,CUST-3140,Shopee,Metro Manila,Maya,Pulsar X2V2 Wireless Gaming Mouse Lightweight,Mice,1,4890.0,733.5,0.0,4156.5,4.9,Yes
+ORD-30414,2026-07-14,CUST-3335,Lazada,Calabarzon,COD,Logitech G Pro X Superlight 2 Wireless Gaming Mouse,Mice,1,7290.0,0.0,85.0,7375.0,4.8,No
+ORD-30414,2026-07-14,CUST-3335,Lazada,Calabarzon,COD,8BitDo Pro 2 Bluetooth Wireless Gamepad,Controllers,1,2150.0,0.0,85.0,2235.0,4.8,No
+ORD-30414,2026-07-14,CUST-3335,Lazada,Calabarzon,COD,Grovemade Felt Desk Mat Charcoal Large,Desk Mats,1,4350.0,0.0,85.0,4435.0,4.8,No
+ORD-30415,2026-06-28,CUST-3315,Lazada,Davao,COD,HyperX Cloud III Wireless Gaming Headset,Audio,1,5990.0,599.0,85.0,5476.0,4.6,Yes
+ORD-30415,2026-06-28,CUST-3315,Lazada,Davao,COD,Quntis Computer Monitor Lamp Bar Auto-Dimming,Lighting,1,1590.0,79.5,85.0,1595.5,4.6,Yes
+ORD-30416,2026-09-20,CUST-3172,Lazada,Metro Manila,Bank Transfer,8BitDo Pro 2 Bluetooth Wireless Gamepad,Controllers,2,2150.0,107.5,0.0,4085.0,4.7,Yes
+ORD-30416,2026-09-20,CUST-3172,Lazada,Metro Manila,Bank Transfer,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,1,8950.0,447.5,0.0,8502.5,4.7,Yes
+ORD-30417,2026-02-28,CUST-3122,Lazada,Metro Manila,Bank Transfer,BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller,Lighting,1,8490.0,0.0,0.0,8490.0,4.8,No
+ORD-30417,2026-02-28,CUST-3122,Lazada,Metro Manila,Bank Transfer,Grovemade Felt Desk Mat Charcoal Large,Desk Mats,1,4350.0,0.0,0.0,4350.0,4.8,No
+ORD-30417,2026-02-28,CUST-3122,Lazada,Metro Manila,Bank Transfer,Ugreen Nexode 100W 4-Port GaN Fast Charger,Power & Hubs,1,2290.0,0.0,0.0,2290.0,4.8,No
+ORD-30417,2026-02-28,CUST-3122,Lazada,Metro Manila,Bank Transfer,Pulsar X2V2 Wireless Gaming Mouse Lightweight,Mice,1,4890.0,0.0,0.0,4890.0,4.8,No
+ORD-30417,2026-02-28,CUST-3122,Lazada,Metro Manila,Bank Transfer,NB North Bayou F80 Dual Monitor Desk Mount Arm,Mounts & Stands,1,1650.0,0.0,0.0,1650.0,4.8,No
+ORD-30418,2026-10-14,CUST-3130,Shopee,Metro Manila,COD,Govee Glide RGBIC LED Wall Light Bars Kit,Lighting,1,3890.0,389.0,0.0,3501.0,4.3,Yes
+ORD-30418,2026-10-14,CUST-3130,Shopee,Metro Manila,COD,SteelSeries QcK Heavy XL Cloth Gaming Mousepad,Desk Mats,1,1450.0,145.0,0.0,1305.0,4.3,Yes
+ORD-30418,2026-10-14,CUST-3130,Shopee,Metro Manila,COD,Ugreen Nexode 100W 4-Port GaN Fast Charger,Power & Hubs,1,2290.0,343.5,0.0,1946.5,4.3,Yes
+ORD-30419,2026-01-22,CUST-3295,Amazon,Davao,GCash,FIFINE AmpliGame AM8 USB/XLR Dynamic Podcast Microphone,Audio,1,2590.0,0.0,85.0,2675.0,4.8,Yes
+ORD-30420,2026-05-11,CUST-3346,Shopee,Metro Manila,Maya,BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller,Lighting,1,8490.0,0.0,0.0,8490.0,4.3,Yes
+ORD-30420,2026-05-11,CUST-3346,Shopee,Metro Manila,Maya,RK ROYAL KLUDGE RK84 75% Triple Mode Mechanical Keyboard,Keyboards,2,2690.0,134.5,0.0,5111.0,4.3,Yes
+ORD-30420,2026-05-11,CUST-3346,Shopee,Metro Manila,Maya,Baseus 11-in-1 USB-C Docking Station Hub,Power & Hubs,1,2450.0,122.5,0.0,2327.5,4.3,Yes
+ORD-30420,2026-05-11,CUST-3346,Shopee,Metro Manila,Maya,Divoom Ditoo Retro Pixel Art Smart Speaker,Desk Decor,1,4490.0,449.0,0.0,4041.0,4.3,Yes
+ORD-30421,2026-03-21,CUST-3241,Lazada,Central Luzon,Maya,RK ROYAL KLUDGE RK84 75% Triple Mode Mechanical Keyboard,Keyboards,1,2690.0,0.0,85.0,2775.0,4.2,No
+ORD-30421,2026-03-21,CUST-3241,Lazada,Central Luzon,Maya,8BitDo Pro 2 Bluetooth Wireless Gamepad,Controllers,1,2150.0,0.0,85.0,2235.0,4.2,No
+ORD-30422,2026-08-29,CUST-3470,Shopee,Central Luzon,GCash,Ugreen Nexode 100W 4-Port GaN Fast Charger,Power & Hubs,1,2290.0,0.0,85.0,2375.0,4.4,No
+ORD-30423,2026-02-05,CUST-3209,Amazon,Metro Manila,COD,8BitDo Pro 2 Bluetooth Wireless Gamepad,Controllers,1,2150.0,0.0,0.0,2150.0,4.3,No
+ORD-30423,2026-02-05,CUST-3209,Amazon,Metro Manila,COD,HyperX Cloud III Wireless Gaming Headset,Audio,1,5990.0,0.0,0.0,5990.0,4.3,No
+ORD-30423,2026-02-05,CUST-3209,Amazon,Metro Manila,COD,SteelSeries QcK Heavy XL Cloth Gaming Mousepad,Desk Mats,2,1450.0,0.0,0.0,2900.0,4.3,No
+ORD-30424,2026-02-27,CUST-3107,Lazada,Cebu,Credit Card,FIFINE AmpliGame AM8 USB/XLR Dynamic Podcast Microphone,Audio,2,2590.0,0.0,85.0,5265.0,4.5,No
+ORD-30424,2026-02-27,CUST-3107,Lazada,Cebu,Credit Card,Elgato Stream Deck MK.2 15-Key Controller,Controllers,1,7450.0,0.0,85.0,7535.0,4.5,No
+ORD-30425,2026-05-26,CUST-3264,Amazon,Metro Manila,Credit Card,Custom PBT Cherry Profile Keycap Set 136 Keys,Keycaps,1,1290.0,0.0,0.0,1290.0,4.3,No
+ORD-30425,2026-05-26,CUST-3264,Amazon,Metro Manila,Credit Card,SteelSeries QcK Heavy XL Cloth Gaming Mousepad,Desk Mats,1,1450.0,0.0,0.0,1450.0,4.3,No
+ORD-30425,2026-05-26,CUST-3264,Amazon,Metro Manila,Credit Card,RK ROYAL KLUDGE RK84 75% Triple Mode Mechanical Keyboard,Keyboards,1,2690.0,0.0,0.0,2690.0,4.3,No
+ORD-30425,2026-05-26,CUST-3264,Amazon,Metro Manila,Credit Card,Baseus 11-in-1 USB-C Docking Station Hub,Power & Hubs,1,2450.0,0.0,0.0,2450.0,4.3,No
+ORD-30425,2026-05-26,CUST-3264,Amazon,Metro Manila,Credit Card,FIFINE AmpliGame AM8 USB/XLR Dynamic Podcast Microphone,Audio,1,2590.0,0.0,0.0,2590.0,4.3,No
+ORD-30426,2026-05-31,CUST-3159,Shopee,Calabarzon,GCash,SteelSeries QcK Heavy XL Cloth Gaming Mousepad,Desk Mats,1,1450.0,0.0,85.0,1535.0,4.7,Yes
+ORD-30427,2026-02-27,CUST-3137,Lazada,Davao,GCash,Logitech G Pro X Superlight 2 Wireless Gaming Mouse,Mice,1,7290.0,0.0,85.0,7375.0,5.0,No
+ORD-30427,2026-02-27,CUST-3137,Lazada,Davao,GCash,SteelSeries QcK Heavy XL Cloth Gaming Mousepad,Desk Mats,1,1450.0,0.0,85.0,1535.0,5.0,No
+ORD-30428,2026-04-07,CUST-3300,Lazada,Metro Manila,Bank Transfer,Ugreen Nexode 100W 4-Port GaN Fast Charger,Power & Hubs,1,2290.0,0.0,0.0,2290.0,4.4,No
+ORD-30428,2026-04-07,CUST-3300,Lazada,Metro Manila,Bank Transfer,Baseus 11-in-1 USB-C Docking Station Hub,Power & Hubs,1,2450.0,0.0,0.0,2450.0,4.4,No
+ORD-30428,2026-04-07,CUST-3300,Lazada,Metro Manila,Bank Transfer,Elgato Stream Deck MK.2 15-Key Controller,Controllers,1,7450.0,0.0,0.0,7450.0,4.4,No
+ORD-30428,2026-04-07,CUST-3300,Lazada,Metro Manila,Bank Transfer,Grovemade Felt Desk Mat Charcoal Large,Desk Mats,1,4350.0,0.0,0.0,4350.0,4.4,No
+ORD-30428,2026-04-07,CUST-3300,Lazada,Metro Manila,Bank Transfer,Logitech G Pro X Superlight 2 Wireless Gaming Mouse,Mice,2,7290.0,0.0,0.0,14580.0,4.4,No
+ORD-30429,2026-07-13,CUST-3499,Amazon,Pampanga,Maya,Elgato Stream Deck MK.2 15-Key Controller,Controllers,1,7450.0,0.0,85.0,7535.0,4.6,No
+ORD-30430,2026-01-12,CUST-3373,Lazada,Central Luzon,Maya,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,1,8950.0,0.0,85.0,9035.0,4.7,No
+ORD-30431,2026-06-28,CUST-3428,Lazada,Central Luzon,Bank Transfer,RK ROYAL KLUDGE RK84 75% Triple Mode Mechanical Keyboard,Keyboards,1,2690.0,0.0,85.0,2775.0,4.6,No
+ORD-30431,2026-06-28,CUST-3428,Lazada,Central Luzon,Bank Transfer,8BitDo Pro 2 Bluetooth Wireless Gamepad,Controllers,1,2150.0,0.0,85.0,2235.0,4.6,No
+ORD-30431,2026-06-28,CUST-3428,Lazada,Central Luzon,Bank Transfer,Elgato Stream Deck MK.2 15-Key Controller,Controllers,1,7450.0,0.0,85.0,7535.0,4.6,No
+ORD-30431,2026-06-28,CUST-3428,Lazada,Central Luzon,Bank Transfer,Grovemade Felt Desk Mat Charcoal Large,Desk Mats,1,4350.0,0.0,85.0,4435.0,4.6,No
+ORD-30432,2026-06-06,CUST-3068,Shopee,Cebu,COD,BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller,Lighting,1,8490.0,0.0,85.0,8575.0,4.7,No
+ORD-30432,2026-06-06,CUST-3068,Shopee,Cebu,COD,Grovemade Felt Desk Mat Charcoal Large,Desk Mats,1,4350.0,0.0,85.0,4435.0,4.7,No
+ORD-30432,2026-06-06,CUST-3068,Shopee,Cebu,COD,Elgato Stream Deck MK.2 15-Key Controller,Controllers,1,7450.0,0.0,85.0,7535.0,4.7,No
+ORD-30432,2026-06-06,CUST-3068,Shopee,Cebu,COD,NB North Bayou F80 Dual Monitor Desk Mount Arm,Mounts & Stands,1,1650.0,0.0,85.0,1735.0,4.7,No
+ORD-30432,2026-06-06,CUST-3068,Shopee,Cebu,COD,Divoom Ditoo Retro Pixel Art Smart Speaker,Desk Decor,1,4490.0,0.0,85.0,4575.0,4.7,No
+ORD-30433,2026-02-19,CUST-3307,Lazada,Calabarzon,Credit Card,HyperX Cloud III Wireless Gaming Headset,Audio,1,5990.0,599.0,85.0,5476.0,4.7,Yes
+ORD-30434,2026-03-10,CUST-3182,Shopee,Central Luzon,Bank Transfer,RK ROYAL KLUDGE RK84 75% Triple Mode Mechanical Keyboard,Keyboards,1,2690.0,134.5,85.0,2640.5,4.8,Yes
+ORD-30434,2026-03-10,CUST-3182,Shopee,Central Luzon,Bank Transfer,8BitDo Pro 2 Bluetooth Wireless Gamepad,Controllers,1,2150.0,0.0,85.0,2235.0,4.8,Yes
+ORD-30434,2026-03-10,CUST-3182,Shopee,Central Luzon,Bank Transfer,Pulsar X2V2 Wireless Gaming Mouse Lightweight,Mice,1,4890.0,0.0,85.0,4975.0,4.8,Yes
+ORD-30434,2026-03-10,CUST-3182,Shopee,Central Luzon,Bank Transfer,Logitech G Pro X Superlight 2 Wireless Gaming Mouse,Mice,1,7290.0,0.0,85.0,7375.0,4.8,Yes
+ORD-30434,2026-03-10,CUST-3182,Shopee,Central Luzon,Bank Transfer,Divoom Ditoo Retro Pixel Art Smart Speaker,Desk Decor,1,4490.0,0.0,85.0,4575.0,4.8,Yes
+ORD-30435,2026-07-29,CUST-3060,Shopee,Central Luzon,Credit Card,BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller,Lighting,1,8490.0,0.0,85.0,8575.0,4.3,No
+ORD-30435,2026-07-29,CUST-3060,Shopee,Central Luzon,Credit Card,Custom PBT Cherry Profile Keycap Set 136 Keys,Keycaps,1,1290.0,0.0,85.0,1375.0,4.3,No
+ORD-30436,2026-07-28,CUST-3044,Amazon,Central Luzon,Bank Transfer,FIFINE AmpliGame AM8 USB/XLR Dynamic Podcast Microphone,Audio,1,2590.0,0.0,85.0,2675.0,4.3,No
+ORD-30436,2026-07-28,CUST-3044,Amazon,Central Luzon,Bank Transfer,Elgato Stream Deck MK.2 15-Key Controller,Controllers,1,7450.0,0.0,85.0,7535.0,4.3,No
+ORD-30437,2026-10-10,CUST-3275,Lazada,Calabarzon,GCash,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,1,8950.0,0.0,85.0,9035.0,4.8,No
+ORD-30437,2026-10-10,CUST-3275,Lazada,Calabarzon,GCash,Custom PBT Cherry Profile Keycap Set 136 Keys,Keycaps,1,1290.0,0.0,85.0,1375.0,4.8,No
+ORD-30437,2026-10-10,CUST-3275,Lazada,Calabarzon,GCash,Krytox 205g0 Mechanical Keyboard Switch Lube Kit,Keyboard Mods,1,650.0,0.0,85.0,735.0,4.8,No
+ORD-30437,2026-10-10,CUST-3275,Lazada,Calabarzon,GCash,8BitDo Pro 2 Bluetooth Wireless Gamepad,Controllers,1,2150.0,0.0,85.0,2235.0,4.8,No
+ORD-30437,2026-10-10,CUST-3275,Lazada,Calabarzon,GCash,HyperX Cloud III Wireless Gaming Headset,Audio,1,5990.0,0.0,85.0,6075.0,4.8,No
+ORD-30438,2026-07-10,CUST-3189,Shopee,Davao,Maya,FIFINE AmpliGame AM8 USB/XLR Dynamic Podcast Microphone,Audio,1,2590.0,0.0,85.0,2675.0,4.8,No
+ORD-30438,2026-07-10,CUST-3189,Shopee,Davao,Maya,Elgato Stream Deck MK.2 15-Key Controller,Controllers,2,7450.0,0.0,85.0,14985.0,4.8,No
+ORD-30438,2026-07-10,CUST-3189,Shopee,Davao,Maya,Ugreen Nexode 100W 4-Port GaN Fast Charger,Power & Hubs,1,2290.0,0.0,85.0,2375.0,4.8,No
+ORD-30439,2026-03-04,CUST-3006,Shopee,Metro Manila,Bank Transfer,BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller,Lighting,1,8490.0,0.0,0.0,8490.0,4.7,No
+ORD-30439,2026-03-04,CUST-3006,Shopee,Metro Manila,Bank Transfer,Grovemade Felt Desk Mat Charcoal Large,Desk Mats,1,4350.0,0.0,0.0,4350.0,4.7,No
+ORD-30439,2026-03-04,CUST-3006,Shopee,Metro Manila,Bank Transfer,Moondrop Blessing 3 1DD+4BA In-Ear Monitors IEM,Audio,1,14950.0,0.0,0.0,14950.0,4.7,No
+ORD-30440,2026-04-05,CUST-3038,Shopee,Cebu,Bank Transfer,FIFINE AmpliGame AM8 USB/XLR Dynamic Podcast Microphone,Audio,2,2590.0,0.0,85.0,5265.0,4.8,No
+ORD-30440,2026-04-05,CUST-3038,Shopee,Cebu,Bank Transfer,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,1,8950.0,0.0,85.0,9035.0,4.8,No
+ORD-30440,2026-04-05,CUST-3038,Shopee,Cebu,Bank Transfer,RK ROYAL KLUDGE RK84 75% Triple Mode Mechanical Keyboard,Keyboards,2,2690.0,0.0,85.0,5465.0,4.8,No
+ORD-30441,2026-03-04,CUST-3342,Shopee,Calabarzon,GCash,RK ROYAL KLUDGE RK84 75% Triple Mode Mechanical Keyboard,Keyboards,2,2690.0,0.0,85.0,5465.0,4.2,No
+ORD-30441,2026-03-04,CUST-3342,Shopee,Calabarzon,GCash,8BitDo Pro 2 Bluetooth Wireless Gamepad,Controllers,1,2150.0,0.0,85.0,2235.0,4.2,No
+ORD-30442,2026-10-19,CUST-3068,Lazada,Metro Manila,Maya,Logitech G Pro X Superlight 2 Wireless Gaming Mouse,Mice,1,7290.0,0.0,0.0,7290.0,4.8,No
+ORD-30442,2026-10-19,CUST-3068,Lazada,Metro Manila,Maya,SteelSeries QcK Heavy XL Cloth Gaming Mousepad,Desk Mats,1,1450.0,0.0,0.0,1450.0,4.8,No
+ORD-30442,2026-10-19,CUST-3068,Lazada,Metro Manila,Maya,HyperX Cloud III Wireless Gaming Headset,Audio,1,5990.0,0.0,0.0,5990.0,4.8,No
+ORD-30442,2026-10-19,CUST-3068,Lazada,Metro Manila,Maya,8BitDo Pro 2 Bluetooth Wireless Gamepad,Controllers,2,2150.0,0.0,0.0,4300.0,4.8,No
+ORD-30443,2026-10-03,CUST-3278,Lazada,Central Luzon,GCash,Baseus 11-in-1 USB-C Docking Station Hub,Power & Hubs,1,2450.0,0.0,85.0,2535.0,4.6,No
+ORD-30443,2026-10-03,CUST-3278,Lazada,Central Luzon,GCash,Custom PBT Cherry Profile Keycap Set 136 Keys,Keycaps,1,1290.0,0.0,85.0,1375.0,4.6,No
+ORD-30443,2026-10-03,CUST-3278,Lazada,Central Luzon,GCash,Pulsar X2V2 Wireless Gaming Mouse Lightweight,Mice,1,4890.0,0.0,85.0,4975.0,4.6,No
+ORD-30443,2026-10-03,CUST-3278,Lazada,Central Luzon,GCash,Quntis Computer Monitor Lamp Bar Auto-Dimming,Lighting,1,1590.0,0.0,85.0,1675.0,4.6,No
+ORD-30444,2026-07-12,CUST-3223,Shopee,Metro Manila,Credit Card,Ugreen Nexode 100W 4-Port GaN Fast Charger,Power & Hubs,1,2290.0,229.0,0.0,2061.0,4.8,Yes
+ORD-30444,2026-07-12,CUST-3223,Shopee,Metro Manila,Credit Card,Baseus 11-in-1 USB-C Docking Station Hub,Power & Hubs,2,2450.0,367.5,0.0,4165.0,4.8,Yes
+ORD-30444,2026-07-12,CUST-3223,Shopee,Metro Manila,Credit Card,Quntis Computer Monitor Lamp Bar Auto-Dimming,Lighting,1,1590.0,79.5,0.0,1510.5,4.8,Yes
+ORD-30444,2026-07-12,CUST-3223,Shopee,Metro Manila,Credit Card,Logitech G Pro X Superlight 2 Wireless Gaming Mouse,Mice,1,7290.0,0.0,0.0,7290.0,4.8,Yes
+ORD-30444,2026-07-12,CUST-3223,Shopee,Metro Manila,Credit Card,Moondrop Blessing 3 1DD+4BA In-Ear Monitors IEM,Audio,1,14950.0,1495.0,0.0,13455.0,4.8,Yes
+ORD-30445,2026-08-24,CUST-3012,Lazada,Calabarzon,Credit Card,Krytox 205g0 Mechanical Keyboard Switch Lube Kit,Keyboard Mods,1,650.0,0.0,85.0,735.0,4.4,No
+ORD-30445,2026-08-24,CUST-3012,Lazada,Calabarzon,Credit Card,HyperX Cloud III Wireless Gaming Headset,Audio,1,5990.0,0.0,85.0,6075.0,4.4,No
+ORD-30445,2026-08-24,CUST-3012,Lazada,Calabarzon,Credit Card,Custom PBT Cherry Profile Keycap Set 136 Keys,Keycaps,2,1290.0,0.0,85.0,2665.0,4.4,No
+ORD-30445,2026-08-24,CUST-3012,Lazada,Calabarzon,Credit Card,Ugreen Nexode 100W 4-Port GaN Fast Charger,Power & Hubs,1,2290.0,0.0,85.0,2375.0,4.4,No
+ORD-30445,2026-08-24,CUST-3012,Lazada,Calabarzon,Credit Card,Pulsar X2V2 Wireless Gaming Mouse Lightweight,Mice,1,4890.0,0.0,85.0,4975.0,4.4,No
+ORD-30446,2026-08-28,CUST-3463,Lazada,Calabarzon,Bank Transfer,Keychron Q1 Pro QMK/VIA Wireless Mechanical Keyboard,Keyboards,1,8950.0,0.0,85.0,9035.0,4.5,No
+ORD-30446,2026-08-28,CUST-3463,Lazada,Calabarzon,Bank Transfer,Logitech G Pro X Superlight 2 Wireless Gaming Mouse,Mice,1,7290.0,0.0,85.0,7375.0,4.5,No
+ORD-30446,2026-08-28,CUST-3463,Lazada,Calabarzon,Bank Transfer,RK ROYAL KLUDGE RK84 75% Triple Mode Mechanical Keyboard,Keyboards,1,2690.0,0.0,85.0,2775.0,4.5,No
+ORD-30447,2026-02-13,CUST-3403,Lazada,Metro Manila,Credit Card,BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller,Lighting,1,8490.0,0.0,0.0,8490.0,4.4,No
+ORD-30447,2026-02-13,CUST-3403,Lazada,Metro Manila,Credit Card,Grovemade Felt Desk Mat Charcoal Large,Desk Mats,2,4350.0,0.0,0.0,8700.0,4.4,No
+ORD-30448,2026-06-11,CUST-3014,Shopee,Cebu,COD,Logitech G Pro X Superlight 2 Wireless Gaming Mouse,Mice,1,7290.0,0.0,85.0,7375.0,4.8,Yes
+ORD-30448,2026-06-11,CUST-3014,Shopee,Cebu,COD,SteelSeries QcK Heavy XL Cloth Gaming Mousepad,Desk Mats,1,1450.0,72.5,85.0,1462.5,4.8,Yes
+ORD-30449,2026-08-27,CUST-3245,Shopee,Metro Manila,COD,Moondrop Blessing 3 1DD+4BA In-Ear Monitors IEM,Audio,1,14950.0,0.0,0.0,14950.0,4.3,Yes
+ORD-30449,2026-08-27,CUST-3245,Shopee,Metro Manila,COD,BenQ ScreenBar Halo LED Monitor Light Bar with Wireless Controller,Lighting,1,8490.0,0.0,0.0,8490.0,4.3,Yes
+ORD-30450,2026-06-30,CUST-3437,Lazada,Davao,COD,Ugreen Nexode 100W 4-Port GaN Fast Charger,Power & Hubs,1,2290.0,114.5,85.0,2260.5,4.9,Yes
+ORD-30450,2026-06-30,CUST-3437,Lazada,Davao,COD,Baseus 11-in-1 USB-C Docking Station Hub,Power & Hubs,1,2450.0,122.5,85.0,2412.5,4.9,Yes
+ORD-30450,2026-06-30,CUST-3437,Lazada,Davao,COD,HyperX Cloud III Wireless Gaming Headset,Audio,1,5990.0,299.5,85.0,5775.5,4.9,Yes
